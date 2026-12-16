@@ -1,0 +1,10 @@
+node_modules/
+.venv/
+.cache/
+*.mp4
+*.wav
+*.mp3
+*-frames/
+tools/Rhubarb-Lip-Sync-*/
+tools/rhubarb
+*.muse-github-snapshot-sync.json

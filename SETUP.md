@@ -1,0 +1,256 @@
+# SETUP — Start to End (Beginner Friendly)
+
+Ye document poora system nayi machine par chalane ke liye hai: kya chahiye,
+kaise install karein, aur ek video topic se upload tak kaise banta hai
+(lightning episode ko example rakha hai — uske saare scripts
+`episodes/lightning-strikes-up/` mein hain).
+
+**Beginner ho to bas ye order follow karo:**
+Step 0 (prerequisites) → Step 1 (clone + install) → Step 2 (sample video
+render karke test) → Step 3 (apni pehli video) → phir neeche ki poori
+pipeline reference ke liye hai.
+
+## Step 0: Prerequisites install karo (ek baar)
+
+Teen cheezein chahiye: **Node.js 24, Python 3.12, FFmpeg**. Check karo:
+
+```bash
+node --version      # v24.x aana chahiye
+python3 --version   # 3.12.x
+ffmpeg -version     # 7.x ya 8.x
+git --version
+```
+
+Nahi hain to:
+- **Ubuntu/Debian:** `sudo apt install nodejs npm python3 python3-pip ffmpeg git`
+  (Node purana mile to nodejs.org se 24 LTS lo)
+- **macOS:** `brew install node@24 python@3.12 ffmpeg git`
+- **Windows:** nodejs.org se Node 24 LTS, python.org se Python 3.12,
+  ffmpeg.org se FFmpeg — teeno ke installer "Add to PATH" tick karke chalao.
+  Phir naya terminal kholo aur upar wale version commands dobara check karo.
+
+GPU zaroori nahi. RAM 8 GB theek hai; render ke time doosre bhaari kaam
+band rakho.
+
+## Step 1: Clone + install (5 minute)
+
+```bash
+git clone https://github.com/PavanKesapure/Toki-animation-full-system-.git
+cd Toki-animation-full-system-
+npm install
+pip install pillow numpy
+./node_modules/.bin/hyperframes doctor
+```
+
+`doctor` sab green dikhaye to setup sahi hai. Phir Rhubarb (lip-sync) aur
+Toki reference sheet — ye do binary cheezein repo mein nahi hain:
+
+```bash
+# Rhubarb: github.com/DanielSWolf/rhubarb-lip-sync releases se 1.14.0
+# apne OS ka build download karke tools/ mein extract karo, phir:
+ln -s Rhubarb-Lip-Sync-1.14.0-Linux/rhubarb tools/rhubarb   # Linux example
+tools/rhubarb --version
+
+# Toki reference sheet mascot se regenerate karo:
+python3 tools/make_mascot_sheet.py
+# output ko agents/thumbnail/toki-reference/toki-reference-sheet.png par rakho
+# (details ASSETS-MANIFEST.md mein)
+```
+
+## Step 2: Sample video render karke test karo (pehli video, 6 second)
+
+Repo mein ek ready sample hai: `compositions/hello-mascot.html` — Toki
+wave karta hai, expressions badalta hai, lip-sync demo hai. Ise render
+karke confirm karo ki poora system chal raha hai:
+
+```bash
+./node_modules/.bin/hyperframes lint compositions/hello-mascot.html
+HYPERFRAMES_CACHE_DIR=$PWD/.cache ./node_modules/.bin/hyperframes browser ensure
+HYPERFRAMES_CACHE_DIR=$PWD/.cache ./node_modules/.bin/hyperframes render compositions/hello-mascot.html
+```
+
+Render khatm hone par output MP4 milega — use khol kar dekho. Toki dikha
+aur move kiya, matlab setup 100% sahi hai. 🎉
+
+Snapshot (single frame test) chahiye to:
+```bash
+HYPERFRAMES_CACHE_DIR=$PWD/.cache ./node_modules/.bin/hyperframes snapshot compositions/hello-mascot.html --at 0.8,2.6,5.4 --no-end --output examples/snapshots
+```
+
+## Step 3: Apni pehli asli video banao
+
+Sabse aasan tareeka: ek existing episode ko template banao.
+`episodes/lightning-strikes-up/` sabse complete example hai (3D inserts +
+VFX + captions + thumbnail brief sab hai). Beginner ke liye pehle ek chhoti
+2D video banao, phir 3D add karo:
+
+1. **Topic + script:** `templates/script-template.md` copy karo, 390–420
+   words ka script likho (ending pehle, hook pehle 5 second mein).
+2. **Plan:** episode folder banao `episodes/meri-video/`, usmein `PLAN.md`
+   likho — har line ke liye visual, camera, Toki gesture
+   (`episodes/lightning-strikes-up/PLAN.md` format dekho).
+3. **Narration:** koi bhi TTS use karo (hamari channel voice Muse ki
+   `avocado_v2:casper`, speed 122 hai). Audio ko episode folder mein rakho,
+   word timing ke liye `words.json` banao (lightning wala example hai).
+4. **Composition:** `compositions/hello-mascot.html` copy karke apni
+   `compositions/meri-video.html` banao — Toki `assets/mascot.js` se aata
+   hai, animation GSAP timeline mein likho, `motion/motion.js` ke ready
+   presets use karo.
+5. **3D chahiye to:** `three-kit/` dekho — `kit.js` camera + labels,
+   `vfx.js` particles. Episode ke `web/` folder mein insert page banta hai,
+   `render.mjs` frames render karta hai.
+6. **QA + render:** `node tools/layout-qa.mjs` se check (FAILS 0), phir
+   Step 2 wale render command se video banao.
+7. **Audio jodo:** music `python3 tools/make_bed.py`, captions
+   `python3 tools/make_captions.py`, final jodna episode ke `composite.py`
+   pattern se (FFmpeg, loudness ≈ −14 LUFS).
+8. **Thumbnail:** `agents/thumbnail/` system follow karo — competitor
+   dekho, 3 concepts, Toki reference sheet ke saath generate karo,
+   `THUMBNAIL-GUIDE.md` padho.
+9. **Upload pack:** title + chapters wali description + tags
+   (`templates/titles-and-description.md`).
+
+Har stage ki detail neeche "Pipeline" section mein hai.
+
+## 1. Kya chahiye
+
+| Cheez | Version | Kyun |
+|---|---|---|
+| Node.js | 24.x | HyperFrames, render scripts, layout QA |
+| Python | 3.12 | audio prep, composite, captions, music bed |
+| FFmpeg | 8.x (7+ chalega) | composite, loudness, format convert |
+| HyperFrames | 0.10.46 (pinned, npm) | 2D composition render |
+| GSAP | 3.15.1 (pinned, npm + vendored copy `assets/`) | animation |
+| Three.js | r160 (vendored `three-kit/vendor/` + episode `web/lib/`) | 3D inserts |
+| three.quarks | 0.12.0 (vendored) | VFX particles. **Note:** latest three.quarks ko three ≥0.182 chahiye; hamara stack r160 hai, isliye 0.12.0 pin hai |
+| Rhubarb Lip Sync | 1.14.0 | lip-sync cues (binary alag se, neeche dekho) |
+| Python packages | Pillow, numpy | thumbnail QA, music bed, captions |
+| TTS voice | Muse built-in `avocado_v2:casper`, speed 122 | narration (channel voice). ElevenLabs use nahi hota |
+| Image generation | reference-image support wala model | thumbnails (Toki reference sheet ke saath) |
+
+GPU zaroori nahi — ye system bina GPU wali machine par chala hai.
+Three.js inserts software-render hote hain (~1.25 s/frame 1920×1080 par),
+isliye render sequential rakho, parallel nahi (RAM tight ho jaati hai).
+
+## 2. Install
+
+```bash
+git clone https://github.com/PavanKesapure/Toki-animation-full-system-.git
+cd Toki-animation-full-system-
+npm install                                   # hyperframes + gsap + lucide
+pip install pillow numpy
+./node_modules/.bin/hyperframes doctor        # environment check
+HYPERFRAMES_CACHE_DIR=$PWD/.cache ./node_modules/.bin/hyperframes browser ensure
+```
+
+**Rhubarb Lip Sync** (binary repo mein nahi hai — ASSETS-MANIFEST dekho):
+github.com/DanielSWolf/rhubarb-lip-sync ke releases se 1.14.0 Linux build
+lo, extract karke `tools/Rhubarb-Lip-Sync-1.14.0-Linux/` mein rakho aur
+`tools/rhubarb` symlink banao:
+
+```bash
+ln -s Rhubarb-Lip-Sync-1.14.0-Linux/rhubarb tools/rhubarb
+tools/rhubarb --version
+```
+
+**Binary assets** (Toki reference images, mascot QA shots, fonts agar koi):
+ASSETS-MANIFEST.md mein list hai ki kya chahiye aur kaise regenerate hoga.
+Mascot ka source `mascot-v3/` mein hai (SVG rig + JS), reference images usi
+se banti hain (`tools/make_mascot_sheet.py`).
+
+## 3. Pipeline — ek video start to end
+
+### Stage 1: Topic research
+- Trending/tagda topic chuno. 6 candidates score karo (curiosity, visual
+  potential, saturation, fact strength). Example:
+  `TOPIC-RESEARCH-TRENDING-2026-12-16.md`, episode ka `RESEARCH.md`.
+- Facts Tier 1/2 sources se verify karo (Britannica/NOAA/peer-reviewed).
+  Har claim ke saath source likho.
+
+### Stage 2: Script (ending-first)
+- Pehle ending/loop line likho, phir script. ~390–420 words, 2:20–2:30.
+- 30% cut pass: pehla draft ~560 words → kaat kar ~392.
+- Hook pehle 5 second mein promise de. Curiosity loops har 30–90 s.
+- Rules: `CRAFT-RULES.md` (banned cliches, hook check, cold viewer).
+
+### Stage 3: Planning loop (render se pehle, mandatory)
+- Script ki har line ke liye table: visual kya dikhega, 3D hai ya 2D,
+  camera angle + camera move (CRAFT-RULES ki 12 named moves), Toki ki
+  position/gesture, transition, SFX.
+- Plan → recheck → improve → recheck, jab tak excellent na lage.
+- Output: episode ka `PLAN.md` (lightning/stealth/fall-through-earth ke
+  PLAN.md examples hain).
+
+### Stage 4: Narration + audio prep
+- TTS se narration banao (voice upar di hai), word-level timing nikalo
+  (`words.json`, `cues.json` episode folder mein examples hain).
+- Music bed synthesized hai, zero copyright: `tools/make_bed.py`.
+- SFX synthesized, cue list episode ke `sfx_cues.json` mein.
+
+### Stage 5: 3D inserts (Three.js)
+- Har mechanism insert ek web page hai (`episodes/<name>/web/`), jo
+  `three-kit/kit.js` (CameraRig hold→move→hold, LabelProjector leader-line
+  labels) aur `three-kit/vfx.js` (three.quarks presets: plume, sparks,
+  smoke, trail) use karta hai.
+- Determinism rule: frame = time ka pure function. Seeded RNG + fixed-step
+  VFX, taaki koi bhi frame dobara render ho to byte-identical aaye.
+- Toki 3D scene mein projected anchor se aata hai, lip-sync Rhubarb cues se.
+
+### Stage 6: Layout QA gate (render se pehle)
+```bash
+node tools/layout-qa.mjs <insert-page>   # OUT/CLIP/SPILL/OVERLAP check
+```
+FAILS 0 hona chahiye, warna pehle fix karo. Details: `tools/layout-qa.md`.
+
+### Stage 7: Render
+- Inserts frame-by-frame render hote hain (episode ka `render.mjs` /
+  `render_all.sh`). 1920×1080, 30 fps. Lightning: 4215 frames, ~1h47m
+  bina GPU ke. Sequential rakho.
+- 2D composition HyperFrames se:
+  ```bash
+  ./node_modules/.bin/hyperframes lint compositions/<episode>.html
+  HYPERFRAMES_CACHE_DIR=$PWD/.cache ./node_modules/.bin/hyperframes render compositions/<episode>.html
+  ```
+
+### Stage 8: Composite
+- Episode ka `composite.py` inserts + 2D + narration + music + SFX +
+  karaoke captions jodta hai. Loudness target ≈ −14 LUFS.
+- Captions: `tools/make_captions.py`, templates `templates/` mein.
+- Final check: kuch frames asal mein dekho (hook, hero shot, ending),
+  duration/resolution/loudness verify karo. Bina dekhe "ready" mat bolo.
+
+### Stage 9: Thumbnail (video ke saath hi, bina maange)
+- System: `agents/thumbnail/` (7 agents) + `THUMBNAIL-GUIDE.md`.
+- Pehle same-topic competitor thumbnails asal mein dekho (image download
+  karke inspect), phir 3 genuinely alag concepts, /35 scoring.
+- Generate hamesha Toki reference sheet ko reference image bana kar
+  (`agents/thumbnail/toki-reference/` — identity lock wahi hai; purana
+  galat lock mat use karna). Pichla thumbnail reference nahi banta.
+- Locked style: designer-clean, restrained colours, no glossy AI look,
+  detailed realistic Toki, topic-creative background, big bold text
+  (2–4 words), bottom-right khaali. Composition har baar pichle 3 se alag.
+- QC: spelling, hierarchy, Toki identity point-by-point, 168px par
+  readability. JPG, 1920×1080 ya 1280×720, 2 MB se kam.
+
+### Stage 10: Upload pack
+- Title (recommended + backup), chapters wali description, tags, pinned
+  comment — episode ke script timing se chapters banao.
+- Upload user khud karta hai; publish se pehle approval mandatory.
+
+## 4. Naya episode shuru karne ka shortcut
+
+1. `episodes/lightning-strikes-up/` ko template samjho — PLAN, script,
+   RESEARCH, THUMBNAIL-BRIEF, build/render/composite scripts sab wahi hain.
+2. `templates/` se script + title/description template lo.
+3. Upar ki pipeline stage-by-stage follow karo, planning loop skip mat karo.
+
+## 5. Common problems
+
+- **Render slow hai:** GPU nahi hai to normal hai (~40 frames/min).
+  Frames gin kar time estimate do, andaza mat lagao.
+- **three.quarks error:** version check karo — r160 ke saath sirf 0.12.0.
+- **HyperFrames Chrome cache error:** `HYPERFRAMES_CACHE_DIR=$PWD/.cache`
+  use karo (group-writable `~/.cache` refuse hota hai).
+- **Toki thumbnail mein galat dikha:** reference sheet attach nahi hui hogi,
+  ya purana identity lock use hua hoga — `agents/thumbnail/toki-reference/`
+  ka v2 lock hi sahi hai (ek antenna, coral orb + cream star, amber eyes).

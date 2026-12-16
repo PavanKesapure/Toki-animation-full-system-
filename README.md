@@ -1,0 +1,94 @@
+# Toki Animation — Full System
+
+Poora start-to-end system jisse **Toki** (mint-green robot mascot) ke 16:9
+animated explainer videos bante hain — topic research se lekar script,
+planning, Three.js 3D mechanism inserts, render, captions/SFX/music,
+thumbnail aur upload pack tak. Ye wahi setup hai jisse *Lightning Actually
+Strikes UP!*, *Stealth Plane*, *Fall Through Earth*, *Infinite IQ* jaise
+videos bane.
+
+> **Pehle ye padho:** [SETUP.md](SETUP.md) — install + poori pipeline.
+> Jo binary assets (videos, images, audio) is repo mein nahi aa sakte, unki
+> list [ASSETS-MANIFEST.md](ASSETS-MANIFEST.md) mein hai — kya hai, kitna
+> bada hai, aur kaise regenerate hoga.
+
+## Core principle
+
+**Jo explain karo, wahi screen par dikhao.** Explained object/mechanism
+screen ka hero hota hai (≥50% frame), Toki presenter hai jo explain karte
+hue move karta hai. Poore rules: [VISUAL-EXPLANATION-RULES.md](VISUAL-EXPLANATION-RULES.md).
+
+## Structure
+
+```
+README.md / SETUP.md / ASSETS-MANIFEST.md   repo docs (ye file + setup + assets)
+STUDIO-README.md                            studio ka original setup note
+CRAFT-RULES.md                              camera vocabulary, script craft, hook check
+VISUAL-EXPLANATION-RULES.md                 10 visual-explanation rules
+MOTION-GUIDE.md                             motion preset library guide
+THUMBNAIL-GUIDE.md                          thumbnail system guide
+ENGAGEMENT-RESEARCH.md                      retention/engagement research
+TOPIC-RESEARCH-*.md                         topic selection research
+package.json / hyperframes.json             pinned deps (HyperFrames 0.10.46, GSAP 3.15.1)
+
+agents/thumbnail/     Thumbnail designer system (7 agents: orchestrator,
+                      topic analyst, competitor scout, concept designer,
+                      prompt writer, QA reviewer, design critic) +
+                      toki-reference/ (identity lock + reference protocol)
+skills/               threejs skill + thumbnail skill (agent instructions)
+three-kit/            Three.js kit: kit.js (CameraRig, LabelProjector),
+                      vfx.js (three.quarks wrapper), VFX.md, vendor/
+motion/               motion.js (~35 seek-safe GSAP presets) + engagement.js
+world/                world.js — layered parallax environments
+mascot-v3/            Toki v3: rig, 10 expressions, 18 poses, lip-sync, acting.js
+mascot/ mascot-v2/    purane mascot versions (history)
+compositions/         HyperFrames example compositions
+templates/            script / title-description / caption templates
+thumbnail-references/ thumbnail principles + channel pattern notes
+tools/                layout-qa.mjs (QA gate), make_bed.py (music),
+                      make_captions.py, make_mascot_sheet.py, embed_mascot.py
+examples/             chhote working examples
+repo-eval-*/          GitHub repo evaluations (kya integrate kiya, kya nahi, kyun)
+
+episodes/             har video ka poora text record:
+  blinking/ blinking-final-v4/     script, plan, composition HTML
+  moon-week/ sneeze/ infinite-iq/
+  fall-through-earth/ stealth-plane/
+  lightning-strikes-up/           PLAN.md, script.md, RESEARCH.md,
+                                  THUMBNAIL-BRIEF.md, build/composite/render
+                                  scripts, web/ (3D insert pages), configs
+```
+
+## Quick start
+
+```bash
+git clone https://github.com/PavanKesapure/Toki-animation-full-system-.git
+cd Toki-animation-full-system-
+npm install            # HyperFrames 0.10.46 + GSAP 3.15.1 (pinned)
+# Rhubarb Lip Sync 1.14.0 alag se install karo — SETUP.md dekho
+./node_modules/.bin/hyperframes doctor
+```
+
+Phir [SETUP.md](SETUP.md) ki pipeline follow karo: topic → script →
+line-by-line plan → 3D inserts → render → composite → thumbnail → upload pack.
+
+## Stack (sab free/open-source)
+
+| Piece | Version | Kaam |
+|---|---|---|
+| HyperFrames | 0.10.46 (pinned) | HTML composition → video render (headless Chrome + FFmpeg) |
+| GSAP | 3.15.1 (pinned, vendored) | saari animation, seek-safe timelines |
+| Three.js | r160 | 3D mechanism inserts |
+| three.quarks | 0.12.0 (r160-compatible) | VFX particles — sparks, smoke, trails, plume |
+| Rhubarb Lip Sync | 1.14.0 | Toki lip-sync cues |
+| Node / Python / FFmpeg | 24 / 3.12 / 8.1 | runtime, audio/caption tools, composite |
+| TTS narration | Muse built-in, `avocado_v2:casper`, speed 122 | channel voice (ElevenLabs nahi hai) |
+
+## Rules jo kabhi nahi todne
+
+1. Planning loop: plan → recheck → improve → recheck, phir render.
+2. Script-first: har line ke liye visual, 3D hai ya nahi, camera angle + move.
+3. Thumbnail har video ke saath, locked designer-clean style, Toki reference
+   image ke saath generate, competitor study pehle.
+4. Layout QA gate: `tools/layout-qa.mjs` par FAILS 0, warna render nahi.
+5. Bina dekhe quality pass nahi bolna — frames/thumbnail asal mein inspect karo.
