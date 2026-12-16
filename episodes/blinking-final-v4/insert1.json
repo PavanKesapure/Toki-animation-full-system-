@@ -1,0 +1,7 @@
+{"fps":30,"segments":{"front":0.9,"wiper":2.3,"explode":5.8,"merge":3.2},
+ "show":{"title":false,"badge":false,"corneaLabel":true,"finalLabel":false},
+ "labels":{"lid":{"t":"Eyelid = wiper","s":"spreads the tear film"},
+ "oil":{"t":"Oil layer","s":"slows evaporation","chip":"1"},
+ "water":{"t":"Water layer","s":"nourishes the eye","chip":"2"},
+ "mucin":{"t":"Mucin layer","s":"makes it stick","chip":"3"},
+ "cornea":{"t":"Cornea","s":"clear window of the eye"}}}

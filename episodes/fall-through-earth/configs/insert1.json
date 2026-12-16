@@ -1,0 +1,11 @@
+{
+ "insert": "hook",
+ "fps": 30,
+ "start": 0,
+ "segments": {
+  "jump": 5.16,
+  "india": 5.68,
+  "loop": 4.92,
+  "fall": 1.75
+ }
+}

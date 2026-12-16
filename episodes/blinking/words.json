@@ -1,0 +1,1007 @@
+[
+ {
+  "word": "Stop",
+  "start": 0.0,
+  "end": 0.32
+ },
+ {
+  "word": "blinking.",
+  "start": 0.32,
+  "end": 0.56
+ },
+ {
+  "word": "Feel",
+  "start": 1.3,
+  "end": 1.56
+ },
+ {
+  "word": "that",
+  "start": 1.56,
+  "end": 1.7
+ },
+ {
+  "word": "burn",
+  "start": 1.7,
+  "end": 1.96
+ },
+ {
+  "word": "already?",
+  "start": 1.96,
+  "end": 2.3
+ },
+ {
+  "word": "You",
+  "start": 3.2,
+  "end": 3.38
+ },
+ {
+  "word": "normally",
+  "start": 3.38,
+  "end": 3.6
+ },
+ {
+  "word": "blink",
+  "start": 3.6,
+  "end": 3.98
+ },
+ {
+  "word": "15",
+  "start": 3.98,
+  "end": 4.62
+ },
+ {
+  "word": "to",
+  "start": 4.62,
+  "end": 4.8
+ },
+ {
+  "word": "20",
+  "start": 4.8,
+  "end": 5.24
+ },
+ {
+  "word": "times",
+  "start": 5.24,
+  "end": 5.6
+ },
+ {
+  "word": "every",
+  "start": 5.6,
+  "end": 5.96
+ },
+ {
+  "word": "single",
+  "start": 5.96,
+  "end": 6.38
+ },
+ {
+  "word": "minute.",
+  "start": 6.38,
+  "end": 6.82
+ },
+ {
+  "word": "That's",
+  "start": 7.36,
+  "end": 7.54
+ },
+ {
+  "word": "roughly",
+  "start": 7.54,
+  "end": 7.74
+ },
+ {
+  "word": "20",
+  "start": 7.74,
+  "end": 8.14
+ },
+ {
+  "word": ",000",
+  "start": 8.14,
+  "end": 8.86
+ },
+ {
+  "word": "tiny",
+  "start": 8.86,
+  "end": 9.2
+ },
+ {
+  "word": "windshield",
+  "start": 9.2,
+  "end": 9.58
+ },
+ {
+  "word": "wipes",
+  "start": 9.58,
+  "end": 10.08
+ },
+ {
+  "word": "every",
+  "start": 10.08,
+  "end": 10.56
+ },
+ {
+  "word": "day.",
+  "start": 10.56,
+  "end": 10.92
+ },
+ {
+  "word": "Screens",
+  "start": 11.76,
+  "end": 12.12
+ },
+ {
+  "word": "already",
+  "start": 12.12,
+  "end": 12.46
+ },
+ {
+  "word": "slash",
+  "start": 12.46,
+  "end": 12.76
+ },
+ {
+  "word": "that",
+  "start": 12.76,
+  "end": 13.08
+ },
+ {
+  "word": "to",
+  "start": 13.08,
+  "end": 13.24
+ },
+ {
+  "word": "five",
+  "start": 13.24,
+  "end": 13.52
+ },
+ {
+  "word": "to",
+  "start": 13.52,
+  "end": 13.72
+ },
+ {
+  "word": "seven",
+  "start": 13.72,
+  "end": 14.0
+ },
+ {
+  "word": "a",
+  "start": 14.0,
+  "end": 14.12
+ },
+ {
+  "word": "minute.",
+  "start": 14.12,
+  "end": 14.34
+ },
+ {
+  "word": "Each",
+  "start": 15.04,
+  "end": 15.22
+ },
+ {
+  "word": "blink",
+  "start": 15.22,
+  "end": 15.48
+ },
+ {
+  "word": "spreads",
+  "start": 15.48,
+  "end": 15.88
+ },
+ {
+  "word": "a",
+  "start": 15.88,
+  "end": 16.04
+ },
+ {
+  "word": "tear",
+  "start": 16.04,
+  "end": 16.26
+ },
+ {
+  "word": "film",
+  "start": 16.26,
+  "end": 16.56
+ },
+ {
+  "word": "thinner",
+  "start": 16.56,
+  "end": 16.88
+ },
+ {
+  "word": "than",
+  "start": 16.88,
+  "end": 17.16
+ },
+ {
+  "word": "a",
+  "start": 17.16,
+  "end": 17.26
+ },
+ {
+  "word": "hair.",
+  "start": 17.26,
+  "end": 17.48
+ },
+ {
+  "word": "Oil",
+  "start": 18.46,
+  "end": 18.46
+ },
+ {
+  "word": "slows",
+  "start": 18.46,
+  "end": 18.78
+ },
+ {
+  "word": "evaporation,",
+  "start": 18.78,
+  "end": 19.6
+ },
+ {
+  "word": "water",
+  "start": 19.94,
+  "end": 20.26
+ },
+ {
+  "word": "nourishes,",
+  "start": 20.26,
+  "end": 20.88
+ },
+ {
+  "word": "and",
+  "start": 21.24,
+  "end": 21.34
+ },
+ {
+  "word": "mucin",
+  "start": 21.34,
+  "end": 21.88
+ },
+ {
+  "word": "makes",
+  "start": 21.88,
+  "end": 22.16
+ },
+ {
+  "word": "it",
+  "start": 22.16,
+  "end": 22.34
+ },
+ {
+  "word": "stick.",
+  "start": 22.34,
+  "end": 22.64
+ },
+ {
+  "word": "But",
+  "start": 23.42,
+  "end": 23.58
+ },
+ {
+  "word": "stop,",
+  "start": 23.58,
+  "end": 23.9
+ },
+ {
+  "word": "and",
+  "start": 24.32,
+  "end": 24.54
+ },
+ {
+  "word": "within",
+  "start": 24.54,
+  "end": 24.74
+ },
+ {
+  "word": "seconds",
+  "start": 24.74,
+  "end": 25.2
+ },
+ {
+  "word": "that",
+  "start": 25.2,
+  "end": 25.46
+ },
+ {
+  "word": "smooth",
+  "start": 25.46,
+  "end": 25.7
+ },
+ {
+  "word": "film",
+  "start": 25.7,
+  "end": 26.18
+ },
+ {
+  "word": "breaks",
+  "start": 26.18,
+  "end": 26.5
+ },
+ {
+  "word": "apart.",
+  "start": 26.5,
+  "end": 26.9
+ },
+ {
+  "word": "Dry",
+  "start": 27.44,
+  "end": 27.74
+ },
+ {
+  "word": "patches",
+  "start": 27.74,
+  "end": 28.0
+ },
+ {
+  "word": "scatter",
+  "start": 28.0,
+  "end": 28.38
+ },
+ {
+  "word": "light,",
+  "start": 28.38,
+  "end": 28.72
+ },
+ {
+  "word": "vision",
+  "start": 29.08,
+  "end": 29.36
+ },
+ {
+  "word": "blurs,",
+  "start": 29.36,
+  "end": 29.74
+ },
+ {
+  "word": "and",
+  "start": 30.02,
+  "end": 30.14
+ },
+ {
+  "word": "dust",
+  "start": 30.14,
+  "end": 30.48
+ },
+ {
+  "word": "stays",
+  "start": 30.48,
+  "end": 30.98
+ },
+ {
+  "word": "put.",
+  "start": 30.98,
+  "end": 31.28
+ },
+ {
+  "word": "Within",
+  "start": 32.1,
+  "end": 32.34
+ },
+ {
+  "word": "minutes,",
+  "start": 32.34,
+  "end": 32.72
+ },
+ {
+  "word": "burning",
+  "start": 33.0,
+  "end": 33.4
+ },
+ {
+  "word": "triggers",
+  "start": 33.4,
+  "end": 33.74
+ },
+ {
+  "word": "flood",
+  "start": 33.74,
+  "end": 34.18
+ },
+ {
+  "word": "tears,",
+  "start": 34.18,
+  "end": 34.52
+ },
+ {
+  "word": "but",
+  "start": 34.56,
+  "end": 35.22
+ },
+ {
+  "word": "without",
+  "start": 35.22,
+  "end": 35.48
+ },
+ {
+  "word": "wipers,",
+  "start": 35.48,
+  "end": 36.06
+ },
+ {
+  "word": "they",
+  "start": 36.06,
+  "end": 36.46
+ },
+ {
+  "word": "spill.",
+  "start": 36.46,
+  "end": 36.72
+ },
+ {
+  "word": "Your",
+  "start": 37.76,
+  "end": 37.86
+ },
+ {
+  "word": "cornea",
+  "start": 37.86,
+  "end": 38.24
+ },
+ {
+  "word": "has",
+  "start": 38.24,
+  "end": 38.46
+ },
+ {
+  "word": "no",
+  "start": 38.46,
+  "end": 38.76
+ },
+ {
+  "word": "blood",
+  "start": 38.76,
+  "end": 39.02
+ },
+ {
+  "word": "vessels.",
+  "start": 39.02,
+  "end": 39.3
+ },
+ {
+  "word": "It",
+  "start": 39.84,
+  "end": 39.92
+ },
+ {
+  "word": "gets",
+  "start": 39.92,
+  "end": 40.06
+ },
+ {
+  "word": "oxygen",
+  "start": 40.06,
+  "end": 40.32
+ },
+ {
+  "word": "through",
+  "start": 40.32,
+  "end": 40.8
+ },
+ {
+  "word": "tears.",
+  "start": 40.8,
+  "end": 41.06
+ },
+ {
+  "word": "Hours",
+  "start": 42.02,
+  "end": 42.26
+ },
+ {
+  "word": "exposed,",
+  "start": 42.26,
+  "end": 42.68
+ },
+ {
+  "word": "its",
+  "start": 43.3,
+  "end": 43.38
+ },
+ {
+  "word": "surface",
+  "start": 43.38,
+  "end": 43.66
+ },
+ {
+  "word": "cells",
+  "start": 43.66,
+  "end": 44.02
+ },
+ {
+  "word": "dry",
+  "start": 44.02,
+  "end": 44.32
+ },
+ {
+  "word": "out,",
+  "start": 44.32,
+  "end": 44.66
+ },
+ {
+  "word": "crack,",
+  "start": 44.92,
+  "end": 45.08
+ },
+ {
+  "word": "and",
+  "start": 45.26,
+  "end": 45.42
+ },
+ {
+  "word": "invite",
+  "start": 45.42,
+  "end": 45.84
+ },
+ {
+  "word": "infection.",
+  "start": 45.84,
+  "end": 46.2
+ },
+ {
+  "word": "A",
+  "start": 47.06,
+  "end": 47.34
+ },
+ {
+  "word": "full",
+  "start": 47.34,
+  "end": 47.5
+ },
+ {
+  "word": "day",
+  "start": 47.5,
+  "end": 47.8
+ },
+ {
+  "word": "could",
+  "start": 47.8,
+  "end": 48.02
+ },
+ {
+  "word": "mean",
+  "start": 48.02,
+  "end": 48.18
+ },
+ {
+  "word": "painful",
+  "start": 48.18,
+  "end": 48.54
+ },
+ {
+  "word": "sores,",
+  "start": 48.54,
+  "end": 49.1
+ },
+ {
+  "word": "scarring,",
+  "start": 49.52,
+  "end": 50.06
+ },
+ {
+  "word": "even",
+  "start": 50.24,
+  "end": 50.52
+ },
+ {
+  "word": "threatened",
+  "start": 50.52,
+  "end": 50.82
+ },
+ {
+  "word": "sight.",
+  "start": 50.82,
+  "end": 51.26
+ },
+ {
+  "word": "But",
+  "start": 51.98,
+  "end": 52.36
+ },
+ {
+  "word": "here's",
+  "start": 52.36,
+  "end": 52.6
+ },
+ {
+  "word": "the",
+  "start": 52.6,
+  "end": 52.7
+ },
+ {
+  "word": "twist.",
+  "start": 52.7,
+  "end": 52.88
+ },
+ {
+  "word": "Your",
+  "start": 53.5,
+  "end": 53.7
+ },
+ {
+  "word": "brain",
+  "start": 53.7,
+  "end": 54.02
+ },
+ {
+  "word": "won't",
+  "start": 54.02,
+  "end": 54.52
+ },
+ {
+  "word": "let",
+  "start": 54.52,
+  "end": 54.68
+ },
+ {
+  "word": "you",
+  "start": 54.68,
+  "end": 54.82
+ },
+ {
+  "word": "finish.",
+  "start": 54.82,
+  "end": 55.18
+ },
+ {
+  "word": "Pain",
+  "start": 55.74,
+  "end": 56.1
+ },
+ {
+  "word": "forces",
+  "start": 56.1,
+  "end": 56.6
+ },
+ {
+  "word": "a",
+  "start": 56.6,
+  "end": 56.82
+ },
+ {
+  "word": "blink,",
+  "start": 56.82,
+  "end": 56.98
+ },
+ {
+  "word": "usually",
+  "start": 57.36,
+  "end": 57.72
+ },
+ {
+  "word": "long",
+  "start": 57.72,
+  "end": 58.06
+ },
+ {
+  "word": "before",
+  "start": 58.06,
+  "end": 58.38
+ },
+ {
+  "word": "serious",
+  "start": 58.38,
+  "end": 58.9
+ },
+ {
+  "word": "damage",
+  "start": 58.9,
+  "end": 59.24
+ },
+ {
+  "word": "happens.",
+  "start": 59.24,
+  "end": 59.6
+ },
+ {
+  "word": "Try",
+  "start": 60.44,
+  "end": 60.78
+ },
+ {
+  "word": "it,",
+  "start": 60.78,
+  "end": 61.0
+ },
+ {
+  "word": "and",
+  "start": 61.16,
+  "end": 61.28
+ },
+ {
+  "word": "every",
+  "start": 61.28,
+  "end": 61.7
+ },
+ {
+  "word": "second",
+  "start": 61.7,
+  "end": 62.1
+ },
+ {
+  "word": "feels",
+  "start": 62.1,
+  "end": 62.32
+ },
+ {
+  "word": "longer",
+  "start": 62.32,
+  "end": 62.7
+ },
+ {
+  "word": "than",
+  "start": 62.7,
+  "end": 63.0
+ },
+ {
+  "word": "the",
+  "start": 63.0,
+  "end": 63.1
+ },
+ {
+  "word": "last.",
+  "start": 63.1,
+  "end": 63.3
+ },
+ {
+  "word": "Even",
+  "start": 64.02,
+  "end": 64.34
+ },
+ {
+  "word": "champion",
+  "start": 64.34,
+  "end": 64.72
+ },
+ {
+  "word": "stairs",
+  "start": 64.72,
+  "end": 65.2
+ },
+ {
+  "word": "gave",
+  "start": 65.2,
+  "end": 65.64
+ },
+ {
+  "word": "up",
+  "start": 65.64,
+  "end": 65.84
+ },
+ {
+  "word": "around",
+  "start": 65.84,
+  "end": 66.06
+ },
+ {
+  "word": "41",
+  "start": 66.06,
+  "end": 66.66
+ },
+ {
+  "word": "tear",
+  "start": 66.66,
+  "end": 67.24
+ },
+ {
+  "word": "-streaming",
+  "start": 67.24,
+  "end": 67.74
+ },
+ {
+  "word": "minutes.",
+  "start": 67.74,
+  "end": 67.96
+ },
+ {
+  "word": "Snakes",
+  "start": 68.9,
+  "end": 69.26
+ },
+ {
+  "word": "cheat",
+  "start": 69.26,
+  "end": 69.6
+ },
+ {
+  "word": "with",
+  "start": 69.6,
+  "end": 69.9
+ },
+ {
+  "word": "clear",
+  "start": 69.9,
+  "end": 70.24
+ },
+ {
+  "word": "built",
+  "start": 70.24,
+  "end": 70.62
+ },
+ {
+  "word": "-in",
+  "start": 70.62,
+  "end": 71.24
+ },
+ {
+  "word": "goggles,",
+  "start": 71.24,
+  "end": 71.24
+ },
+ {
+  "word": "fish",
+  "start": 71.62,
+  "end": 71.82
+ },
+ {
+  "word": "live",
+  "start": 71.82,
+  "end": 72.04
+ },
+ {
+  "word": "in",
+  "start": 72.04,
+  "end": 72.18
+ },
+ {
+  "word": "eye",
+  "start": 72.18,
+  "end": 72.4
+ },
+ {
+  "word": "drops.",
+  "start": 72.4,
+  "end": 72.66
+ },
+ {
+  "word": "You",
+  "start": 73.26,
+  "end": 73.46
+ },
+ {
+  "word": "don't",
+  "start": 73.46,
+  "end": 73.58
+ },
+ {
+  "word": "have",
+  "start": 73.58,
+  "end": 73.76
+ },
+ {
+  "word": "either.",
+  "start": 73.76,
+  "end": 73.94
+ },
+ {
+  "word": "You",
+  "start": 74.64,
+  "end": 74.84
+ },
+ {
+  "word": "have",
+  "start": 74.84,
+  "end": 74.98
+ },
+ {
+  "word": "eyelids",
+  "start": 74.98,
+  "end": 75.64
+ },
+ {
+  "word": "doing",
+  "start": 75.64,
+  "end": 75.78
+ },
+ {
+  "word": "quiet",
+  "start": 75.78,
+  "end": 76.26
+ },
+ {
+  "word": "rescue",
+  "start": 76.26,
+  "end": 76.74
+ },
+ {
+  "word": "work.",
+  "start": 76.74,
+  "end": 77.02
+ },
+ {
+  "word": "So",
+  "start": 77.64,
+  "end": 78.02
+ },
+ {
+  "word": "that",
+  "start": 78.02,
+  "end": 78.12
+ },
+ {
+  "word": "blink",
+  "start": 78.12,
+  "end": 78.4
+ },
+ {
+  "word": "you",
+  "start": 78.4,
+  "end": 78.66
+ },
+ {
+  "word": "just",
+  "start": 78.66,
+  "end": 78.84
+ },
+ {
+  "word": "did",
+  "start": 78.84,
+  "end": 79.02
+ },
+ {
+  "word": "watching",
+  "start": 79.02,
+  "end": 79.38
+ },
+ {
+  "word": "this?",
+  "start": 79.38,
+  "end": 79.72
+ },
+ {
+  "word": "That",
+  "start": 80.36,
+  "end": 80.72
+ },
+ {
+  "word": "was",
+  "start": 80.72,
+  "end": 80.9
+ },
+ {
+  "word": "your",
+  "start": 80.9,
+  "end": 81.04
+ },
+ {
+  "word": "eyes",
+  "start": 81.04,
+  "end": 81.32
+ },
+ {
+  "word": "saving",
+  "start": 81.32,
+  "end": 81.68
+ },
+ {
+  "word": "themselves,",
+  "start": 81.68,
+  "end": 82.12
+ },
+ {
+  "word": "20",
+  "start": 82.12,
+  "end": 83.06
+ },
+ {
+  "word": ",000",
+  "start": 83.06,
+  "end": 83.84
+ },
+ {
+  "word": "times",
+  "start": 83.84,
+  "end": 84.06
+ },
+ {
+  "word": "a",
+  "start": 84.06,
+  "end": 84.34
+ },
+ {
+  "word": "day.",
+  "start": 84.34,
+  "end": 84.58
+ }
+]
