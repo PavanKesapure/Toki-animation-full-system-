@@ -47,10 +47,10 @@ examples/      thumbnails/ (3 variants), bed-curious-8s.wav,
   ```bash
   cd ~/workspace/animation-studio
   ./node_modules/.bin/hyperframes lint compositions/hello-mascot.html
-  HYPERFRAMES_CACHE_DIR=$PWD/.cache ./node_modules/.bin/hyperframes browser ensure
-  HYPERFRAMES_CACHE_DIR=$PWD/.cache ./node_modules/.bin/hyperframes snapshot \
+  HYPERFRAMES_CACHE_DIR=$HOME/.hf-private/cache ./node_modules/.bin/hyperframes browser ensure
+  HYPERFRAMES_CACHE_DIR=$HOME/.hf-private/cache ./node_modules/.bin/hyperframes snapshot \
       compositions/hello-mascot.html --at 0.8,2.6,5.4 --no-end --output examples/snapshots
-  HYPERFRAMES_CACHE_DIR=$PWD/.cache ./node_modules/.bin/hyperframes render \
+  HYPERFRAMES_CACHE_DIR=$HOME/.hf-private/cache ./node_modules/.bin/hyperframes render \
       compositions/hello-mascot.html --output examples/hello-mascot.mp4
   ```
   (Check `render --help` for fps/worker flags; research says set workers

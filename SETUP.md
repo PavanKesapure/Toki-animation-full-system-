@@ -38,11 +38,11 @@ band rakho.
 git clone https://github.com/PavanKesapure/Toki-animation-full-system-.git
 cd Toki-animation-full-system-
 npm install
-pip install pillow numpy
+python3 -m venv .venv && .venv/bin/pip install pillow numpy  # Ubuntu/Debian par seedha pip PEP 668 se fail hota hai; venv use karo (ya packages pehle se installed hon to skip)
 ./node_modules/.bin/hyperframes doctor
 ```
 
-`doctor` sab green dikhaye to setup sahi hai. Phir Rhubarb (lip-sync) aur
+`doctor` sab green dikhaye to setup sahi hai. NOTE (2026-12-16 fresh-agent test): Memory (kam RAM) aur Chrome cache wale doctor fail aayein to bhi render chal sakta hai — asal test sample render hai, doctor nahi. Phir Rhubarb (lip-sync) aur
 Toki reference sheet — ye do binary cheezein repo mein nahi hain:
 
 ```bash
@@ -72,6 +72,15 @@ karke confirm karo ki poora system chal raha hai:
 # $PWD/.cache ki jagah ~/.hf-private/cache use karo:
 mkdir -p ~/.hf-private/cache .tmp
 export HYPERFRAMES_CACHE_DIR=$HOME/.hf-private/cache
+
+> **Cache private-parent rule (2026-12-16 fresh-agent test mein verify):**
+> HyperFrames cache ke **saare parent folders** private maangta hai. Agar
+> home folder group-writable hai to `~/.hf-private/cache` bhi refuse hoga
+> aur tool chup-chaap default `~/.cache` par gir jayega. Us halat mein home
+> ke bahar koi private path use karo, jaise
+> `mkdir -p /root/hf-private/cache && chmod 700 /root/hf-private /root/hf-private/cache`
+> phir `HYPERFRAMES_CACHE_DIR=/root/hf-private/cache`. Normal laptop par
+> home group-writable nahi hota, wahan `~/.hf-private/cache` chalega.
 export HYPERFRAMES_EXTRACT_CACHE_DIR=$PWD/.tmp/extract TMPDIR=$PWD/.tmp
 ./node_modules/.bin/hyperframes browser ensure
 ./node_modules/.bin/hyperframes render . -c compositions/hello-mascot.html
@@ -120,7 +129,7 @@ VFX + captions + thumbnail brief sab hai). Beginner ke liye pehle ek chhoti
    2D compositions mein `assets/mascot.js` wala simple Toki use hota hai;
    `mascot-v3/` poora rig (10 expressions, 18 poses, acting/locomotion) hai
    jo bade episodes aur thumbnail reference ke liye hai. Nayi chhoti video
-   ke liye `assets/mascot.js` se shuru karo.
+   ke liye `assets/mascot.js` se shuru karo. Dhyaan do: `mascot.js` sirf animation helpers hai (wave/bob/expression/point); Toki ka SVG `compositions/hello-mascot.html` se copy karke apni composition mein inline karna padta hai.
 5. **3D chahiye to:** `three-kit/` dekho — `kit.js` camera + labels,
    `vfx.js` particles. Episode ke `web/` folder mein insert page banta hai,
    `render.mjs` frames render karta hai.
@@ -163,7 +172,7 @@ isliye render sequential rakho, parallel nahi (RAM tight ho jaati hai).
 git clone https://github.com/PavanKesapure/Toki-animation-full-system-.git
 cd Toki-animation-full-system-
 npm install                                   # hyperframes + gsap + lucide
-pip install pillow numpy
+python3 -m venv .venv && .venv/bin/pip install pillow numpy  # Ubuntu/Debian par seedha pip PEP 668 se fail hota hai; venv use karo (ya packages pehle se installed hon to skip)
 ./node_modules/.bin/hyperframes doctor        # environment check
 # NOTE (2026-12-16 OpenCode test mein verify): render file nahi, project
 # folder leta hai — composition -c se do. Cache dir private hona chahiye

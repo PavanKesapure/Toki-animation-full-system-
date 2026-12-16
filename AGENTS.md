@@ -53,7 +53,7 @@ ASSETS-MANIFEST.md  binary assets NOT in repo + how to regenerate each
 
 ```bash
 npm install                      # HyperFrames 0.10.46 + GSAP 3.15.1 pinned
-pip install pillow numpy
+python3 -m venv .venv && .venv/bin/pip install pillow numpy  # Ubuntu/Debian par seedha pip PEP 668 se fail hota hai; venv use karo (ya packages pehle se installed hon to skip)
 ./node_modules/.bin/hyperframes doctor
 # NOTE (2026-12-16 OpenCode test mein verify): render file nahi, project
 # folder leta hai — composition -c se do. Cache dir private hona chahiye
@@ -61,6 +61,15 @@ pip install pillow numpy
 # $PWD/.cache ki jagah ~/.hf-private/cache use karo:
 mkdir -p ~/.hf-private/cache .tmp
 export HYPERFRAMES_CACHE_DIR=$HOME/.hf-private/cache
+
+> **Cache private-parent rule (2026-12-16 fresh-agent test mein verify):**
+> HyperFrames cache ke **saare parent folders** private maangta hai. Agar
+> home folder group-writable hai to `~/.hf-private/cache` bhi refuse hoga
+> aur tool chup-chaap default `~/.cache` par gir jayega. Us halat mein home
+> ke bahar koi private path use karo, jaise
+> `mkdir -p /root/hf-private/cache && chmod 700 /root/hf-private /root/hf-private/cache`
+> phir `HYPERFRAMES_CACHE_DIR=/root/hf-private/cache`. Normal laptop par
+> home group-writable nahi hota, wahan `~/.hf-private/cache` chalega.
 export HYPERFRAMES_EXTRACT_CACHE_DIR=$PWD/.tmp/extract TMPDIR=$PWD/.tmp
 ./node_modules/.bin/hyperframes browser ensure
 ```
