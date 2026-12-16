@@ -1,0 +1,11 @@
+<!doctype html><html><head><style>
+body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#14142e;font-family:sans-serif}
+.label{position:absolute;background:#22224a;color:#fff;padding:14px 24px;border-radius:16px;font-size:38px;font-weight:800}
+</style></head><body>
+<div id="root" data-composition-id="main" data-duration="10" data-width="1920" data-height="1080">
+<div class="label" id="a" style="left:120px;top:120px">Radar echo</div>
+<div class="label" id="b" style="left:1200px;top:700px">BIRD-SIZED</div>
+<svg width="1920" height="1080"><text x="960" y="500" text-anchor="middle" font-size="64" fill="#fff">STEALTH</text></svg>
+</div>
+<script>window.__timelines={main:{seek(t){document.getElementById('a').style.opacity=t<5?1:0.9;}}};</script>
+</body></html>
