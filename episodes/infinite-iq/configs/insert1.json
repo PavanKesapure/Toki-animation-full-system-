@@ -1,0 +1,10 @@
+{
+ "insert": "brain",
+ "fps": 30,
+ "segments": {
+  "watt": 5.33,
+  "body": 5.92,
+  "neurons": 6.82,
+  "overheat": 5.61
+ }
+}

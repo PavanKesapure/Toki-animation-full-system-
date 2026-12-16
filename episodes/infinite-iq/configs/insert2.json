@@ -1,0 +1,8 @@
+{
+ "insert": "memory",
+ "fps": 30,
+ "segments": {
+  "chunks": 5.55,
+  "digits": 4.63
+ }
+}

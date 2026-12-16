@@ -1,0 +1,8 @@
+{
+ "insert": "chess",
+ "fps": 30,
+ "segments": {
+  "tree": 5.41,
+  "atoms": 5.29
+ }
+}

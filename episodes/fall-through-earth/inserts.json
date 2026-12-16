@@ -1,0 +1,73 @@
+{
+ "dummy": false,
+ "duration": 155.628,
+ "inserts": [
+  {
+   "id": 1,
+   "name": "hook",
+   "lines": [
+    1,
+    4
+   ],
+   "start": 0,
+   "end": 17.51,
+   "duration": 17.51,
+   "planDuration": 16,
+   "segments": {
+    "jump": 5.16,
+    "india": 5.68,
+    "loop": 4.92,
+    "fall": 1.75
+   },
+   "config": "configs/insert1.json",
+   "video": "insert1.mp4"
+  },
+  {
+   "id": 2,
+   "name": "dive",
+   "lines": [
+    12,
+    19
+   ],
+   "start": 53.97,
+   "end": 99.85,
+   "duration": 45.88,
+   "planDuration": 42,
+   "segments": {
+    "l12": 5.47,
+    "l13": 6.96,
+    "l14": 6.02,
+    "l15": 6.04,
+    "l16": 4.56,
+    "l17": 5.04,
+    "l18": 6.2,
+    "l19": 5.59
+   },
+   "config": "configs/insert2.json",
+   "video": "insert2.mp4"
+  },
+  {
+   "id": 3,
+   "name": "centre",
+   "lines": [
+    20,
+    26
+   ],
+   "start": 99.85,
+   "end": 138.35,
+   "duration": 38.5,
+   "planDuration": 38,
+   "segments": {
+    "l20": 4.83,
+    "l21": 6.86,
+    "l22": 5.28,
+    "l23": 4.46,
+    "l24": 5.2,
+    "l25": 7.16,
+    "l26": 4.71
+   },
+   "config": "configs/insert3.json",
+   "video": "insert3.mp4"
+  }
+ ]
+}

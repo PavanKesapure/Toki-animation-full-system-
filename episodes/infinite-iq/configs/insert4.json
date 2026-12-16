@@ -1,0 +1,9 @@
+{
+ "insert": "invention",
+ "fps": 30,
+ "segments": {
+  "scatter": 2.23,
+  "assemble": 1.52,
+  "glow": 1.81
+ }
+}
