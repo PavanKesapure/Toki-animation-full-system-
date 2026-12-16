@@ -1,0 +1,85 @@
+{
+ "dummy": false,
+ "duration": 147.318,
+ "inserts": [
+  {
+   "id": 1,
+   "name": "mechanism",
+   "lines": [
+    1,
+    15
+   ],
+   "start": 0,
+   "end": 54.41,
+   "duration": 54.41,
+   "planDuration": 62,
+   "segments": {
+    "l1": 3.46,
+    "l2": 3.4,
+    "l3": 5.3,
+    "l4": 3.5,
+    "l5": 3.58,
+    "l6": 2.24,
+    "l7": 4.26,
+    "l8": 2.82,
+    "l9": 4.16,
+    "l10": 3.4,
+    "l11": 3.34,
+    "l12": 3.26,
+    "l13": 2.66,
+    "l14": 3.8,
+    "l15": 5.23
+   },
+   "config": "configs/insert1.json",
+   "video": "insert1.mp4"
+  },
+  {
+   "id": 2,
+   "name": "secret",
+   "lines": [
+    22,
+    28
+   ],
+   "start": 78.43,
+   "end": 109.19,
+   "duration": 30.76,
+   "planDuration": 30,
+   "segments": {
+    "l22": 5.83,
+    "l23": 3.04,
+    "l24": 3.18,
+    "l25": 4.78,
+    "l26": 3.72,
+    "l27": 4.68,
+    "l28": 5.53
+   },
+   "config": "configs/insert2.json",
+   "video": "insert2.mp4"
+  },
+  {
+   "id": 3,
+   "name": "payoff",
+   "lines": [
+    29,
+    37
+   ],
+   "start": 109.19,
+   "end": 146.57,
+   "duration": 37.38,
+   "planDuration": 36,
+   "segments": {
+    "l29": 4.23,
+    "l30": 3.28,
+    "l31": 5.44,
+    "l32": 3.42,
+    "l33": 3.72,
+    "l34": 4.16,
+    "l35": 3.84,
+    "l36": 5.08,
+    "l37": 4.21
+   },
+   "config": "configs/insert3.json",
+   "video": "insert3.mp4"
+  }
+ ]
+}

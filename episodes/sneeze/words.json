@@ -1,0 +1,1317 @@
+[
+ {
+  "word": "Pinch",
+  "start": 0.0,
+  "end": 0.24
+ },
+ {
+  "word": "your",
+  "start": 0.24,
+  "end": 0.38
+ },
+ {
+  "word": "nose,",
+  "start": 0.38,
+  "end": 0.6
+ },
+ {
+  "word": "clamp",
+  "start": 0.96,
+  "end": 1.14
+ },
+ {
+  "word": "your",
+  "start": 1.14,
+  "end": 1.36
+ },
+ {
+  "word": "mouth,",
+  "start": 1.36,
+  "end": 1.62
+ },
+ {
+  "word": "and",
+  "start": 1.86,
+  "end": 1.94
+ },
+ {
+  "word": "stop",
+  "start": 1.94,
+  "end": 2.26
+ },
+ {
+  "word": "a",
+  "start": 2.26,
+  "end": 2.42
+ },
+ {
+  "word": "sneeze.",
+  "start": 2.42,
+  "end": 2.88
+ },
+ {
+  "word": "And",
+  "start": 3.34,
+  "end": 3.46
+ },
+ {
+  "word": "you",
+  "start": 3.46,
+  "end": 3.7
+ },
+ {
+  "word": "just",
+  "start": 3.7,
+  "end": 3.88
+ },
+ {
+  "word": "turned",
+  "start": 3.88,
+  "end": 4.12
+ },
+ {
+  "word": "your",
+  "start": 4.12,
+  "end": 4.32
+ },
+ {
+  "word": "head",
+  "start": 4.32,
+  "end": 4.52
+ },
+ {
+  "word": "into",
+  "start": 4.52,
+  "end": 4.74
+ },
+ {
+  "word": "a",
+  "start": 4.74,
+  "end": 4.86
+ },
+ {
+  "word": "pressure",
+  "start": 4.86,
+  "end": 5.12
+ },
+ {
+  "word": "cooker.",
+  "start": 5.12,
+  "end": 5.52
+ },
+ {
+  "word": "But",
+  "start": 6.3,
+  "end": 6.52
+ },
+ {
+  "word": "wait,",
+  "start": 6.52,
+  "end": 6.68
+ },
+ {
+  "word": "is",
+  "start": 7.08,
+  "end": 7.46
+ },
+ {
+  "word": "that",
+  "start": 7.46,
+  "end": 7.6
+ },
+ {
+  "word": "actually",
+  "start": 7.6,
+  "end": 8.18
+ },
+ {
+  "word": "dangerous",
+  "start": 8.18,
+  "end": 8.6
+ },
+ {
+  "word": "or",
+  "start": 8.6,
+  "end": 9.18
+ },
+ {
+  "word": "just",
+  "start": 9.18,
+  "end": 9.56
+ },
+ {
+  "word": "a",
+  "start": 9.56,
+  "end": 9.7
+ },
+ {
+  "word": "scary",
+  "start": 9.7,
+  "end": 9.98
+ },
+ {
+  "word": "story?",
+  "start": 9.98,
+  "end": 10.46
+ },
+ {
+  "word": "First,",
+  "start": 11.42,
+  "end": 11.7
+ },
+ {
+  "word": "a",
+  "start": 11.94,
+  "end": 12.08
+ },
+ {
+  "word": "sneeze.",
+  "start": 12.08,
+  "end": 12.58
+ },
+ {
+  "word": "Dust",
+  "start": 12.98,
+  "end": 13.18
+ },
+ {
+  "word": "tickles",
+  "start": 13.18,
+  "end": 13.66
+ },
+ {
+  "word": "your",
+  "start": 13.66,
+  "end": 13.78
+ },
+ {
+  "word": "nose,",
+  "start": 13.78,
+  "end": 14.14
+ },
+ {
+  "word": "a",
+  "start": 14.58,
+  "end": 14.6
+ },
+ {
+  "word": "nerve",
+  "start": 14.6,
+  "end": 14.92
+ },
+ {
+  "word": "alarms",
+  "start": 14.92,
+  "end": 15.14
+ },
+ {
+  "word": "your",
+  "start": 15.14,
+  "end": 15.52
+ },
+ {
+  "word": "brain,",
+  "start": 15.52,
+  "end": 15.82
+ },
+ {
+  "word": "and",
+  "start": 16.28,
+  "end": 16.4
+ },
+ {
+  "word": "your",
+  "start": 16.4,
+  "end": 16.52
+ },
+ {
+  "word": "chest",
+  "start": 16.52,
+  "end": 16.84
+ },
+ {
+  "word": "squeezes",
+  "start": 16.84,
+  "end": 17.6
+ },
+ {
+  "word": "like",
+  "start": 17.6,
+  "end": 17.8
+ },
+ {
+  "word": "bellows.",
+  "start": 17.8,
+  "end": 18.26
+ },
+ {
+  "word": "Then",
+  "start": 19.16,
+  "end": 19.16
+ },
+ {
+  "word": "boom,",
+  "start": 19.16,
+  "end": 19.44
+ },
+ {
+  "word": "one",
+  "start": 20.02,
+  "end": 20.3
+ },
+ {
+  "word": "blast",
+  "start": 20.3,
+  "end": 20.68
+ },
+ {
+  "word": "throws",
+  "start": 20.68,
+  "end": 21.16
+ },
+ {
+  "word": "the",
+  "start": 21.16,
+  "end": 21.46
+ },
+ {
+  "word": "dust",
+  "start": 21.46,
+  "end": 21.62
+ },
+ {
+  "word": "out.",
+  "start": 21.62,
+  "end": 21.9
+ },
+ {
+  "word": "People",
+  "start": 22.7,
+  "end": 22.86
+ },
+ {
+  "word": "say",
+  "start": 22.86,
+  "end": 23.12
+ },
+ {
+  "word": "a",
+  "start": 23.12,
+  "end": 23.3
+ },
+ {
+  "word": "hundred",
+  "start": 23.3,
+  "end": 23.66
+ },
+ {
+  "word": "miles",
+  "start": 23.66,
+  "end": 23.94
+ },
+ {
+  "word": "an",
+  "start": 23.94,
+  "end": 24.16
+ },
+ {
+  "word": "hour.",
+  "start": 24.16,
+  "end": 24.38
+ },
+ {
+  "word": "It",
+  "start": 24.9,
+  "end": 25.06
+ },
+ {
+  "word": "doesn't.",
+  "start": 25.06,
+  "end": 25.46
+ },
+ {
+  "word": "Filmed",
+  "start": 26.14,
+  "end": 26.34
+ },
+ {
+  "word": "sneezes",
+  "start": 26.34,
+  "end": 26.92
+ },
+ {
+  "word": "peaked",
+  "start": 26.92,
+  "end": 27.3
+ },
+ {
+  "word": "near",
+  "start": 27.3,
+  "end": 27.68
+ },
+ {
+  "word": "10",
+  "start": 27.68,
+  "end": 28.2
+ },
+ {
+  "word": "miles",
+  "start": 28.2,
+  "end": 28.5
+ },
+ {
+  "word": "an",
+  "start": 28.5,
+  "end": 28.72
+ },
+ {
+  "word": "hour.",
+  "start": 28.72,
+  "end": 28.92
+ },
+ {
+  "word": "The",
+  "start": 28.92,
+  "end": 29.44
+ },
+ {
+  "word": "speed",
+  "start": 29.44,
+  "end": 29.84
+ },
+ {
+  "word": "is",
+  "start": 29.84,
+  "end": 30.24
+ },
+ {
+  "word": "a",
+  "start": 30.24,
+  "end": 30.42
+ },
+ {
+  "word": "myth.",
+  "start": 30.42,
+  "end": 30.64
+ },
+ {
+  "word": "The",
+  "start": 31.24,
+  "end": 31.3
+ },
+ {
+  "word": "pressure",
+  "start": 31.3,
+  "end": 31.52
+ },
+ {
+  "word": "is",
+  "start": 31.52,
+  "end": 31.9
+ },
+ {
+  "word": "not.",
+  "start": 31.9,
+  "end": 32.12
+ },
+ {
+  "word": "Normally,",
+  "start": 32.8,
+  "end": 33.22
+ },
+ {
+  "word": "it's",
+  "start": 33.46,
+  "end": 33.64
+ },
+ {
+  "word": "a",
+  "start": 33.64,
+  "end": 33.72
+ },
+ {
+  "word": "pressure",
+  "start": 33.72,
+  "end": 33.94
+ },
+ {
+  "word": "valve.",
+  "start": 33.94,
+  "end": 34.26
+ },
+ {
+  "word": "Squeeze,",
+  "start": 34.74,
+  "end": 35.22
+ },
+ {
+  "word": "release,",
+  "start": 35.28,
+  "end": 35.52
+ },
+ {
+  "word": "done.",
+  "start": 36.02,
+  "end": 36.12
+ },
+ {
+  "word": "Seal",
+  "start": 37.18,
+  "end": 37.18
+ },
+ {
+  "word": "both",
+  "start": 37.18,
+  "end": 37.48
+ },
+ {
+  "word": "exits",
+  "start": 37.48,
+  "end": 37.92
+ },
+ {
+  "word": "and",
+  "start": 37.92,
+  "end": 38.64
+ },
+ {
+  "word": "pressure",
+  "start": 38.64,
+  "end": 38.84
+ },
+ {
+  "word": "has",
+  "start": 38.84,
+  "end": 39.12
+ },
+ {
+  "word": "nowhere",
+  "start": 39.12,
+  "end": 39.48
+ },
+ {
+  "word": "to",
+  "start": 39.48,
+  "end": 39.78
+ },
+ {
+  "word": "go.",
+  "start": 39.78,
+  "end": 40.0
+ },
+ {
+  "word": "In",
+  "start": 40.58,
+  "end": 40.96
+ },
+ {
+  "word": "a",
+  "start": 40.96,
+  "end": 41.08
+ },
+ {
+  "word": "computer",
+  "start": 41.08,
+  "end": 41.34
+ },
+ {
+  "word": "model,",
+  "start": 41.34,
+  "end": 41.8
+ },
+ {
+  "word": "blocking",
+  "start": 42.44,
+  "end": 42.44
+ },
+ {
+  "word": "a",
+  "start": 42.44,
+  "end": 42.66
+ },
+ {
+  "word": "sneeze",
+  "start": 42.66,
+  "end": 43.12
+ },
+ {
+  "word": "pushed",
+  "start": 43.12,
+  "end": 43.3
+ },
+ {
+  "word": "airway",
+  "start": 43.3,
+  "end": 43.86
+ },
+ {
+  "word": "pressure",
+  "start": 43.86,
+  "end": 44.24
+ },
+ {
+  "word": "up",
+  "start": 44.24,
+  "end": 44.62
+ },
+ {
+  "word": "to",
+  "start": 44.62,
+  "end": 44.76
+ },
+ {
+  "word": "24",
+  "start": 44.76,
+  "end": 45.42
+ },
+ {
+  "word": "times",
+  "start": 45.42,
+  "end": 46.0
+ },
+ {
+  "word": "normal.",
+  "start": 46.0,
+  "end": 46.38
+ },
+ {
+  "word": "So",
+  "start": 47.12,
+  "end": 47.18
+ },
+ {
+  "word": "it",
+  "start": 47.18,
+  "end": 47.34
+ },
+ {
+  "word": "reroutes",
+  "start": 47.34,
+  "end": 48.0
+ },
+ {
+  "word": "into",
+  "start": 48.0,
+  "end": 48.12
+ },
+ {
+  "word": "your",
+  "start": 48.12,
+  "end": 48.3
+ },
+ {
+  "word": "ears,",
+  "start": 48.3,
+  "end": 48.56
+ },
+ {
+  "word": "sinuses,",
+  "start": 49.22,
+  "end": 49.4
+ },
+ {
+  "word": "and",
+  "start": 49.48,
+  "end": 49.74
+ },
+ {
+  "word": "throat,",
+  "start": 49.74,
+  "end": 49.98
+ },
+ {
+  "word": "usually",
+  "start": 50.68,
+  "end": 51.08
+ },
+ {
+  "word": "just",
+  "start": 51.08,
+  "end": 51.52
+ },
+ {
+  "word": "a",
+  "start": 51.52,
+  "end": 51.68
+ },
+ {
+  "word": "pop",
+  "start": 51.68,
+  "end": 52.0
+ },
+ {
+  "word": "and",
+  "start": 52.0,
+  "end": 52.32
+ },
+ {
+  "word": "a",
+  "start": 52.32,
+  "end": 52.44
+ },
+ {
+  "word": "head",
+  "start": 52.44,
+  "end": 52.7
+ },
+ {
+  "word": "rush.",
+  "start": 52.7,
+  "end": 52.86
+ },
+ {
+  "word": "Usually,",
+  "start": 53.64,
+  "end": 54.06
+ },
+ {
+  "word": "because",
+  "start": 54.76,
+  "end": 55.1
+ },
+ {
+  "word": "twice,",
+  "start": 55.1,
+  "end": 55.44
+ },
+ {
+  "word": "doctors",
+  "start": 55.92,
+  "end": 56.2
+ },
+ {
+  "word": "found",
+  "start": 56.2,
+  "end": 56.58
+ },
+ {
+  "word": "something",
+  "start": 56.58,
+  "end": 56.96
+ },
+ {
+  "word": "nobody",
+  "start": 56.96,
+  "end": 57.46
+ },
+ {
+  "word": "expected.",
+  "start": 57.46,
+  "end": 58.08
+ },
+ {
+  "word": "In",
+  "start": 58.92,
+  "end": 59.14
+ },
+ {
+  "word": "2018,",
+  "start": 59.14,
+  "end": 59.72
+ },
+ {
+  "word": "a",
+  "start": 59.72,
+  "end": 60.42
+ },
+ {
+  "word": "man",
+  "start": 60.42,
+  "end": 60.62
+ },
+ {
+  "word": "sealed",
+  "start": 60.62,
+  "end": 60.9
+ },
+ {
+  "word": "both",
+  "start": 60.9,
+  "end": 61.36
+ },
+ {
+  "word": "exits,",
+  "start": 61.36,
+  "end": 61.76
+ },
+ {
+  "word": "felt",
+  "start": 62.32,
+  "end": 62.48
+ },
+ {
+  "word": "a",
+  "start": 62.48,
+  "end": 62.64
+ },
+ {
+  "word": "pop",
+  "start": 62.64,
+  "end": 62.92
+ },
+ {
+  "word": "in",
+  "start": 62.92,
+  "end": 63.28
+ },
+ {
+  "word": "his",
+  "start": 63.28,
+  "end": 63.4
+ },
+ {
+  "word": "neck",
+  "start": 63.4,
+  "end": 63.74
+ },
+ {
+  "word": "and",
+  "start": 63.74,
+  "end": 64.32
+ },
+ {
+  "word": "tore",
+  "start": 64.32,
+  "end": 64.58
+ },
+ {
+  "word": "a",
+  "start": 64.58,
+  "end": 64.84
+ },
+ {
+  "word": "tiny",
+  "start": 64.84,
+  "end": 65.3
+ },
+ {
+  "word": "hole",
+  "start": 65.3,
+  "end": 65.74
+ },
+ {
+  "word": "in",
+  "start": 65.74,
+  "end": 66.04
+ },
+ {
+  "word": "his",
+  "start": 66.04,
+  "end": 66.16
+ },
+ {
+  "word": "throat.",
+  "start": 66.16,
+  "end": 66.46
+ },
+ {
+  "word": "His",
+  "start": 67.2,
+  "end": 67.28
+ },
+ {
+  "word": "neck",
+  "start": 67.28,
+  "end": 67.6
+ },
+ {
+  "word": "crackled",
+  "start": 67.6,
+  "end": 68.26
+ },
+ {
+  "word": "like",
+  "start": 68.26,
+  "end": 68.46
+ },
+ {
+  "word": "bubble",
+  "start": 68.46,
+  "end": 68.74
+ },
+ {
+  "word": "wrap,",
+  "start": 68.74,
+  "end": 69.06
+ },
+ {
+  "word": "a",
+  "start": 69.42,
+  "end": 69.78
+ },
+ {
+  "word": "week",
+  "start": 69.78,
+  "end": 69.98
+ },
+ {
+  "word": "in",
+  "start": 69.98,
+  "end": 70.14
+ },
+ {
+  "word": "hospital,",
+  "start": 70.14,
+  "end": 70.34
+ },
+ {
+  "word": "fed",
+  "start": 70.88,
+  "end": 70.96
+ },
+ {
+  "word": "through",
+  "start": 70.96,
+  "end": 71.18
+ },
+ {
+  "word": "a",
+  "start": 71.18,
+  "end": 71.28
+ },
+ {
+  "word": "tube,",
+  "start": 71.28,
+  "end": 71.48
+ },
+ {
+  "word": "and",
+  "start": 71.9,
+  "end": 72.08
+ },
+ {
+  "word": "he",
+  "start": 72.08,
+  "end": 72.18
+ },
+ {
+  "word": "recovered.",
+  "start": 72.18,
+  "end": 72.34
+ },
+ {
+  "word": "In",
+  "start": 73.44,
+  "end": 73.56
+ },
+ {
+  "word": "2023,",
+  "start": 73.56,
+  "end": 74.38
+ },
+ {
+  "word": "another",
+  "start": 74.82,
+  "end": 75.12
+ },
+ {
+  "word": "tore",
+  "start": 75.12,
+  "end": 75.44
+ },
+ {
+  "word": "a",
+  "start": 75.44,
+  "end": 75.7
+ },
+ {
+  "word": "two",
+  "start": 75.7,
+  "end": 76.0
+ },
+ {
+  "word": "millimeter",
+  "start": 76.0,
+  "end": 76.62
+ },
+ {
+  "word": "hole",
+  "start": 76.62,
+  "end": 76.94
+ },
+ {
+  "word": "in",
+  "start": 76.94,
+  "end": 77.2
+ },
+ {
+  "word": "a",
+  "start": 77.2,
+  "end": 77.24
+ },
+ {
+  "word": "man's",
+  "start": 77.24,
+  "end": 77.54
+ },
+ {
+  "word": "windpipe,",
+  "start": 77.54,
+  "end": 78.06
+ },
+ {
+  "word": "the",
+  "start": 78.62,
+  "end": 78.76
+ },
+ {
+  "word": "first",
+  "start": 78.76,
+  "end": 79.06
+ },
+ {
+  "word": "case",
+  "start": 79.06,
+  "end": 79.36
+ },
+ {
+  "word": "ever",
+  "start": 79.36,
+  "end": 79.88
+ },
+ {
+  "word": "recorded.",
+  "start": 79.88,
+  "end": 80.22
+ },
+ {
+  "word": "Scary?",
+  "start": 81.32,
+  "end": 81.66
+ },
+ {
+  "word": "Honest",
+  "start": 82.78,
+  "end": 82.78
+ },
+ {
+  "word": "part,",
+  "start": 82.78,
+  "end": 83.0
+ },
+ {
+  "word": "70",
+  "start": 83.44,
+  "end": 83.96
+ },
+ {
+  "word": "years",
+  "start": 83.96,
+  "end": 84.36
+ },
+ {
+  "word": "of",
+  "start": 84.36,
+  "end": 84.54
+ },
+ {
+  "word": "medical",
+  "start": 84.54,
+  "end": 84.74
+ },
+ {
+  "word": "reports",
+  "start": 84.74,
+  "end": 85.16
+ },
+ {
+  "word": "hold",
+  "start": 85.16,
+  "end": 85.72
+ },
+ {
+  "word": "just",
+  "start": 85.72,
+  "end": 86.02
+ },
+ {
+  "word": "52",
+  "start": 86.02,
+  "end": 86.62
+ },
+ {
+  "word": "sneeze",
+  "start": 86.62,
+  "end": 87.42
+ },
+ {
+  "word": "injuries.",
+  "start": 87.42,
+  "end": 87.76
+ },
+ {
+  "word": "Total.",
+  "start": 88.34,
+  "end": 88.64
+ },
+ {
+  "word": "Ear",
+  "start": 89.28,
+  "end": 89.46
+ },
+ {
+  "word": "drums,",
+  "start": 89.46,
+  "end": 89.78
+ },
+ {
+  "word": "blood",
+  "start": 90.1,
+  "end": 90.32
+ },
+ {
+  "word": "vessels,",
+  "start": 90.32,
+  "end": 90.64
+ },
+ {
+  "word": "even",
+  "start": 91.02,
+  "end": 91.1
+ },
+ {
+  "word": "ribs",
+  "start": 91.1,
+  "end": 91.42
+ },
+ {
+  "word": "have",
+  "start": 91.42,
+  "end": 91.74
+ },
+ {
+  "word": "been",
+  "start": 91.74,
+  "end": 91.88
+ },
+ {
+  "word": "hurt,",
+  "start": 91.88,
+  "end": 92.08
+ },
+ {
+  "word": "but",
+  "start": 92.58,
+  "end": 92.76
+ },
+ {
+  "word": "it",
+  "start": 92.76,
+  "end": 92.92
+ },
+ {
+  "word": "is",
+  "start": 92.92,
+  "end": 93.08
+ },
+ {
+  "word": "genuinely",
+  "start": 93.08,
+  "end": 93.62
+ },
+ {
+  "word": "rare,",
+  "start": 93.62,
+  "end": 94.24
+ },
+ {
+  "word": "and",
+  "start": 94.62,
+  "end": 94.76
+ },
+ {
+  "word": "nobody",
+  "start": 94.76,
+  "end": 95.28
+ },
+ {
+  "word": "is",
+  "start": 95.28,
+  "end": 95.6
+ },
+ {
+  "word": "known",
+  "start": 95.6,
+  "end": 95.9
+ },
+ {
+  "word": "to",
+  "start": 95.9,
+  "end": 96.18
+ },
+ {
+  "word": "have",
+  "start": 96.18,
+  "end": 96.32
+ },
+ {
+  "word": "died",
+  "start": 96.32,
+  "end": 96.58
+ },
+ {
+  "word": "from",
+  "start": 96.58,
+  "end": 96.96
+ },
+ {
+  "word": "holding",
+  "start": 96.96,
+  "end": 97.26
+ },
+ {
+  "word": "one",
+  "start": 97.26,
+  "end": 97.46
+ },
+ {
+  "word": "in.",
+  "start": 97.46,
+  "end": 97.64
+ },
+ {
+  "word": "So",
+  "start": 98.24,
+  "end": 98.4
+ },
+ {
+  "word": "don't",
+  "start": 98.4,
+  "end": 98.98
+ },
+ {
+  "word": "seal",
+  "start": 98.98,
+  "end": 99.14
+ },
+ {
+  "word": "the",
+  "start": 99.14,
+  "end": 99.32
+ },
+ {
+  "word": "cooker.",
+  "start": 99.32,
+  "end": 99.48
+ },
+ {
+  "word": "Let",
+  "start": 100.0,
+  "end": 100.06
+ },
+ {
+  "word": "it",
+  "start": 100.06,
+  "end": 100.18
+ },
+ {
+  "word": "whistle",
+  "start": 100.18,
+  "end": 100.44
+ },
+ {
+  "word": "into",
+  "start": 100.44,
+  "end": 101.16
+ },
+ {
+  "word": "a",
+  "start": 101.16,
+  "end": 101.3
+ },
+ {
+  "word": "tissue",
+  "start": 101.3,
+  "end": 101.52
+ },
+ {
+  "word": "or",
+  "start": 101.52,
+  "end": 102.04
+ },
+ {
+  "word": "your",
+  "start": 102.04,
+  "end": 102.18
+ },
+ {
+  "word": "elbow.",
+  "start": 102.18,
+  "end": 102.44
+ },
+ {
+  "word": "Polite",
+  "start": 103.48,
+  "end": 103.68
+ },
+ {
+  "word": "is",
+  "start": 103.68,
+  "end": 103.96
+ },
+ {
+  "word": "not",
+  "start": 103.96,
+  "end": 104.44
+ },
+ {
+  "word": "holding",
+  "start": 104.44,
+  "end": 104.84
+ },
+ {
+  "word": "it",
+  "start": 104.84,
+  "end": 105.1
+ },
+ {
+  "word": "in.",
+  "start": 105.1,
+  "end": 105.26
+ },
+ {
+  "word": "Polite",
+  "start": 105.78,
+  "end": 106.2
+ },
+ {
+  "word": "is",
+  "start": 106.2,
+  "end": 106.62
+ },
+ {
+  "word": "aiming",
+  "start": 106.62,
+  "end": 106.96
+ },
+ {
+  "word": "it.",
+  "start": 106.96,
+  "end": 107.3
+ },
+ {
+  "word": "Polite",
+  "start": 107.3,
+  "end": 107.3
+ },
+ {
+  "word": "is",
+  "start": 107.3,
+  "end": 107.3
+ },
+ {
+  "word": "aiming",
+  "start": 107.3,
+  "end": 107.3
+ },
+ {
+  "word": "it",
+  "start": 107.3,
+  "end": 107.4
+ },
+ {
+  "word": "in.",
+  "start": 107.4,
+  "end": 107.5
+ }
+]
