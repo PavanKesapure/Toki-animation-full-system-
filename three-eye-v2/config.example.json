@@ -1,0 +1,13 @@
+{
+  "fps": 30,
+  "segments": { "front": 4.0, "wiper": 4.5, "explode": 6.0, "merge": 4.0 },
+  "show": { "title": false, "badge": false, "corneaLabel": true, "finalLabel": true },
+  "labels": {
+    "lid":    { "t": "Eyelid = wiper", "s": "spreads the tear film" },
+    "oil":    { "t": "Oil layer",   "s": "stops evaporation",  "chip": "1" },
+    "water":  { "t": "Water layer", "s": "oxygen + nutrients", "chip": "2" },
+    "mucin":  { "t": "Mucin layer", "s": "grips the cornea",   "chip": "3" },
+    "cornea": { "t": "Cornea",      "s": "clear window of the eye" },
+    "final":  { "t": "Blink = fresh tear film", "s": "every 3–4 seconds" }
+  }
+}

@@ -1,0 +1,40 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{width:1920px;height:1080px;overflow:hidden;
+    font-family:"Noto Sans","DejaVu Sans",sans-serif;
+    background:radial-gradient(1250px 820px at 50% 42%, #2e2c5c 0%, #1c1b3c 55%, #100f24 100%);}
+  #c{position:absolute;inset:0}
+  #vig{position:absolute;inset:0;pointer-events:none;
+    background:radial-gradient(ellipse at center, transparent 52%, rgba(5,4,18,.58) 100%);}
+  #focus{position:absolute;inset:0;pointer-events:none;opacity:0;
+    background:radial-gradient(ellipse at center, transparent 38%, rgba(6,5,20,.72) 96%);}
+  #leaders{position:absolute;inset:0;pointer-events:none}
+  .label{position:absolute;transform:translate(-50%,-50%);white-space:nowrap;width:392px;
+    background:linear-gradient(160deg, rgba(24,22,52,.92), rgba(13,12,32,.90));
+    border:1.5px solid rgba(255,255,255,.18);border-left:7px solid #fff;border-radius:18px;
+    padding:17px 24px 19px 22px;color:#fff;opacity:0;
+    box-shadow:0 14px 38px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,255,255,.10)}
+  .label .t{font-size:37px;font-weight:800;letter-spacing:.2px;line-height:1.12}
+  .label .s{font-size:25px;font-weight:600;color:#c9c6ee;margin-top:4px;line-height:1.2}
+  .label .chip{display:inline-flex;align-items:center;justify-content:center;
+    width:34px;height:34px;border-radius:50%;margin-right:13px;vertical-align:-4px;
+    font-size:21px;font-weight:800;color:#14122e}
+  #title{position:absolute;left:72px;top:58px;color:#fff;opacity:0;
+    text-shadow:0 4px 24px rgba(0,0,0,.6)}
+  #title .t{font-size:56px;font-weight:800;letter-spacing:.5px}
+  #title .s{font-size:30px;font-weight:700;color:#ffb84d;margin-top:2px}
+  #badge{position:absolute;right:44px;bottom:40px;background:#1d9e75;color:#fff;font-weight:800;
+    font-size:30px;padding:12px 26px;border-radius:14px;letter-spacing:1px;display:none}
+</style></head>
+<body>
+<canvas id="c" width="1920" height="1080"></canvas>
+<svg id="leaders" width="1920" height="1080"></svg>
+<div id="vig"></div><div id="focus"></div>
+<div id="title"><div class="t"></div><div class="s"></div></div>
+<div id="labels"></div>
+<div id="badge"></div>
+<script type="importmap">{"imports":{"three":"./lib/three.module.js"}}</script>
+<script type="module" src="./main.js"></script>
+</body></html>
