@@ -37,7 +37,7 @@ htmlFile = path.resolve(htmlFile);
 const root = path.dirname(htmlFile);
 
 const { chromium } = await import(
-  process.env.PLAYWRIGHT_PATH || '/home/hatch/workspace/bench-dof/node_modules/playwright/index.mjs');
+  process.env.PLAYWRIGHT_PATH || 'playwright');
 
 const mime = { '.js': 'text/javascript', '.html': 'text/html', '.css': 'text/css',
                '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg' };

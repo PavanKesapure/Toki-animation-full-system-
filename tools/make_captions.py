@@ -16,11 +16,11 @@ import argparse, json
 STYLES = {
     # PlayRes 1920x1080, sentence-case chunks of ~7 words, lower third, clean
     "longform": dict(playres=(1920, 1080), chunk=7, upper=False,
-                     style="Style: Cap,DejaVu Sans,54,&H00FFFFFF,&H0000D7FF,&H00140F24,&H64000000,"
+                     style="Style: Cap,DejaVu Sans,54,&H0000D7FF,&H00FFFFFF,&H00140F24,&H64000000,"
                            "-1,0,0,0,100,100,0,0,1,4,1,2,120,120,64,1"),
     # PlayRes 1080x1920, 2-3 word UPPERCASE karaoke chunks, mid-lower safe zone
     "shorts": dict(playres=(1080, 1920), chunk=3, upper=True,
-                   style="Style: Cap,DejaVu Sans,84,&H00FFFFFF,&H0000D7FF,&H00140F24,&H64000000,"
+                   style="Style: Cap,DejaVu Sans,84,&H0000D7FF,&H00FFFFFF,&H00140F24,&H64000000,"
                          "-1,0,0,0,100,100,0,0,1,6,2,2,60,60,420,1"),
 }
 
@@ -46,8 +46,14 @@ def main():
              "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"]
     for i in range(0, len(words), cfg["chunk"]):
         grp = words[i:i + cfg["chunk"]]
-        text = " ".join(w["word"].strip() for w in grp)
-        if cfg["upper"]: text = text.upper()
+        # karaoke: per-word \k fill timing (centiseconds) from word timings
+        parts = []
+        for w in grp:
+            dur_cs = max(1, round((w["end"] - w["start"]) * 100))
+            word = w["word"].strip()
+            if cfg["upper"]: word = word.upper()
+            parts.append(f"{{\\k{dur_cs}}}{word}")
+        text = " ".join(parts)
         fade = "{\\fad(40,40)}" if a.style == "shorts" else ""
         lines.append(f"Dialogue: 0,{ts(grp[0]['start'])},{ts(grp[-1]['end'])},Cap,,0,0,0,,{fade}{text}")
     open(a.out, "w").write("\n".join(lines) + "\n")

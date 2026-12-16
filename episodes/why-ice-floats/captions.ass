@@ -1,0 +1,27 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,DejaVu Sans,54,&H0000D7FF,&H00FFFFFF,&H00140F24,&H64000000,-1,0,0,0,100,100,0,0,1,4,1,2,120,120,64,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.80,Cap,,0,0,0,,{\k38}Drop {\k16}an {\k18}ice {\k16}cube {\k22}in {\k32}water {\k38}and
+Dialogue: 0,0:00:01.80,0:00:05.26,Cap,,0,0,0,,{\k36}it {\k36}refuses {\k36}to {\k36}sink. {\k28}Why? {\k38}Most {\k44}solids
+Dialogue: 0,0:00:05.26,0:00:07.22,Cap,,0,0,0,,{\k30}shrink {\k16}when {\k18}they {\k28}freeze. {\k6}Water {\k24}does {\k20}the
+Dialogue: 0,0:00:07.22,0:00:10.14,Cap,,0,0,0,,{\k22}opposite. {\k22}As {\k26}water {\k58}cools, {\k18}its {\k48}molecules {\k48}slow
+Dialogue: 0,0:00:10.14,0:00:12.28,Cap,,0,0,0,,{\k30}down {\k32}and {\k26}lock {\k22}into {\k28}an {\k46}open, {\k30}crystal
+Dialogue: 0,0:00:12.28,0:00:15.20,Cap,,0,0,0,,{\k48}cage. {\k28}That {\k38}cage {\k32}holds {\k34}them {\k24}farther {\k44}apart
+Dialogue: 0,0:00:15.20,0:00:17.36,Cap,,0,0,0,,{\k30}than {\k22}liquid {\k30}water {\k40}does. {\k28}So {\k18}the {\k26}same
+Dialogue: 0,0:00:17.36,0:00:19.44,Cap,,0,0,0,,{\k18}water {\k24}takes {\k22}up {\k36}about {\k40}9 {\k36}% {\k32}more
+Dialogue: 0,0:00:19.44,0:00:22.24,Cap,,0,0,0,,{\k32}space {\k24}as {\k34}ice. {\k24}More {\k38}space, {\k28}same {\k32}weight,
+Dialogue: 0,0:00:22.42,0:00:25.98,Cap,,0,0,0,,{\k40}means {\k36}lower {\k34}density. {\k42}About {\k40}0 {\k72}.92 {\k60}versus
+Dialogue: 0,0:00:25.98,0:00:28.92,Cap,,0,0,0,,{\k48}1 {\k52}.0 {\k24}for {\k24}water. {\k28}So {\k30}roughly {\k34}a
+Dialogue: 0,0:00:28.92,0:00:30.54,Cap,,0,0,0,,{\k20}tenth {\k20}of {\k12}the {\k24}cube {\k26}pokes {\k36}above {\k24}the
+Dialogue: 0,0:00:30.54,0:00:32.98,Cap,,0,0,0,,{\k22}surface {\k48}and {\k12}the {\k26}rest {\k24}hides {\k40}below. {\k4}Ice
+Dialogue: 0,0:00:32.98,0:00:35.26,Cap,,0,0,0,,{\k36}doesn't {\k24}float {\k24}because {\k34}it's {\k30}light, {\k20}it {\k26}floats
+Dialogue: 0,0:00:35.26,0:00:36.86,Cap,,0,0,0,,{\k46}because {\k40}freezing {\k30}made {\k26}it {\k18}bigger.

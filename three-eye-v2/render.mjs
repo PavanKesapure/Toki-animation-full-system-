@@ -7,7 +7,7 @@
 // Defaults: --out frames, all frames of the configured duration at config fps.
 // --times renders stills named t<seconds>.jpg (for QA). RESUME=1 also works.
 // Config JSON is merged over defaults in web/main.js (segments, labels, show…).
-import { chromium } from '/home/hatch/workspace/bench-dof/node_modules/playwright/index.mjs';
+import { chromium } from 'playwright';
 import http from 'http'; import fs from 'fs'; import path from 'path';
 import { fileURLToPath } from 'url';
 

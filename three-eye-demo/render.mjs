@@ -1,5 +1,5 @@
 // usage: node render.mjs <outdir> <frames "a-b" or "1,2,3"> [quality]
-import { chromium } from '/home/hatch/workspace/bench-dof/node_modules/playwright/index.mjs';
+import { chromium } from 'playwright';
 import http from 'http'; import fs from 'fs'; import path from 'path';
 import { fileURLToPath } from 'url';
 const here = path.dirname(fileURLToPath(import.meta.url));

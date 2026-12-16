@@ -14,5 +14,8 @@
     "gsap": "3.15.1",
     "hyperframes": "0.10.46",
     "lucide-static": "1.92.0"
+  },
+  "devDependencies": {
+    "playwright": "^1.49.1"
   }
 }

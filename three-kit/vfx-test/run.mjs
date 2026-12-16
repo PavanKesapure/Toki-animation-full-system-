@@ -2,7 +2,7 @@
 // Sequential only (one Chromium, one page). Run from animation-studio/:
 //   node three-kit/vfx-test/run.mjs
 // Frames -> three-kit/vfx-test/frames/. Exit 1 if determinism fails.
-import { chromium } from '/home/hatch/workspace/bench-dof/node_modules/playwright/index.mjs';
+import { chromium } from 'playwright';
 import http from 'http'; import fs from 'fs'; import path from 'path'; import crypto from 'crypto';
 import { fileURLToPath } from 'url';
 

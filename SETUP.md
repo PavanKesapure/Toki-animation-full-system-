@@ -46,6 +46,7 @@ band rakho.
 git clone https://github.com/PavanKesapure/Toki-animation-full-system-.git
 cd Toki-animation-full-system-
 npm install
+npx playwright install chromium   # 3D insert render + layout QA ke liye (playwright devDep hai; pehle ye hardcoded path tha, doosri machine par fail hota tha)
 python3 -m venv .venv && .venv/bin/pip install pillow numpy  # Ubuntu/Debian par seedha pip PEP 668 se fail hota hai; venv use karo (ya packages pehle se installed hon to skip)
 ./node_modules/.bin/hyperframes doctor
 ```
@@ -131,7 +132,7 @@ HUD/labels ke liye. 2D-only video sirf user ke saaf order par.
    (`episodes/lightning-strikes-up/PLAN.md` format dekho).
 3. **Narration:** koi bhi TTS use karo (hamari channel voice Muse ki
    `avocado_v2:casper`, speed 122 hai). Audio ko episode folder mein rakho,
-   word timing ke liye `words.json` banao (lightning wala example hai).
+   word timing ke liye `python3 tools/make_words.py narration.mp3 --out words.json` chalao (faster-whisper chahiye: venv mein `pip install faster-whisper`).
 4. **Composition:** `compositions/hello-mascot.html` copy karke apni
    `compositions/meri-video.html` banao — Toki `assets/mascot.js` se aata
    hai, animation GSAP timeline mein likho, `motion/motion.js` ke ready
@@ -142,7 +143,7 @@ HUD/labels ke liye. 2D-only video sirf user ke saaf order par.
    ke liye `assets/mascot.js` se shuru karo. Dhyaan do: `mascot.js` sirf animation helpers hai (wave/bob/expression/point); Toki ka SVG `compositions/hello-mascot.html` se copy karke apni composition mein inline karna padta hai.
 5. **3D inserts (default, poori explanation):** `three-kit/` dekho — `kit.js` camera + labels,
    `vfx.js` particles. Episode ke `web/` folder mein insert page banta hai,
-   `render.mjs` frames render karta hai.
+   frames generic tool se render hote hain: `node tools/render_insert.mjs episodes/<ep>/web/index.html --config episodes/<ep>/configs/insert1.json --out episodes/<ep>/frames` (page ko `window.ready/setConfig/renderTime/renderFrame` dena hota hai; `--times 1,5,10` QA stills ke liye).
 6. **QA + render:** `node tools/layout-qa.mjs` se check (FAILS 0), phir
    Step 2 wale render command se video banao.
 7. **Audio jodo:** music `python3 tools/make_bed.py`, captions

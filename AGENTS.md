@@ -53,7 +53,7 @@ world/              world.js layered parallax environments
 mascot-v3/          Toki rig: SVG, 10 expressions, 18 poses, lip-sync, acting.js
 compositions/       HyperFrames HTML compositions (hello-mascot.html = sample)
 templates/          script, title/description, caption templates
-tools/              layout-qa.mjs (QA gate), make_bed.py (music),
+tools/              layout-qa.mjs (QA gate), render_insert.mjs (generic 3D frame renderer), make_words.py (word timings), make_bed.py (music),
                     make_captions.py, make_mascot_sheet.py, embed_mascot.py
 episodes/<name>/    per-episode PLAN, script, research, brief, scripts, web/
 ASSETS-MANIFEST.md  binary assets NOT in repo + how to regenerate each
@@ -62,7 +62,8 @@ ASSETS-MANIFEST.md  binary assets NOT in repo + how to regenerate each
 ## Setup (once)
 
 ```bash
-npm install                      # HyperFrames 0.10.46 + GSAP 3.15.1 pinned
+npm install
+npx playwright install chromium   # 3D insert render + layout QA ke liye (playwright devDep hai; pehle ye hardcoded path tha, doosri machine par fail hota tha)                      # HyperFrames 0.10.46 + GSAP 3.15.1 pinned
 python3 -m venv .venv && .venv/bin/pip install pillow numpy  # Ubuntu/Debian par seedha pip PEP 668 se fail hota hai; venv use karo (ya packages pehle se installed hon to skip)
 ./node_modules/.bin/hyperframes doctor
 # NOTE (2026-12-16 OpenCode test mein verify): render file nahi, project

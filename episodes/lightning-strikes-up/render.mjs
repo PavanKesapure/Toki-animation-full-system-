@@ -12,7 +12,7 @@
 // (PLAN durations until build_episode.py locks them from words.json).
 // Default out: insert<N>-frames. --times = QA stills t<seconds>.jpg.
 // RESUME=1 also works. Never run while another render is going (4 cores).
-import { chromium } from '/home/hatch/workspace/bench-dof/node_modules/playwright/index.mjs';
+import { chromium } from 'playwright';
 import http from 'http'; import fs from 'fs'; import path from 'path';
 import { fileURLToPath } from 'url';
 
