@@ -1,0 +1,1842 @@
+[
+ {
+  "word": "Tonight,",
+  "start": 0.0,
+  "end": 0.3
+ },
+ {
+  "word": "look",
+  "start": 0.6,
+  "end": 0.9
+ },
+ {
+  "word": "up.",
+  "start": 0.9,
+  "end": 1.12
+ },
+ {
+  "word": "The",
+  "start": 1.6,
+  "end": 1.68
+ },
+ {
+  "word": "moon",
+  "start": 1.68,
+  "end": 1.84
+ },
+ {
+  "word": "is",
+  "start": 1.84,
+  "end": 2.2
+ },
+ {
+  "word": "just",
+  "start": 2.2,
+  "end": 2.5
+ },
+ {
+  "word": "gone.",
+  "start": 2.5,
+  "end": 3.62
+ },
+ {
+  "word": "No",
+  "start": 4.48,
+  "end": 4.66
+ },
+ {
+  "word": "explosion,",
+  "start": 4.66,
+  "end": 4.96
+ },
+ {
+  "word": "no",
+  "start": 5.5,
+  "end": 5.66
+ },
+ {
+  "word": "crash.",
+  "start": 5.66,
+  "end": 5.9
+ },
+ {
+  "word": "For",
+  "start": 6.64,
+  "end": 6.74
+ },
+ {
+  "word": "seven",
+  "start": 6.74,
+  "end": 7.06
+ },
+ {
+  "word": "nights,",
+  "start": 7.06,
+  "end": 7.42
+ },
+ {
+  "word": "it's",
+  "start": 7.44,
+  "end": 7.84
+ },
+ {
+  "word": "simply",
+  "start": 7.84,
+  "end": 8.16
+ },
+ {
+  "word": "not",
+  "start": 8.16,
+  "end": 9.28
+ },
+ {
+  "word": "there.",
+  "start": 9.28,
+  "end": 9.56
+ },
+ {
+  "word": "And",
+  "start": 10.28,
+  "end": 10.42
+ },
+ {
+  "word": "for",
+  "start": 10.42,
+  "end": 10.64
+ },
+ {
+  "word": "about",
+  "start": 10.64,
+  "end": 10.78
+ },
+ {
+  "word": "one",
+  "start": 10.78,
+  "end": 11.06
+ },
+ {
+  "word": "second,",
+  "start": 11.06,
+  "end": 11.5
+ },
+ {
+  "word": "you'd",
+  "start": 11.76,
+  "end": 12.0
+ },
+ {
+  "word": "still",
+  "start": 12.0,
+  "end": 12.22
+ },
+ {
+  "word": "see",
+  "start": 12.22,
+  "end": 12.46
+ },
+ {
+  "word": "it,",
+  "start": 12.46,
+  "end": 12.64
+ },
+ {
+  "word": "because",
+  "start": 12.88,
+  "end": 13.12
+ },
+ {
+  "word": "its",
+  "start": 13.12,
+  "end": 13.42
+ },
+ {
+  "word": "light",
+  "start": 13.42,
+  "end": 13.7
+ },
+ {
+  "word": "was",
+  "start": 13.7,
+  "end": 13.94
+ },
+ {
+  "word": "already",
+  "start": 13.94,
+  "end": 14.44
+ },
+ {
+  "word": "on",
+  "start": 14.44,
+  "end": 14.68
+ },
+ {
+  "word": "its",
+  "start": 14.68,
+  "end": 14.8
+ },
+ {
+  "word": "way.",
+  "start": 14.8,
+  "end": 15.0
+ },
+ {
+  "word": "Night",
+  "start": 15.72,
+  "end": 15.92
+ },
+ {
+  "word": "one",
+  "start": 15.92,
+  "end": 16.16
+ },
+ {
+  "word": "is",
+  "start": 16.16,
+  "end": 16.46
+ },
+ {
+  "word": "the",
+  "start": 16.46,
+  "end": 16.6
+ },
+ {
+  "word": "darkest",
+  "start": 16.6,
+  "end": 17.02
+ },
+ {
+  "word": "night",
+  "start": 17.02,
+  "end": 17.4
+ },
+ {
+  "word": "most",
+  "start": 17.4,
+  "end": 17.66
+ },
+ {
+  "word": "of",
+  "start": 17.66,
+  "end": 17.88
+ },
+ {
+  "word": "us",
+  "start": 17.88,
+  "end": 18.0
+ },
+ {
+  "word": "have",
+  "start": 18.0,
+  "end": 18.12
+ },
+ {
+  "word": "ever",
+  "start": 18.12,
+  "end": 18.52
+ },
+ {
+  "word": "seen.",
+  "start": 18.52,
+  "end": 18.82
+ },
+ {
+  "word": "A",
+  "start": 19.46,
+  "end": 19.54
+ },
+ {
+  "word": "full",
+  "start": 19.54,
+  "end": 19.72
+ },
+ {
+  "word": "moon",
+  "start": 19.72,
+  "end": 19.98
+ },
+ {
+  "word": "only",
+  "start": 19.98,
+  "end": 20.52
+ },
+ {
+  "word": "gives",
+  "start": 20.52,
+  "end": 20.74
+ },
+ {
+  "word": "us",
+  "start": 20.74,
+  "end": 20.92
+ },
+ {
+  "word": "a",
+  "start": 20.92,
+  "end": 21.04
+ },
+ {
+  "word": "whisper",
+  "start": 21.04,
+  "end": 21.36
+ },
+ {
+  "word": "of",
+  "start": 21.36,
+  "end": 21.66
+ },
+ {
+  "word": "light,",
+  "start": 21.66,
+  "end": 21.84
+ },
+ {
+  "word": "about",
+  "start": 22.2,
+  "end": 22.36
+ },
+ {
+  "word": "a",
+  "start": 22.36,
+  "end": 22.46
+ },
+ {
+  "word": "tenth",
+  "start": 22.46,
+  "end": 22.78
+ },
+ {
+  "word": "of",
+  "start": 22.78,
+  "end": 23.0
+ },
+ {
+  "word": "a",
+  "start": 23.0,
+  "end": 23.06
+ },
+ {
+  "word": "luxe,",
+  "start": 23.06,
+  "end": 23.54
+ },
+ {
+  "word": "but",
+  "start": 23.64,
+  "end": 23.92
+ },
+ {
+  "word": "lose",
+  "start": 23.92,
+  "end": 24.14
+ },
+ {
+  "word": "it,",
+  "start": 24.14,
+  "end": 24.44
+ },
+ {
+  "word": "and",
+  "start": 24.74,
+  "end": 24.96
+ },
+ {
+  "word": "the",
+  "start": 24.96,
+  "end": 25.06
+ },
+ {
+  "word": "ground",
+  "start": 25.06,
+  "end": 25.3
+ },
+ {
+  "word": "goes",
+  "start": 25.3,
+  "end": 25.5
+ },
+ {
+  "word": "almost",
+  "start": 25.5,
+  "end": 25.8
+ },
+ {
+  "word": "black.",
+  "start": 25.8,
+  "end": 26.26
+ },
+ {
+  "word": "But",
+  "start": 26.94,
+  "end": 27.18
+ },
+ {
+  "word": "look",
+  "start": 27.18,
+  "end": 27.32
+ },
+ {
+  "word": "up,",
+  "start": 27.32,
+  "end": 27.56
+ },
+ {
+  "word": "and",
+  "start": 27.84,
+  "end": 28.12
+ },
+ {
+  "word": "the",
+  "start": 28.12,
+  "end": 28.22
+ },
+ {
+  "word": "sky",
+  "start": 28.22,
+  "end": 28.48
+ },
+ {
+  "word": "does",
+  "start": 28.48,
+  "end": 28.78
+ },
+ {
+  "word": "the",
+  "start": 28.78,
+  "end": 28.94
+ },
+ {
+  "word": "opposite.",
+  "start": 28.94,
+  "end": 29.38
+ },
+ {
+  "word": "Faint",
+  "start": 29.38,
+  "end": 30.34
+ },
+ {
+  "word": "stars",
+  "start": 30.34,
+  "end": 30.7
+ },
+ {
+  "word": "you'd",
+  "start": 30.7,
+  "end": 31.12
+ },
+ {
+  "word": "never",
+  "start": 31.12,
+  "end": 31.46
+ },
+ {
+  "word": "normally",
+  "start": 31.46,
+  "end": 31.9
+ },
+ {
+  "word": "see",
+  "start": 31.9,
+  "end": 32.26
+ },
+ {
+  "word": "suddenly",
+  "start": 32.26,
+  "end": 32.84
+ },
+ {
+  "word": "appear,",
+  "start": 32.84,
+  "end": 33.24
+ },
+ {
+  "word": "because",
+  "start": 33.98,
+  "end": 34.24
+ },
+ {
+  "word": "the",
+  "start": 34.24,
+  "end": 34.38
+ },
+ {
+  "word": "weirdest",
+  "start": 34.38,
+  "end": 34.86
+ },
+ {
+  "word": "change",
+  "start": 34.86,
+  "end": 35.12
+ },
+ {
+  "word": "isn't",
+  "start": 35.12,
+  "end": 35.8
+ },
+ {
+  "word": "in",
+  "start": 35.8,
+  "end": 35.92
+ },
+ {
+  "word": "the",
+  "start": 35.92,
+  "end": 36.02
+ },
+ {
+  "word": "sky.",
+  "start": 36.02,
+  "end": 36.24
+ },
+ {
+  "word": "It's",
+  "start": 36.84,
+  "end": 37.08
+ },
+ {
+  "word": "in",
+  "start": 37.08,
+  "end": 37.18
+ },
+ {
+  "word": "the",
+  "start": 37.18,
+  "end": 37.26
+ },
+ {
+  "word": "ocean.",
+  "start": 37.26,
+  "end": 37.5
+ },
+ {
+  "word": "The",
+  "start": 38.32,
+  "end": 38.44
+ },
+ {
+  "word": "moon's",
+  "start": 38.44,
+  "end": 38.84
+ },
+ {
+  "word": "gravity",
+  "start": 38.84,
+  "end": 39.1
+ },
+ {
+  "word": "stretches",
+  "start": 39.1,
+  "end": 39.8
+ },
+ {
+  "word": "the",
+  "start": 39.8,
+  "end": 40.24
+ },
+ {
+  "word": "oceans",
+  "start": 40.24,
+  "end": 40.42
+ },
+ {
+  "word": "into",
+  "start": 40.42,
+  "end": 40.84
+ },
+ {
+  "word": "two",
+  "start": 40.84,
+  "end": 41.14
+ },
+ {
+  "word": "bulges,",
+  "start": 41.14,
+  "end": 41.68
+ },
+ {
+  "word": "and",
+  "start": 42.0,
+  "end": 42.18
+ },
+ {
+  "word": "Earth",
+  "start": 42.18,
+  "end": 42.46
+ },
+ {
+  "word": "spins",
+  "start": 42.46,
+  "end": 42.82
+ },
+ {
+  "word": "through",
+  "start": 42.82,
+  "end": 43.28
+ },
+ {
+  "word": "them,",
+  "start": 43.28,
+  "end": 43.5
+ },
+ {
+  "word": "giving",
+  "start": 43.78,
+  "end": 43.98
+ },
+ {
+  "word": "most",
+  "start": 43.98,
+  "end": 44.2
+ },
+ {
+  "word": "coasts",
+  "start": 44.2,
+  "end": 44.48
+ },
+ {
+  "word": "two",
+  "start": 44.48,
+  "end": 45.02
+ },
+ {
+  "word": "high",
+  "start": 45.02,
+  "end": 45.38
+ },
+ {
+  "word": "tides",
+  "start": 45.38,
+  "end": 45.54
+ },
+ {
+  "word": "a",
+  "start": 45.54,
+  "end": 45.82
+ },
+ {
+  "word": "day.",
+  "start": 45.82,
+  "end": 45.96
+ },
+ {
+  "word": "So,",
+  "start": 46.46,
+  "end": 46.66
+ },
+ {
+  "word": "no",
+  "start": 46.84,
+  "end": 47.02
+ },
+ {
+  "word": "moon,",
+  "start": 47.02,
+  "end": 47.22
+ },
+ {
+  "word": "no",
+  "start": 47.56,
+  "end": 47.72
+ },
+ {
+  "word": "tides,",
+  "start": 47.72,
+  "end": 47.94
+ },
+ {
+  "word": "right?",
+  "start": 48.14,
+  "end": 48.3
+ },
+ {
+  "word": "Wrong.",
+  "start": 48.86,
+  "end": 49.18
+ },
+ {
+  "word": "The",
+  "start": 49.92,
+  "end": 49.96
+ },
+ {
+  "word": "sun",
+  "start": 49.96,
+  "end": 50.3
+ },
+ {
+  "word": "pulls",
+  "start": 50.3,
+  "end": 50.76
+ },
+ {
+  "word": "tides,",
+  "start": 50.76,
+  "end": 51.02
+ },
+ {
+  "word": "too.",
+  "start": 51.34,
+  "end": 51.48
+ },
+ {
+  "word": "The",
+  "start": 51.92,
+  "end": 52.18
+ },
+ {
+  "word": "sun",
+  "start": 52.18,
+  "end": 52.34
+ },
+ {
+  "word": "is",
+  "start": 52.34,
+  "end": 52.5
+ },
+ {
+  "word": "far",
+  "start": 52.5,
+  "end": 52.8
+ },
+ {
+  "word": "bigger,",
+  "start": 52.8,
+  "end": 53.24
+ },
+ {
+  "word": "but",
+  "start": 53.58,
+  "end": 53.78
+ },
+ {
+  "word": "so",
+  "start": 53.78,
+  "end": 54.12
+ },
+ {
+  "word": "much",
+  "start": 54.12,
+  "end": 54.4
+ },
+ {
+  "word": "farther",
+  "start": 54.4,
+  "end": 54.7
+ },
+ {
+  "word": "away",
+  "start": 54.7,
+  "end": 55.14
+ },
+ {
+  "word": "that",
+  "start": 55.14,
+  "end": 55.54
+ },
+ {
+  "word": "its",
+  "start": 55.54,
+  "end": 55.74
+ },
+ {
+  "word": "tide",
+  "start": 55.74,
+  "end": 56.1
+ },
+ {
+  "word": "is",
+  "start": 56.1,
+  "end": 56.28
+ },
+ {
+  "word": "only",
+  "start": 56.28,
+  "end": 56.6
+ },
+ {
+  "word": "about",
+  "start": 56.6,
+  "end": 56.84
+ },
+ {
+  "word": "46",
+  "start": 56.84,
+  "end": 57.38
+ },
+ {
+  "word": "%",
+  "start": 57.38,
+  "end": 58.06
+ },
+ {
+  "word": "of",
+  "start": 58.06,
+  "end": 58.3
+ },
+ {
+  "word": "the",
+  "start": 58.3,
+  "end": 58.36
+ },
+ {
+  "word": "moons.",
+  "start": 58.36,
+  "end": 58.6
+ },
+ {
+  "word": "So,",
+  "start": 59.08,
+  "end": 59.36
+ },
+ {
+  "word": "the",
+  "start": 59.36,
+  "end": 59.36
+ },
+ {
+  "word": "sun",
+  "start": 59.36,
+  "end": 59.36
+ },
+ {
+  "word": "is",
+  "start": 59.36,
+  "end": 59.36
+ },
+ {
+  "word": "far",
+  "start": 59.36,
+  "end": 59.36
+ },
+ {
+  "word": "bigger,",
+  "start": 59.36,
+  "end": 59.36
+ },
+ {
+  "word": "but",
+  "start": 59.36,
+  "end": 59.36
+ },
+ {
+  "word": "so",
+  "start": 59.36,
+  "end": 59.36
+ },
+ {
+  "word": "much",
+  "start": 59.36,
+  "end": 59.36
+ },
+ {
+  "word": "farther",
+  "start": 59.36,
+  "end": 59.36
+ },
+ {
+  "word": "away",
+  "start": 59.36,
+  "end": 59.36
+ },
+ {
+  "word": "that",
+  "start": 59.36,
+  "end": 59.36
+ },
+ {
+  "word": "its",
+  "start": 59.36,
+  "end": 59.36
+ },
+ {
+  "word": "tide",
+  "start": 59.36,
+  "end": 59.36
+ },
+ {
+  "word": "is",
+  "start": 59.36,
+  "end": 59.36
+ },
+ {
+  "word": "only",
+  "start": 59.36,
+  "end": 59.36
+ },
+ {
+  "word": "about",
+  "start": 59.36,
+  "end": 59.36
+ },
+ {
+  "word": "46",
+  "start": 59.36,
+  "end": 59.36
+ },
+ {
+  "word": "%",
+  "start": 59.36,
+  "end": 59.36
+ },
+ {
+  "word": "of",
+  "start": 59.36,
+  "end": 59.36
+ },
+ {
+  "word": "the",
+  "start": 59.36,
+  "end": 59.36
+ },
+ {
+  "word": "moons.",
+  "start": 59.36,
+  "end": 59.36
+ },
+ {
+  "word": "So",
+  "start": 59.36,
+  "end": 59.4
+ },
+ {
+  "word": "the",
+  "start": 59.4,
+  "end": 59.6
+ },
+ {
+  "word": "biggest",
+  "start": 59.6,
+  "end": 59.9
+ },
+ {
+  "word": "tides",
+  "start": 59.9,
+  "end": 60.24
+ },
+ {
+  "word": "shrink",
+  "start": 60.24,
+  "end": 60.64
+ },
+ {
+  "word": "to",
+  "start": 60.64,
+  "end": 60.88
+ },
+ {
+  "word": "roughly",
+  "start": 60.88,
+  "end": 61.2
+ },
+ {
+  "word": "a",
+  "start": 61.2,
+  "end": 61.34
+ },
+ {
+  "word": "third,",
+  "start": 61.34,
+  "end": 61.64
+ },
+ {
+  "word": "and",
+  "start": 62.08,
+  "end": 62.28
+ },
+ {
+  "word": "high",
+  "start": 62.28,
+  "end": 62.52
+ },
+ {
+  "word": "tide",
+  "start": 62.52,
+  "end": 62.76
+ },
+ {
+  "word": "starts",
+  "start": 62.76,
+  "end": 63.06
+ },
+ {
+  "word": "following",
+  "start": 63.06,
+  "end": 63.52
+ },
+ {
+  "word": "the",
+  "start": 63.52,
+  "end": 63.7
+ },
+ {
+  "word": "sun",
+  "start": 63.7,
+  "end": 63.98
+ },
+ {
+  "word": "instead",
+  "start": 63.98,
+  "end": 64.56
+ },
+ {
+  "word": "of",
+  "start": 64.56,
+  "end": 64.84
+ },
+ {
+  "word": "the",
+  "start": 64.84,
+  "end": 64.92
+ },
+ {
+  "word": "moon.",
+  "start": 64.92,
+  "end": 65.1
+ },
+ {
+  "word": "The",
+  "start": 65.76,
+  "end": 65.9
+ },
+ {
+  "word": "shore",
+  "start": 65.9,
+  "end": 66.1
+ },
+ {
+  "word": "still",
+  "start": 66.1,
+  "end": 66.44
+ },
+ {
+  "word": "breathes",
+  "start": 66.44,
+  "end": 67.16
+ },
+ {
+  "word": "just",
+  "start": 67.16,
+  "end": 67.38
+ },
+ {
+  "word": "quietly,",
+  "start": 67.38,
+  "end": 68.04
+ },
+ {
+  "word": "and",
+  "start": 68.8,
+  "end": 69.0
+ },
+ {
+  "word": "everything",
+  "start": 69.0,
+  "end": 69.52
+ },
+ {
+  "word": "that",
+  "start": 69.52,
+  "end": 69.78
+ },
+ {
+  "word": "times",
+  "start": 69.78,
+  "end": 70.06
+ },
+ {
+  "word": "its",
+  "start": 70.06,
+  "end": 70.24
+ },
+ {
+  "word": "life",
+  "start": 70.24,
+  "end": 70.48
+ },
+ {
+  "word": "by",
+  "start": 70.48,
+  "end": 70.7
+ },
+ {
+  "word": "the",
+  "start": 70.7,
+  "end": 70.82
+ },
+ {
+  "word": "tide",
+  "start": 70.82,
+  "end": 71.1
+ },
+ {
+  "word": "feels",
+  "start": 71.1,
+  "end": 71.74
+ },
+ {
+  "word": "the",
+  "start": 71.74,
+  "end": 72.04
+ },
+ {
+  "word": "missing",
+  "start": 72.04,
+  "end": 72.38
+ },
+ {
+  "word": "rhythm.",
+  "start": 72.38,
+  "end": 72.72
+ },
+ {
+  "word": "Corals",
+  "start": 73.38,
+  "end": 73.84
+ },
+ {
+  "word": "on",
+  "start": 73.84,
+  "end": 74.02
+ },
+ {
+  "word": "the",
+  "start": 74.02,
+  "end": 74.1
+ },
+ {
+  "word": "Great",
+  "start": 74.1,
+  "end": 74.28
+ },
+ {
+  "word": "Barrier",
+  "start": 74.28,
+  "end": 74.52
+ },
+ {
+  "word": "Reef",
+  "start": 74.52,
+  "end": 74.86
+ },
+ {
+  "word": "spawn",
+  "start": 74.86,
+  "end": 75.38
+ },
+ {
+  "word": "together",
+  "start": 75.38,
+  "end": 75.98
+ },
+ {
+  "word": "on",
+  "start": 75.98,
+  "end": 76.28
+ },
+ {
+  "word": "moonlit",
+  "start": 76.28,
+  "end": 76.66
+ },
+ {
+  "word": "nights,",
+  "start": 76.66,
+  "end": 76.9
+ },
+ {
+  "word": "reading",
+  "start": 77.3,
+  "end": 77.58
+ },
+ {
+  "word": "moonlight",
+  "start": 77.58,
+  "end": 78.1
+ },
+ {
+  "word": "like",
+  "start": 78.1,
+  "end": 78.36
+ },
+ {
+  "word": "a",
+  "start": 78.36,
+  "end": 78.48
+ },
+ {
+  "word": "calendar,",
+  "start": 78.48,
+  "end": 78.92
+ },
+ {
+  "word": "dung",
+  "start": 79.72,
+  "end": 79.96
+ },
+ {
+  "word": "beetles",
+  "start": 79.96,
+  "end": 80.2
+ },
+ {
+  "word": "steer",
+  "start": 80.2,
+  "end": 80.64
+ },
+ {
+  "word": "by",
+  "start": 80.64,
+  "end": 80.94
+ },
+ {
+  "word": "moonlight,",
+  "start": 80.94,
+  "end": 81.36
+ },
+ {
+  "word": "and",
+  "start": 81.64,
+  "end": 81.9
+ },
+ {
+  "word": "baby",
+  "start": 81.9,
+  "end": 82.34
+ },
+ {
+  "word": "sea",
+  "start": 82.34,
+  "end": 82.72
+ },
+ {
+  "word": "turtles",
+  "start": 82.72,
+  "end": 83.0
+ },
+ {
+  "word": "crawl",
+  "start": 83.0,
+  "end": 83.5
+ },
+ {
+  "word": "toward",
+  "start": 83.5,
+  "end": 83.92
+ },
+ {
+  "word": "the",
+  "start": 83.92,
+  "end": 84.1
+ },
+ {
+  "word": "brightest",
+  "start": 84.1,
+  "end": 84.54
+ },
+ {
+  "word": "horizon,",
+  "start": 84.54,
+  "end": 84.92
+ },
+ {
+  "word": "the",
+  "start": 85.44,
+  "end": 85.56
+ },
+ {
+  "word": "moonlit",
+  "start": 85.56,
+  "end": 86.04
+ },
+ {
+  "word": "sea.",
+  "start": 86.04,
+  "end": 86.28
+ },
+ {
+  "word": "One",
+  "start": 87.04,
+  "end": 87.38
+ },
+ {
+  "word": "dark",
+  "start": 87.38,
+  "end": 87.62
+ },
+ {
+  "word": "week",
+  "start": 87.62,
+  "end": 87.9
+ },
+ {
+  "word": "wouldn't",
+  "start": 87.9,
+  "end": 88.3
+ },
+ {
+  "word": "wipe",
+  "start": 88.3,
+  "end": 88.5
+ },
+ {
+  "word": "them",
+  "start": 88.5,
+  "end": 88.74
+ },
+ {
+  "word": "out,",
+  "start": 88.74,
+  "end": 88.98
+ },
+ {
+  "word": "but",
+  "start": 88.98,
+  "end": 89.28
+ },
+ {
+  "word": "cues",
+  "start": 89.28,
+  "end": 89.94
+ },
+ {
+  "word": "they'd",
+  "start": 89.94,
+  "end": 90.36
+ },
+ {
+  "word": "trusted",
+  "start": 90.36,
+  "end": 90.58
+ },
+ {
+  "word": "for",
+  "start": 90.58,
+  "end": 90.9
+ },
+ {
+  "word": "millions",
+  "start": 90.9,
+  "end": 91.26
+ },
+ {
+  "word": "of",
+  "start": 91.26,
+  "end": 91.74
+ },
+ {
+  "word": "years",
+  "start": 91.74,
+  "end": 91.94
+ },
+ {
+  "word": "would",
+  "start": 91.94,
+  "end": 92.3
+ },
+ {
+  "word": "simply",
+  "start": 92.3,
+  "end": 92.78
+ },
+ {
+  "word": "not",
+  "start": 92.78,
+  "end": 93.18
+ },
+ {
+  "word": "arrive,",
+  "start": 93.18,
+  "end": 93.54
+ },
+ {
+  "word": "and",
+  "start": 94.28,
+  "end": 94.46
+ },
+ {
+  "word": "our",
+  "start": 94.46,
+  "end": 94.76
+ },
+ {
+  "word": "own",
+  "start": 94.76,
+  "end": 94.96
+ },
+ {
+  "word": "calendar",
+  "start": 94.96,
+  "end": 95.2
+ },
+ {
+  "word": "loses",
+  "start": 95.2,
+  "end": 96.02
+ },
+ {
+  "word": "its",
+  "start": 96.02,
+  "end": 96.26
+ },
+ {
+  "word": "oldest",
+  "start": 96.26,
+  "end": 96.64
+ },
+ {
+  "word": "page.",
+  "start": 96.64,
+  "end": 97.14
+ },
+ {
+  "word": "No",
+  "start": 97.74,
+  "end": 97.9
+ },
+ {
+  "word": "phases,",
+  "start": 97.9,
+  "end": 98.2
+ },
+ {
+  "word": "no",
+  "start": 98.74,
+  "end": 98.92
+ },
+ {
+  "word": "crescent",
+  "start": 98.92,
+  "end": 99.36
+ },
+ {
+  "word": "to",
+  "start": 99.36,
+  "end": 99.56
+ },
+ {
+  "word": "sight,",
+  "start": 99.56,
+  "end": 99.76
+ },
+ {
+  "word": "no",
+  "start": 100.18,
+  "end": 100.34
+ },
+ {
+  "word": "eclipses",
+  "start": 100.34,
+  "end": 100.96
+ },
+ {
+  "word": "that",
+  "start": 100.96,
+  "end": 101.16
+ },
+ {
+  "word": "week.",
+  "start": 101.16,
+  "end": 101.4
+ },
+ {
+  "word": "But",
+  "start": 101.96,
+  "end": 102.12
+ },
+ {
+  "word": "here's",
+  "start": 102.12,
+  "end": 102.34
+ },
+ {
+  "word": "what",
+  "start": 102.34,
+  "end": 102.44
+ },
+ {
+  "word": "doesn't",
+  "start": 102.44,
+  "end": 102.9
+ },
+ {
+  "word": "happen.",
+  "start": 102.9,
+  "end": 103.16
+ },
+ {
+  "word": "Earth",
+  "start": 103.54,
+  "end": 103.74
+ },
+ {
+  "word": "doesn't",
+  "start": 103.74,
+  "end": 104.22
+ },
+ {
+  "word": "flip,",
+  "start": 104.22,
+  "end": 104.42
+ },
+ {
+  "word": "and",
+  "start": 104.72,
+  "end": 104.96
+ },
+ {
+  "word": "the",
+  "start": 104.96,
+  "end": 105.14
+ },
+ {
+  "word": "seasons",
+  "start": 105.14,
+  "end": 105.46
+ },
+ {
+  "word": "don't",
+  "start": 105.46,
+  "end": 105.98
+ },
+ {
+  "word": "break.",
+  "start": 105.98,
+  "end": 106.2
+ },
+ {
+  "word": "The",
+  "start": 106.84,
+  "end": 106.94
+ },
+ {
+  "word": "moon",
+  "start": 106.94,
+  "end": 107.1
+ },
+ {
+  "word": "does",
+  "start": 107.1,
+  "end": 107.42
+ },
+ {
+  "word": "steady",
+  "start": 107.42,
+  "end": 107.98
+ },
+ {
+  "word": "our",
+  "start": 107.98,
+  "end": 108.28
+ },
+ {
+  "word": "tilt,",
+  "start": 108.28,
+  "end": 108.56
+ },
+ {
+  "word": "but",
+  "start": 108.96,
+  "end": 109.1
+ },
+ {
+  "word": "over",
+  "start": 109.1,
+  "end": 109.38
+ },
+ {
+  "word": "millions",
+  "start": 109.38,
+  "end": 109.82
+ },
+ {
+  "word": "of",
+  "start": 109.82,
+  "end": 110.26
+ },
+ {
+  "word": "years,",
+  "start": 110.26,
+  "end": 110.46
+ },
+ {
+  "word": "not",
+  "start": 110.6,
+  "end": 110.86
+ },
+ {
+  "word": "seven",
+  "start": 110.86,
+  "end": 111.24
+ },
+ {
+  "word": "days.",
+  "start": 111.24,
+  "end": 111.54
+ },
+ {
+  "word": "This",
+  "start": 112.16,
+  "end": 112.46
+ },
+ {
+  "word": "week,",
+  "start": 112.46,
+  "end": 112.64
+ },
+ {
+  "word": "summer",
+  "start": 112.94,
+  "end": 113.24
+ },
+ {
+  "word": "still",
+  "start": 113.24,
+  "end": 113.64
+ },
+ {
+  "word": "comes",
+  "start": 113.64,
+  "end": 114.0
+ },
+ {
+  "word": "on",
+  "start": 114.0,
+  "end": 114.18
+ },
+ {
+  "word": "time.",
+  "start": 114.18,
+  "end": 114.38
+ },
+ {
+  "word": "Then,",
+  "start": 114.9,
+  "end": 115.12
+ },
+ {
+  "word": "on",
+  "start": 115.32,
+  "end": 115.48
+ },
+ {
+  "word": "night",
+  "start": 115.48,
+  "end": 115.7
+ },
+ {
+  "word": "eight,",
+  "start": 115.7,
+  "end": 115.96
+ },
+ {
+  "word": "it",
+  "start": 116.34,
+  "end": 116.5
+ },
+ {
+  "word": "returns,",
+  "start": 116.5,
+  "end": 116.9
+ },
+ {
+  "word": "and",
+  "start": 117.08,
+  "end": 117.64
+ },
+ {
+  "word": "moonlight,",
+  "start": 117.64,
+  "end": 118.22
+ },
+ {
+  "word": "and",
+  "start": 118.22,
+  "end": 118.58
+ },
+ {
+  "word": "the",
+  "start": 118.58,
+  "end": 118.74
+ },
+ {
+  "word": "old",
+  "start": 118.74,
+  "end": 118.94
+ },
+ {
+  "word": "tidal",
+  "start": 118.94,
+  "end": 119.26
+ },
+ {
+  "word": "rhythm",
+  "start": 119.26,
+  "end": 119.64
+ },
+ {
+  "word": "quietly",
+  "start": 119.64,
+  "end": 120.2
+ },
+ {
+  "word": "switch",
+  "start": 120.2,
+  "end": 120.82
+ },
+ {
+  "word": "back",
+  "start": 120.82,
+  "end": 121.08
+ },
+ {
+  "word": "on.",
+  "start": 121.08,
+  "end": 121.34
+ },
+ {
+  "word": "Seven",
+  "start": 121.92,
+  "end": 122.28
+ },
+ {
+  "word": "nights",
+  "start": 122.28,
+  "end": 122.52
+ },
+ {
+  "word": "was",
+  "start": 122.52,
+  "end": 122.84
+ },
+ {
+  "word": "enough",
+  "start": 122.84,
+  "end": 123.2
+ },
+ {
+  "word": "to",
+  "start": 123.2,
+  "end": 123.4
+ },
+ {
+  "word": "notice",
+  "start": 123.4,
+  "end": 123.6
+ },
+ {
+  "word": "its",
+  "start": 123.6,
+  "end": 123.86
+ },
+ {
+  "word": "three",
+  "start": 123.86,
+  "end": 124.3
+ },
+ {
+  "word": "quiet",
+  "start": 124.3,
+  "end": 124.68
+ },
+ {
+  "word": "jobs,",
+  "start": 124.68,
+  "end": 125.12
+ },
+ {
+  "word": "our",
+  "start": 125.54,
+  "end": 125.72
+ },
+ {
+  "word": "nightlight,",
+  "start": 125.72,
+  "end": 126.2
+ },
+ {
+  "word": "our",
+  "start": 126.54,
+  "end": 126.78
+ },
+ {
+  "word": "ocean",
+  "start": 126.78,
+  "end": 127.22
+ },
+ {
+  "word": "clock,",
+  "start": 127.22,
+  "end": 127.52
+ },
+ {
+  "word": "and",
+  "start": 127.96,
+  "end": 128.26
+ },
+ {
+  "word": "our",
+  "start": 128.26,
+  "end": 128.4
+ },
+ {
+  "word": "sky",
+  "start": 128.4,
+  "end": 128.68
+ },
+ {
+  "word": "calendar.",
+  "start": 128.68,
+  "end": 129.04
+ },
+ {
+  "word": "So",
+  "start": 129.88,
+  "end": 130.0
+ },
+ {
+  "word": "tonight,",
+  "start": 130.0,
+  "end": 130.18
+ },
+ {
+  "word": "look",
+  "start": 130.5,
+  "end": 130.78
+ },
+ {
+  "word": "up,",
+  "start": 130.78,
+  "end": 130.98
+ },
+ {
+  "word": "it's",
+  "start": 131.22,
+  "end": 131.5
+ },
+ {
+  "word": "still",
+  "start": 131.5,
+  "end": 131.76
+ },
+ {
+  "word": "there,",
+  "start": 131.76,
+  "end": 132.06
+ },
+ {
+  "word": "doing",
+  "start": 132.24,
+  "end": 132.42
+ },
+ {
+  "word": "all",
+  "start": 132.42,
+  "end": 132.82
+ },
+ {
+  "word": "three.",
+  "start": 132.82,
+  "end": 133.14
+ }
+]
