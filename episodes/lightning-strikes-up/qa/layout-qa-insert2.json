@@ -1,0 +1,29 @@
+{
+ "file": "/home/hatch/workspace/animation-studio/episodes/lightning-strikes-up/web/index.html",
+ "duration": 37.16,
+ "frame": [
+  1920,
+  1080
+ ],
+ "samples": 12,
+ "sampleTimes": [
+  1.5,
+  4.5,
+  7.5,
+  10.5,
+  13.5,
+  16.5,
+  19.5,
+  22.5,
+  25.5,
+  28.5,
+  31.5,
+  34.5
+ ],
+ "elementsProbed": 11,
+ "FAILS": 0,
+ "WARNS": 0,
+ "fails": [],
+ "warns": [],
+ "pageErrors": []
+}

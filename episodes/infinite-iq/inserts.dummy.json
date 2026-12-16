@@ -1,0 +1,99 @@
+{
+ "dummy": true,
+ "duration": 165.283,
+ "inserts": [
+  {
+   "id": 1,
+   "name": "brain",
+   "lines": [
+    8,
+    11
+   ],
+   "start": 37.259,
+   "end": 60.932,
+   "duration": 23.673,
+   "planDuration": 18.0,
+   "segments": {
+    "watt": 5.568,
+    "body": 6.746,
+    "neurons": 5.655,
+    "overheat": 5.704
+   },
+   "config": "configs/insert1.json",
+   "video": "insert1.mp4"
+  },
+  {
+   "id": 2,
+   "name": "memory",
+   "lines": [
+    12,
+    13
+   ],
+   "start": 60.932,
+   "end": 71.296,
+   "duration": 10.364,
+   "planDuration": 8.0,
+   "segments": {
+    "chunks": 5.296,
+    "digits": 5.068
+   },
+   "config": "configs/insert2.json",
+   "video": "insert2.mp4"
+  },
+  {
+   "id": 3,
+   "name": "chess",
+   "lines": [
+    17,
+    18
+   ],
+   "start": 86.381,
+   "end": 97.772,
+   "duration": 11.391,
+   "planDuration": 12.0,
+   "segments": {
+    "tree": 6.154,
+    "atoms": 5.237
+   },
+   "config": "configs/insert3.json",
+   "video": "insert3.mp4"
+  },
+  {
+   "id": 4,
+   "name": "invention",
+   "lines": [
+    19,
+    19
+   ],
+   "start": 97.772,
+   "end": 103.53,
+   "duration": 5.758,
+   "planDuration": 7.0,
+   "segments": {
+    "scatter": 2.39,
+    "assemble": 1.994,
+    "glow": 1.374
+   },
+   "config": "configs/insert4.json",
+   "video": "insert4.mp4"
+  },
+  {
+   "id": 5,
+   "name": "city",
+   "lines": [
+    20,
+    21
+   ],
+   "start": 103.53,
+   "end": 116.322,
+   "duration": 12.792,
+   "planDuration": 10.0,
+   "segments": {
+    "broken": 5.986,
+    "redesign": 6.806
+   },
+   "config": "configs/insert5.json",
+   "video": "insert5.mp4"
+  }
+ ]
+}

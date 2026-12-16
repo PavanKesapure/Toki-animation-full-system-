@@ -1,0 +1,52 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  /* Background MUST match build_episode.py .scene.stage exactly:
+     composite re-overlays Toki's corner crop from the 2D render over
+     this insert; identical gradient+vignette = invisible seam.
+     Bottom-left 480x580 and caption zone (bottom ~140px) stay clear
+     of hero/labels/HUD in every insert (main.js layout rule). */
+  body{width:1920px;height:1080px;overflow:hidden;
+    font-family:"Noto Sans","DejaVu Sans",sans-serif;
+    background:radial-gradient(1250px 820px at 50% 42%, #2e2c5c 0%, #1c1b3c 55%, #100f24 100%);}
+  #c{position:absolute;inset:0}
+  #vig{position:absolute;inset:0;pointer-events:none;
+    background:radial-gradient(ellipse at center, transparent 52%, rgba(5,4,18,.58) 100%);}
+  #leaders{position:absolute;inset:0;pointer-events:none}
+  .label{position:absolute;transform:translate(-50%,-50%);white-space:nowrap;
+    background:linear-gradient(160deg, rgba(24,22,52,.92), rgba(13,12,32,.90));
+    border:1.5px solid rgba(255,255,255,.18);border-left:7px solid #fff;border-radius:18px;
+    padding:16px 24px 18px 22px;color:#fff;opacity:0;
+    box-shadow:0 14px 38px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,255,255,.10)}
+  .label .t{font-size:38px;font-weight:800;letter-spacing:.2px;line-height:1.12}
+  .label .s{font-size:26px;font-weight:600;color:#c9c6ee;margin-top:4px;line-height:1.2}
+  /* HUD: meters / counters / bars, top-right, clear of Toki + captions */
+  #hud{position:absolute;right:64px;top:56px;width:470px;color:#fff;opacity:0;
+    background:linear-gradient(160deg, rgba(24,22,52,.92), rgba(13,12,32,.90));
+    border:1.5px solid rgba(255,255,255,.18);border-radius:20px;
+    padding:22px 28px 24px;box-shadow:0 14px 38px rgba(0,0,0,.45)}
+  #hud .hud-t{font-size:27px;font-weight:800;letter-spacing:1.6px;color:#c9c6ee}
+  #hud .hud-big{font-size:84px;font-weight:900;line-height:1.05;margin-top:2px}
+  #hud .hud-sub{font-size:27px;font-weight:600;color:#c9c6ee;margin-top:2px}
+  #hud .bar-row{margin-top:16px}
+  #hud .bar-lab{display:flex;justify-content:space-between;
+    font-size:26px;font-weight:700;margin-bottom:6px}
+  #hud .bar-track{height:30px;border-radius:15px;background:rgba(255,255,255,.14);
+    overflow:hidden}
+  #hud .bar-fill{height:100%;width:0%;border-radius:15px;background:#ffc24b}
+  #title{position:absolute;left:72px;top:58px;color:#fff;opacity:0;
+    text-shadow:0 4px 24px rgba(0,0,0,.6)}
+  #title .t{font-size:56px;font-weight:800;letter-spacing:.5px}
+  #title .s{font-size:30px;font-weight:700;color:#ffb84d;margin-top:2px}
+</style></head>
+<body>
+<canvas id="c" width="1920" height="1080"></canvas>
+<svg id="leaders" width="1920" height="1080"></svg>
+<div id="vig"></div>
+<div id="title"><div class="t"></div><div class="s"></div></div>
+<div id="hud"></div>
+<div id="labels"></div>
+<script type="importmap">{"imports":{"three":"./lib/three.module.js"}}</script>
+<script type="module" src="./main.js"></script>
+</body></html>
