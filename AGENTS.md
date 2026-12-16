@@ -1,0 +1,157 @@
+# AGENTS.md — Instructions for Coding Agents
+
+You are a coding agent (Claude Code / Cursor / Codex / similar) given this
+repository. Your job: **make animated explainer videos with mascot Toki,
+exactly the way this system does it.** Read this file fully, then SETUP.md,
+then start. Do not invent a different pipeline.
+
+## What this system is
+
+16:9 animated what-if / how-it-works explainer videos (2:00–2:45,
+1920×1080, 30 fps) with an original mascot **Toki** (mint-green robot,
+cream face screen, amber eyes, coral ear pods, single antenna with coral
+orb + cream star, mustard scarf, chest heartbeat panel, coral sneakers).
+Explained mechanisms are built as Three.js 3D inserts; 2D scenes are
+HyperFrames HTML compositions animated with GSAP. Narration is TTS
+(channel voice: Muse `avocado_v2:casper`, speed 122 — if unavailable, use
+any clear TTS and note the substitution). Music and SFX are synthesized
+(zero copyright). Every video ships with an AI-generated thumbnail and an
+upload pack (title/description/tags).
+
+## Read these first (in order)
+
+1. `SETUP.md` — install, prerequisites, first sample render, full pipeline
+2. `VISUAL-EXPLANATION-RULES.md` — the 10 non-negotiable visual rules
+3. `CRAFT-RULES.md` — camera vocabulary (12 named moves), script craft,
+   hook check, cold viewer, curiosity map
+4. `THUMBNAIL-GUIDE.md` + `agents/thumbnail/` — thumbnail system
+5. `episodes/lightning-strikes-up/` — most complete example episode
+   (PLAN.md, script.md, RESEARCH.md, THUMBNAIL-BRIEF.md, build/render/
+   composite scripts, web/ 3D insert pages). Copy its structure for new
+   episodes.
+
+## Folder map
+
+```
+agents/thumbnail/   7 thumbnail agents + toki-reference/ (identity lock)
+skills/             threejs + thumbnail skill instructions
+three-kit/          kit.js (CameraRig, LabelProjector), vfx.js (three.quarks
+                    wrapper: plume/sparks/smoke/trail), VFX.md, vendor/
+motion/             motion.js (~35 seek-safe GSAP presets), engagement.js
+world/              world.js layered parallax environments
+mascot-v3/          Toki rig: SVG, 10 expressions, 18 poses, lip-sync, acting.js
+compositions/       HyperFrames HTML compositions (hello-mascot.html = sample)
+templates/          script, title/description, caption templates
+tools/              layout-qa.mjs (QA gate), make_bed.py (music),
+                    make_captions.py, make_mascot_sheet.py, embed_mascot.py
+episodes/<name>/    per-episode PLAN, script, research, brief, scripts, web/
+ASSETS-MANIFEST.md  binary assets NOT in repo + how to regenerate each
+```
+
+## Setup (once)
+
+```bash
+npm install                      # HyperFrames 0.10.46 + GSAP 3.15.1 pinned
+pip install pillow numpy
+./node_modules/.bin/hyperframes doctor
+HYPERFRAMES_CACHE_DIR=$PWD/.cache ./node_modules/.bin/hyperframes browser ensure
+```
+
+Binary pieces not in the repo (see ASSETS-MANIFEST.md): Rhubarb Lip Sync
+1.14.0 binary (download from its GitHub releases into `tools/`), Toki
+reference sheet PNG (regenerate via `tools/make_mascot_sheet.py` from
+`mascot-v3/`), node_modules (npm install). If something binary is missing,
+regenerate/download it per the manifest — do not skip the stage silently.
+
+Verify setup by rendering the sample:
+```bash
+./node_modules/.bin/hyperframes lint compositions/hello-mascot.html
+HYPERFRAMES_CACHE_DIR=$PWD/.cache ./node_modules/.bin/hyperframes render compositions/hello-mascot.html
+```
+
+## Pipeline — make a video in this exact order
+
+1. **Topic research.** Score ~6 candidate topics (curiosity, visual
+   potential, saturation, fact strength). Verify facts from Tier 1/2
+   sources (official/peer-reviewed/reputable); record claim + source.
+   Write `episodes/<name>/RESEARCH.md`.
+2. **Script, ending-first.** Write the ending/loop line first. Draft
+   ~560 words, cut 30% to ~390–420 words (2:20–2:30). Hook must deliver
+   the thumbnail promise in the first 5 seconds. Curiosity loop every
+   30–90 s. No banned cliches (CRAFT-RULES.md). Run the hook check and a
+   cold-viewer pass. Save `script.md`.
+3. **Planning loop — mandatory before any render.** For every script line,
+   a table row: visual shown, 3D or 2D, camera angle + named camera move,
+   Toki position/gesture, transition, SFX. Then recheck → improve →
+   recheck until excellent. Save `PLAN.md`. Never render an unplanned video.
+4. **Narration + timing.** TTS the script, extract word-level timings
+   (`words.json`, `cues.json` — see lightning episode). Music bed:
+   `python3 tools/make_bed.py`. SFX synthesized from a cue list
+   (`sfx_cues.json`).
+5. **3D inserts.** One web page per mechanism insert in
+   `episodes/<name>/web/`, using `three-kit/kit.js` + `vfx.js`.
+   Three.js is **r160**; three.quarks is **0.12.0** (newer quarks needs
+   three ≥0.182 — do not upgrade one without the other).
+   **Determinism rule:** every frame is a pure function of time — seeded
+   RNG, fixed-step VFX, no wall-clock, no Math.random. Re-rendering any
+   frame must give identical output.
+6. **Layout QA gate.** `node tools/layout-qa.mjs <page>` — OUT/CLIP/SPILL/
+   OVERLAP checks must report **FAILS 0** before rendering. Fix, don't waive.
+7. **Render.** Inserts frame-by-frame via the episode `render.mjs` /
+   `render_all.sh` (1920×1080, 30 fps, sequential — software rendering is
+   ~40 frames/min without GPU; report frames done/total and measured rate,
+   never guess times). 2D via HyperFrames render (command above).
+8. **Composite.** Episode `composite.py` pattern: inserts + 2D + narration
+   + music + SFX + karaoke captions (`tools/make_captions.py`), loudness
+   ≈ −14 LUFS. Then **inspect actual frames** (hook, hero shot, ending)
+   and verify duration/resolution/loudness. Never claim quality you did
+   not look at.
+9. **Thumbnail — always, with every video, unasked.** Follow
+   `agents/thumbnail/` (orchestrator → topic analyst → competitor scout →
+   concept designer → prompt writer → QA reviewer → design critic):
+   - Inspect same-topic competitor thumbnails as actual images first.
+   - 3 genuinely different concepts (different idea/composition, not
+     colours), scored 7 criteria × 1–5 = /35 with reasons.
+   - Generate with the **Toki reference sheet as a reference image**
+     (`agents/thumbnail/toki-reference/`). Identity lock v2 there is the
+     truth: ONE antenna (coral orb + cream star), amber eyes. Never use a
+     previous thumbnail as the character reference.
+   - Locked style: human-designer clean, restrained palette, no glossy AI
+     look, detailed realistic Toki in action, giant topic hero, creative
+     topic background, big bold text 2–4 words, bottom-right corner empty,
+     composition different from the previous 3 thumbnails.
+   - QC the generated image by looking at it: spelling, hierarchy, Toki
+     identity point-by-point, readability at 168 px. JPG ≤2 MB.
+10. **Upload pack.** Recommended + backup titles, description with
+    chapters from narration timing, tags, pinned comment
+    (`templates/titles-and-description.md`). **Do not upload/publish
+    without the user's explicit approval for that specific video.**
+
+## Hard rules
+
+- **Show, don't tell:** whatever is explained must be visible on screen as
+  the real object/mechanism/diagram, hero ≥50% of frame. Toki presents and
+  **moves while explaining** — never a statue in the corner. Poses and
+  backgrounds change during explanation.
+- **Maximum Three.js 3D** for mechanisms; 2D for diagrams/text beats.
+- **Planning loop before rendering**, script-first, camera moves planned.
+- **Honesty:** never claim research, competitor inspection, visual QC, or
+  a working feature you did not actually do. Label inferred/unverified
+  things as such. Report render progress as frames done/total + measured
+  rate + recalculated remaining time.
+- **Originality:** borrow craft grammar from top creators, never their
+  assets, characters, palettes, or scripts. Toki is original; keep him so.
+- **No copyrighted music/assets.** Synthesize or generate everything.
+- **Secrets:** never commit credentials/API keys. Sync metadata files
+  (`*.muse-github-snapshot-sync.json`) are excluded from pushes.
+
+## Common failures
+
+- three.quarks import error → version mismatch (r160 needs quarks 0.12.0).
+- HyperFrames cache refused → use `HYPERFRAMES_CACHE_DIR=$PWD/.cache`.
+- Toki wrong in thumbnail → reference sheet not attached, or old identity
+  lock used. Use `agents/thumbnail/toki-reference/` v2.
+- Render very slow → normal without GPU. Sequential only; parallel renders
+  OOM. Estimate from measured frames/min.
+- Captions out of sync → word timings must come from the actual narration
+  audio, not the script text alone.

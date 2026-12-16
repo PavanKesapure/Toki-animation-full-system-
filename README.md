@@ -7,7 +7,13 @@ thumbnail aur upload pack tak. Ye wahi setup hai jisse *Lightning Actually
 Strikes UP!*, *Stealth Plane*, *Fall Through Earth*, *Infinite IQ* jaise
 videos bane.
 
-> **Pehle ye padho:** [SETUP.md](SETUP.md) — install + poori pipeline.
+> **Coding agent ko dena hai?** Bas repo do aur bolo:
+> *"Read AGENTS.md and make a video with this system."*
+> [AGENTS.md](AGENTS.md) mein kisi bhi coding agent (Claude Code, Cursor,
+> Codex) ke liye poori instructions hain — pipeline, rules, commands, QA.
+>
+> **Khud chalana hai?** Pehle ye padho: [SETUP.md](SETUP.md) — beginner
+> step-by-step, clone se pehli video tak.
 > Jo binary assets (videos, images, audio) is repo mein nahi aa sakte, unki
 > list [ASSETS-MANIFEST.md](ASSETS-MANIFEST.md) mein hai — kya hai, kitna
 > bada hai, aur kaise regenerate hoga.
