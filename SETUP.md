@@ -77,8 +77,21 @@ export HYPERFRAMES_EXTRACT_CACHE_DIR=$PWD/.tmp/extract TMPDIR=$PWD/.tmp
 ./node_modules/.bin/hyperframes render . -c compositions/hello-mascot.html
 ```
 
-Render khatm hone par output MP4 milega — use khol kar dekho. Toki dikha
-aur move kiya, matlab setup 100% sahi hai. 🎉
+Render khatm hone par output MP4 `renders/` folder mein milega, naam
+`renders/<project>_<date>_<time>.mp4` pattern ka hota hai (2026-12-16
+fresh-agent test mein verify). Verify karo:
+
+```bash
+ls -lh renders/
+ffprobe -v error -show_entries format=duration -show_entries stream=width,height -of csv renders/*.mp4
+# duration 6.0, 1920x1080 aana chahiye
+```
+
+Use khol kar dekho. Toki dikha aur move kiya, matlab setup 100% sahi hai. 🎉
+
+NOTE: Upar wale Rhubarb aur Toki reference sheet wale steps sample render
+ke liye zaroori NAHI hain — wo asli episode (lip-sync + thumbnail) ke liye
+chahiye. Sample test ke liye seedha Step 2 par jao.
 
 Snapshot (single frame test) chahiye to:
 ```bash
@@ -103,7 +116,11 @@ VFX + captions + thumbnail brief sab hai). Beginner ke liye pehle ek chhoti
 4. **Composition:** `compositions/hello-mascot.html` copy karke apni
    `compositions/meri-video.html` banao — Toki `assets/mascot.js` se aata
    hai, animation GSAP timeline mein likho, `motion/motion.js` ke ready
-   presets use karo.
+   presets use karo. Mascot versions ka confusion door kar lo: sample aur
+   2D compositions mein `assets/mascot.js` wala simple Toki use hota hai;
+   `mascot-v3/` poora rig (10 expressions, 18 poses, acting/locomotion) hai
+   jo bade episodes aur thumbnail reference ke liye hai. Nayi chhoti video
+   ke liye `assets/mascot.js` se shuru karo.
 5. **3D chahiye to:** `three-kit/` dekho — `kit.js` camera + labels,
    `vfx.js` particles. Episode ke `web/` folder mein insert page banta hai,
    `render.mjs` frames render karta hai.
