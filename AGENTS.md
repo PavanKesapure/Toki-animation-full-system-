@@ -11,8 +11,14 @@ then start. Do not invent a different pipeline.
 1920×1080, 30 fps) with an original mascot **Toki** (mint-green robot,
 cream face screen, amber eyes, coral ear pods, single antenna with coral
 orb + cream star, mustard scarf, chest heartbeat panel, coral sneakers).
-Explained mechanisms are built as Three.js 3D inserts; 2D scenes are
-HyperFrames HTML compositions animated with GSAP. Narration is TTS
+Explained mechanisms are built as Three.js 3D inserts. **Default quality
+bar = the Lightning standard** (`LIGHTNING-STANDARD.md`): 100% of the
+explanation in Three.js 3D (2D only for HUD/labels/text overlay, or when
+the user explicitly asks for 2D), three.quarks VFX on every mechanism
+beat, Toki moving inside the 3D set, karaoke captions, synthesized SFX
+(~1 per 2–3 s), layout QA FAILS 0, thumbnail delivered with the video.
+Every video must meet this bar; if any part falls short, say so plainly
+on delivery with the reason — never silently ship below standard. Narration is TTS
 (channel voice: Muse `avocado_v2:casper`, speed 122 — if unavailable, use
 any clear TTS and note the substitution). Music and SFX are synthesized
 (zero copyright). Every video ships with an AI-generated thumbnail and an
@@ -20,12 +26,16 @@ upload pack (title/description/tags).
 
 ## Read these first (in order)
 
-1. `SETUP.md` — install, prerequisites, first sample render, full pipeline
-2. `VISUAL-EXPLANATION-RULES.md` — the 10 non-negotiable visual rules
-3. `CRAFT-RULES.md` — camera vocabulary (12 named moves), script craft,
+1. `LIGHTNING-STANDARD.md` — the default quality bar every video must
+   meet, the Lightning reference episode dissected, and the pre-delivery
+   self-check you must fill in and report
+2. `SETUP.md` — install, prerequisites, first sample render, full pipeline
+3. `VISUAL-EXPLANATION-RULES.md` — the 10 non-negotiable visual rules
+4. `CRAFT-RULES.md` — camera vocabulary (12 named moves), script craft,
    hook check, cold viewer, curiosity map
-4. `THUMBNAIL-GUIDE.md` + `agents/thumbnail/` — thumbnail system
-5. `episodes/lightning-strikes-up/` — most complete example episode
+5. `THUMBNAIL-GUIDE.md` + `agents/thumbnail/` — thumbnail system
+6. `episodes/lightning-strikes-up/` — the reference episode for the
+   Lightning standard; most complete example episode
    (PLAN.md, script.md, RESEARCH.md, THUMBNAIL-BRIEF.md, build/render/
    composite scripts, web/ 3D insert pages). Copy its structure for new
    episodes.
@@ -103,9 +113,11 @@ Verify setup by rendering the sample:
    recheck until excellent. Save `PLAN.md`. Never render an unplanned video.
 4. **Narration + timing.** TTS the script, extract word-level timings
    (`words.json`, `cues.json` — see lightning episode). Music bed:
-   `python3 tools/make_bed.py`. SFX synthesized from a cue list
-   (`sfx_cues.json`).
-5. **3D inserts.** One web page per mechanism insert in
+   `python3 tools/make_bed.py`, mood changes per section. SFX synthesized
+   from a cue list (`sfx_cues.json`), ~1 cue per 2–3 s (Lightning: 118).
+   Karaoke captions from the actual word timings (ASS `\k` tags).
+5. **3D inserts — the whole explanation, Lightning-style.** One web page
+   per mechanism insert in
    `episodes/<name>/web/`, using `three-kit/kit.js` + `vfx.js`.
    Three.js is **r160**; three.quarks is **0.12.0** (newer quarks needs
    three ≥0.182 — do not upgrade one without the other).
@@ -151,7 +163,12 @@ Verify setup by rendering the sample:
   the real object/mechanism/diagram, hero ≥50% of frame. Toki presents and
   **moves while explaining** — never a statue in the corner. Poses and
   backgrounds change during explanation.
-- **Maximum Three.js 3D** for mechanisms; 2D for diagrams/text beats.
+- **Lightning standard by default** (`LIGHTNING-STANDARD.md`): 100% of
+  the explanation in Three.js 3D, VFX on every mechanism beat, Toki
+  inside the set interacting with the mechanism. 2D only for HUD/labels/
+  text overlay — a 2D-only video only when the user explicitly asks.
+  Fill in the LIGHTNING-STANDARD self-check before delivery and report
+  it; any unchecked box gets fixed or explained on delivery.
 - **Planning loop before rendering**, script-first, camera moves planned.
 - **Honesty:** never claim research, competitor inspection, visual QC, or
   a working feature you did not actually do. Label inferred/unverified

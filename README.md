@@ -18,6 +18,19 @@ videos bane.
 > list [ASSETS-MANIFEST.md](ASSETS-MANIFEST.md) mein hai — kya hai, kitna
 > bada hai, aur kaise regenerate hoga.
 
+## Quality bar: Lightning standard (default, har video)
+
+**Har video *Lightning Actually Strikes UP!* ke standard ki banni
+chahiye** — ye user ka order hai (2026-12-16) aur is repo ka default hai:
+100% explanation Three.js 3D mein (2D sirf HUD/labels/text overlay, ya
+jab user khud 2D bole), three.quarks VFX har mechanism beat par, Toki
+3D set ke andar move/interact karta hua (corner statue kabhi nahi),
+karaoke captions, synthesized SFX (~1 har 2–3 s), layout QA FAILS 0,
+thumbnail video ke saath hi. Poora standard, Lightning episode ka
+dissection aur delivery se pehle ki self-check checklist:
+[LIGHTNING-STANDARD.md](LIGHTNING-STANDARD.md). Jo hissa standard se kam
+rahe, delivery par imaandari se batao.
+
 ## Core principle
 
 **Jo explain karo, wahi screen par dikhao.** Explained object/mechanism
@@ -28,6 +41,7 @@ hue move karta hai. Poore rules: [VISUAL-EXPLANATION-RULES.md](VISUAL-EXPLANATIO
 
 ```
 README.md / SETUP.md / ASSETS-MANIFEST.md   repo docs (ye file + setup + assets)
+LIGHTNING-STANDARD.md                       har video ka default quality bar + self-check
 STUDIO-README.md                            studio ka original setup note
 CRAFT-RULES.md                              camera vocabulary, script craft, hook check
 VISUAL-EXPLANATION-RULES.md                 10 visual-explanation rules
@@ -94,6 +108,9 @@ line-by-line plan → 3D inserts → render → composite → thumbnail → uplo
 
 ## Rules jo kabhi nahi todne
 
+0. **Lightning standard default hai** — 100% 3D explanation, VFX har
+   beat par, Toki set ke andar; 2D-only sirf user bole tab
+   (LIGHTNING-STANDARD.md ki self-check delivery se pehle bharo).
 1. Planning loop: plan → recheck → improve → recheck, phir render.
 2. Script-first: har line ke liye visual, 3D hai ya nahi, camera angle + move.
 3. Thumbnail har video ke saath, locked designer-clean style, Toki reference

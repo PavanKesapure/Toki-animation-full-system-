@@ -5,6 +5,14 @@ kaise install karein, aur ek video topic se upload tak kaise banta hai
 (lightning episode ko example rakha hai — uske saare scripts
 `episodes/lightning-strikes-up/` mein hain).
 
+> **Quality bar pehle samjho:** is repo se har video **Lightning
+> standard** ki banni chahiye (user ka order, 2026-12-16) — 100%
+> explanation Three.js 3D mein, three.quarks VFX har mechanism beat par,
+> Toki 3D set ke andar move karta hua, karaoke captions, SFX, layout QA
+> FAILS 0, thumbnail saath mein. 2D-only sirf jab user khud bole. Poora
+> standard + delivery self-check: [LIGHTNING-STANDARD.md](LIGHTNING-STANDARD.md).
+> Neeche ka sample (Step 2) sirf setup test hai, quality ka example nahi.
+
 **Beginner ho to bas ye order follow karo:**
 Step 0 (prerequisites) → Step 1 (clone + install) → Step 2 (sample video
 render karke test) → Step 3 (apni pehli video) → phir neeche ki poori
@@ -110,9 +118,11 @@ Snapshot (single frame test) chahiye to:
 ## Step 3: Apni pehli asli video banao
 
 Sabse aasan tareeka: ek existing episode ko template banao.
-`episodes/lightning-strikes-up/` sabse complete example hai (3D inserts +
-VFX + captions + thumbnail brief sab hai). Beginner ke liye pehle ek chhoti
-2D video banao, phir 3D add karo:
+`episodes/lightning-strikes-up/` reference episode hai — har nayi video
+usi standard ki banni chahiye (LIGHTNING-STANDARD.md padho). Beginner ho
+to setup samajhne ke liye pehle sample render karo (Step 2), lekin asli
+video hamesha Lightning standard par banao: 100% 3D explanation, 2D sirf
+HUD/labels ke liye. 2D-only video sirf user ke saaf order par.
 
 1. **Topic + script:** `templates/script-template.md` copy karo, 390–420
    words ka script likho (ending pehle, hook pehle 5 second mein).
@@ -130,7 +140,7 @@ VFX + captions + thumbnail brief sab hai). Beginner ke liye pehle ek chhoti
    `mascot-v3/` poora rig (10 expressions, 18 poses, acting/locomotion) hai
    jo bade episodes aur thumbnail reference ke liye hai. Nayi chhoti video
    ke liye `assets/mascot.js` se shuru karo. Dhyaan do: `mascot.js` sirf animation helpers hai (wave/bob/expression/point); Toki ka SVG `compositions/hello-mascot.html` se copy karke apni composition mein inline karna padta hai.
-5. **3D chahiye to:** `three-kit/` dekho — `kit.js` camera + labels,
+5. **3D inserts (default, poori explanation):** `three-kit/` dekho — `kit.js` camera + labels,
    `vfx.js` particles. Episode ke `web/` folder mein insert page banta hai,
    `render.mjs` frames render karta hai.
 6. **QA + render:** `node tools/layout-qa.mjs` se check (FAILS 0), phir
@@ -229,7 +239,11 @@ se banti hain (`mascot-v3/qa/make_contact_sheet.mjs` +
 - Music bed synthesized hai, zero copyright: `tools/make_bed.py`.
 - SFX synthesized, cue list episode ke `sfx_cues.json` mein.
 
-### Stage 5: 3D inserts (Three.js)
+### Stage 5: 3D inserts (Three.js) — poori explanation yahi hai
+- Lightning standard: explanation ka 100% hissa 3D mechanism mein dikhe
+  (2D sirf HUD/labels/text overlay). Ek rich 3D set banao, camera usme
+  travel kare; VFX (`three-kit/vfx.js`) har mechanism beat par; Toki set
+  ke andar mechanism ke saath interact kare, corner statue kabhi nahi.
 - Har mechanism insert ek web page hai (`episodes/<name>/web/`), jo
   `three-kit/kit.js` (CameraRig hold→move→hold, LabelProjector leader-line
   labels) aur `three-kit/vfx.js` (three.quarks presets: plume, sparks,
@@ -260,6 +274,9 @@ FAILS 0 hona chahiye, warna pehle fix karo. Details: `tools/layout-qa.md`.
 - Captions: `tools/make_captions.py`, templates `templates/` mein.
 - Final check: kuch frames asal mein dekho (hook, hero shot, ending),
   duration/resolution/loudness verify karo. Bina dekhe "ready" mat bolo.
+- **Delivery se pehle LIGHTNING-STANDARD.md ki self-check checklist
+  bharo aur report mein do** — har point haan/na + saboot. Jo "na" hai
+  use fix karo ya delivery par wajah ke saath batao.
 
 ### Stage 9: Thumbnail (video ke saath hi, bina maange)
 - System: `agents/thumbnail/` (7 agents) + `THUMBNAIL-GUIDE.md`.
@@ -282,8 +299,9 @@ FAILS 0 hona chahiye, warna pehle fix karo. Details: `tools/layout-qa.md`.
 
 ## 4. Naya episode shuru karne ka shortcut
 
-1. `episodes/lightning-strikes-up/` ko template samjho — PLAN, script,
-   RESEARCH, THUMBNAIL-BRIEF, build/render/composite scripts sab wahi hain.
+1. `LIGHTNING-STANDARD.md` padho, phir `episodes/lightning-strikes-up/`
+   ko template samjho — PLAN, script, RESEARCH, THUMBNAIL-BRIEF,
+   build/render/composite scripts sab wahi hain. Har video usi standard ki.
 2. `templates/` se script + title/description template lo.
 3. Upar ki pipeline stage-by-stage follow karo, planning loop skip mat karo.
 
