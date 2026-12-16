@@ -16,6 +16,12 @@ there — no npm, no build step, works with any Three version via duck-typing.
 | `applyExplode(items, k)`, `explodeFactor(t,...)` | Explode layers along authored dirs with opacity/scale |
 | `createClip(THREE, renderer, {normal, from, to})` | Clipping-plane cross-section; `clip.set(k)`. Add inner surface/cap — clipping shows a hollow shell |
 
+Toki in the scene: [`toki.js`](toki.js) — mascot-v3 rig ko Three.js page ke
+andar animate karta hai (poses/expressions/lip-sync/blink/bob, plane mode
+mein asli depth/occlusion + billboard, overlay mode mein Lightning wala DOM
+raasta). Guide: [`TOKI-3D.md`](TOKI-3D.md). Test:
+`node three-kit/toki-demo/run.mjs` (frames + determinism asserts).
+
 Particles: [`vfx.js`](vfx.js) + vendored three.quarks 0.12.0
 ([`vendor/VENDOR.md`](vendor/VENDOR.md)) — plume/sparks/smoke/trail
 presets, seeded + fixed-step deterministic. API + sequential-render

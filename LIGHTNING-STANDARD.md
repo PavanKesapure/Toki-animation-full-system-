@@ -31,6 +31,10 @@ video shuru karne se pehle ye episode padho; usi ki structure copy karo.
   hai, positive shadow ke saath bhaagta hai, leader ke saath neeche
   utarta hai, return stroke par ride karke upar jata hai. Har line par
   pose/gesture badalta hai, lip-sync Rhubarb cues se, blink + bob.
+  (Asal wiring: Toki DOM SVG overlay tha jo 3D anchor se screen par
+  project hota tha, poses/lip-sync paused GSAP timeline se. Ab ye wiring
+  `three-kit/toki.js` mein ready-made hai — plane mode mein Toki asli
+  scene ke andar bhi ja sakta hai, occlusion ke saath. `TOKI-3D.md` dekho.)
 - **Camera:** har segment mein named move (CRAFT-RULES.md ki vocabulary:
   punch-in, pull-back reveal, orbit arc, crane rise/drop, tracking,
   whip, freeze, slow-mo ramp, low-angle hero, top shot, insert
@@ -72,7 +76,10 @@ kamzoriyan copy karna nahi — in se behtar karna hai.
    mechanism ki energy/flow/impact dikhana uska kaam hai.
 4. **Toki andar, move karta hua.** Toki set ke andar mechanism ke saath
    interact kare (tairna, bhaagna, ride, point, react). Har line par
-   pose/gesture; lip-sync; kabhi corner mein statue nahi.
+   pose/gesture; lip-sync; kabhi corner mein statue nahi. Wiring ke liye
+   `three-kit/toki.js` use karo (`toki.segments()` + `await toki.update(t)`,
+   guide `three-kit/TOKI-3D.md`) — sirf mascot wrapper ko ghumana/hop
+   karana is rule ko poora nahi karta.
 5. **Script-first planning loop.** Pehle poora script, phir har line ke
    liye table: visual, 3D mechanism, camera angle + named move, Toki
    position/gesture, transition, SFX, VFX. Plan → recheck → improve →
@@ -108,6 +115,10 @@ mat karo.
 - [ ] Har mechanism beat par VFX hai (beat list ke saamne preset ka naam).
 - [ ] Toki har segment mein set ke andar move/interact karta hai; koi
       segment corner-statue nahi (frames inspect karke confirm).
+- [ ] Toki ke poses/expressions har line par badalte hain aur mouth
+      lip-sync cues se khulta hai (frames mein mouth shapes alag dikhe;
+      `toki.debugState()` ya frame inspection se confirm — sirf hop/rotate
+      pass nahi hai).
 - [ ] Har segment ka camera angle + named move PLAN.md table mein hai.
 - [ ] Hook pehle 5 s mein thumbnail promise deta hai (frame 0–5 s dekha).
 - [ ] Karaoke captions word-sync hain (alignment % likho).

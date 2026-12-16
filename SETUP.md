@@ -52,13 +52,15 @@ python3 -m venv .venv && .venv/bin/pip install pillow numpy  # Ubuntu/Debian par
 ```
 
 `doctor` sab green dikhaye to setup sahi hai. NOTE (2026-12-16 fresh-agent test): Memory (kam RAM) aur Chrome cache wale doctor fail aayein to bhi render chal sakta hai — asal test sample render hai, doctor nahi. Phir Rhubarb (lip-sync) aur
-Toki reference sheet — ye do binary cheezein repo mein nahi hain:
+Toki reference sheet — ye binary assets repo ke `assets-pack/` mein hain, pehle restore karo:
 
 ```bash
-# Rhubarb: github.com/DanielSWolf/rhubarb-lip-sync releases se 1.14.0
-# apne OS ka build download karke tools/ mein extract karo, phir:
-ln -s Rhubarb-Lip-Sync-1.14.0-Linux/rhubarb tools/rhubarb   # Linux example
-tools/rhubarb --version
+# Saare binary assets restore karo (Toki reference, mascot shots,
+# thumbnails, narration MP3, Rhubarb binary+resources — 120 files):
+python3 tools/unpack_assets.py
+tools/rhubarb --version   # Linux build pack mein hai
+# macOS/Windows par Rhubarb ka apna OS build chahiye to:
+# bash tools/setup_rhubarb.sh
 
 # Toki reference sheet mascot se regenerate karo (2 steps):
 cd mascot-v3 && node qa/make_contact_sheet.mjs && cd ..   # QA shots
@@ -196,12 +198,13 @@ export HYPERFRAMES_EXTRACT_CACHE_DIR=$PWD/.tmp/extract TMPDIR=$PWD/.tmp
 ```
 
 **Rhubarb Lip Sync** (binary repo mein nahi hai — ASSETS-MANIFEST dekho):
-github.com/DanielSWolf/rhubarb-lip-sync ke releases se 1.14.0 Linux build
-lo, extract karke `tools/Rhubarb-Lip-Sync-1.14.0-Linux/` mein rakho aur
-`tools/rhubarb` symlink banao:
+setup script official GitHub release 1.14.0 se tumhare OS ka build
+(Linux/macOS/Windows) download karke size-verify karta hai, `tools/` mein
+extract karke `tools/rhubarb` symlink banata hai:
 
 ```bash
-ln -s Rhubarb-Lip-Sync-1.14.0-Linux/rhubarb tools/rhubarb
+bash tools/setup_rhubarb.sh            # download + extract + verify
+bash tools/setup_rhubarb.sh --check    # sirf URL check, download nahi
 tools/rhubarb --version
 ```
 
@@ -251,7 +254,16 @@ se banti hain (`mascot-v3/qa/make_contact_sheet.mjs` +
   smoke, trail) use karta hai.
 - Determinism rule: frame = time ka pure function. Seeded RNG + fixed-step
   VFX, taaki koi bhi frame dobara render ho to byte-identical aaye.
-- Toki 3D scene mein projected anchor se aata hai, lip-sync Rhubarb cues se.
+- Toki 3D page ke andar `three-kit/toki.js` se aata hai — haath se wiring
+  mat likho. `web/lib/toki.js` copy karo, build script mascot SVG + gsap +
+  mascot-v3.js + `window.CUES` inline kare (Lightning build pattern), phir
+  `createToki({THREE, scene, camera, svgText, cues, cueOffset, duration,
+  anchorAt})` + `toki.segments(poses, segTimes)` + async `renderTime` mein
+  `await toki.update(t)`. Default plane mode = Toki asli scene ke andar
+  (occlusion/billboard); overlay mode = Lightning wala DOM raasta. Poora
+  guide `three-kit/TOKI-3D.md`, test `node three-kit/toki-demo/run.mjs`.
+  Sirf `#mascot-wrap` ghumana/hop karana Toki animation nahi hai — pose,
+  expression, lip-sync rig timeline se aane chahiye.
 
 ### Stage 6: Layout QA gate (render se pehle)
 ```bash

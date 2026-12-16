@@ -78,6 +78,15 @@ in rig coords. One mascot instance per composition (global ids, as v2).
    Idle arms rest at a slight bend (not 0°), and pose return-to-idle
    restores hand swaps + hides `#held-object`.
 
+## Integration into a Three.js 3D page (inserts)
+
+Use `three-kit/toki.js` — do not hand-wire the rig into a 3D page.
+`createToki({THREE, scene, camera, svgText, cues, cueOffset, duration,
+anchorAt})` + `toki.segments(poses, segTimes)` + `await toki.update(t)`
+in an async `renderTime`. Plane mode puts Toki inside the scene (depth/
+occlusion, billboard); overlay mode is the Lightning DOM-anchor path.
+Full guide: `three-kit/TOKI-3D.md`; demo/test: `three-kit/toki-demo/`.
+
 ## Integration into an episode build (HyperFrames, inline SVG)
 
 Swap the two paths in the build script (e.g. `episodes/blinking-v3-demo/

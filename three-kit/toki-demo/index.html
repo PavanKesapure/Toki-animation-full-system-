@@ -1,0 +1,23 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>toki.js demo — Toki 3D scene ke andar</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{width:1280px;height:720px;overflow:hidden;font-family:"DejaVu Sans",sans-serif;
+    background:linear-gradient(180deg,#33505a 0%,#7a5a44 45%,#c97a38 72%,#3a2a22 100%)}
+  #c{position:absolute;inset:0}
+  #hud{position:absolute;left:24px;top:20px;z-index:30;color:#FFF6E9;
+    background:rgba(43,32,24,.88);border-radius:14px;padding:12px 18px;
+    font-size:22px;font-weight:800}
+  #hud .sub{font-size:16px;color:#E8D9BC;font-weight:700}
+</style></head><body>
+<canvas id="c" width="1280" height="720"></canvas>
+<div id="hud">toki.js demo<div class="sub" id="hud-sub">loading…</div></div>
+<!-- Lightning build pattern: gsap + mascot rig classic scripts pehle.
+     Asli episode mein build_insert_page.py inhe + SVG + cues inline karta hai;
+     demo mein seedha repo files se load ho rahe hain. -->
+<script src="../../assets/gsap.min.js"></script>
+<script src="../../mascot-v3/mascot-v3.js"></script>
+<script src="../../mascot-v3/acting.js"></script>
+<script type="importmap">{"imports":{"three":"../vendor/three.module.js"}}</script>
+<script type="module" src="./main.js"></script>
+</body></html>

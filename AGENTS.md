@@ -47,16 +47,18 @@ agents/thumbnail/   7 thumbnail agents + TOKI-REFERENCE.md (identity lock v2)
                     + toki-reference/ (reference PNGs, binary, regenerate)
 skills/             threejs + thumbnail skill instructions
 three-kit/          kit.js (CameraRig, LabelProjector), vfx.js (three.quarks
-                    wrapper: plume/sparks/smoke/trail), VFX.md, vendor/
+                    wrapper: plume/sparks/smoke/trail), toki.js (Toki ko 3D
+                    page ke andar animate karna — TOKI-3D.md), VFX.md, vendor/
 motion/             motion.js (~35 seek-safe GSAP presets), engagement.js
 world/              world.js layered parallax environments
 mascot-v3/          Toki rig: SVG, 10 expressions, 18 poses, lip-sync, acting.js
 compositions/       HyperFrames HTML compositions (hello-mascot.html = sample)
 templates/          script, title/description, caption templates
-tools/              layout-qa.mjs (QA gate), render_insert.mjs (generic 3D frame renderer), make_words.py (word timings), make_bed.py (music),
+tools/              layout-qa.mjs (QA gate), render_insert.mjs (generic 3D frame renderer), setup_rhubarb.sh (lip-sync binary download), make_words.py (word timings), make_bed.py (music),
                     make_captions.py, make_mascot_sheet.py, embed_mascot.py
 episodes/<name>/    per-episode PLAN, script, research, brief, scripts, web/
-ASSETS-MANIFEST.md  binary assets NOT in repo + how to regenerate each
+assets-pack/        binary assets (base64 chunks) — python3 tools/unpack_assets.py se restore
+ASSETS-MANIFEST.md  assets-pack mein kya hai + jo ab bhi bahar hai
 ```
 
 ## Setup (once)
@@ -85,10 +87,18 @@ export HYPERFRAMES_EXTRACT_CACHE_DIR=$PWD/.tmp/extract TMPDIR=$PWD/.tmp
 ./node_modules/.bin/hyperframes browser ensure
 ```
 
-Binary pieces not in the repo (see ASSETS-MANIFEST.md): Rhubarb Lip Sync
-1.14.0 binary (download from its GitHub releases into `tools/`), Toki
-reference sheet PNG (regenerate: `cd mascot-v3 && node qa/make_contact_sheet.mjs`
-then `python3 tools/make_toki_reference_sheet.py`), node_modules (npm install). If something binary is missing,
+Binary assets repo mein hi hain, `assets-pack/` ke andar base64 chunks mein
+(GitHub snapshot route UTF-8 text-only hai). Clone ke baad ek baar chalao:
+
+```bash
+python3 tools/unpack_assets.py   # 120 files restore + sha256 verify
+```
+
+Isse Toki reference PNGs, mascot pose/expression shots, saare thumbnails,
+narration MP3s aur Rhubarb Lip Sync 1.14.0 binary + resources asal jagah
+par aa jayenge (Linux build; macOS/Windows par `bash tools/setup_rhubarb.sh`
+se apne OS ka build lo). Sirf node_modules bahar hai (npm install).
+If something binary is missing,
 regenerate/download it per the manifest — do not skip the stage silently.
 
 Verify setup by rendering the sample:
@@ -125,6 +135,20 @@ Verify setup by rendering the sample:
    **Determinism rule:** every frame is a pure function of time — seeded
    RNG, fixed-step VFX, no wall-clock, no Math.random. Re-rendering any
    frame must give identical output.
+   **Toki in the 3D page — use `three-kit/toki.js`, do not hand-wire it.**
+   Copy it to the insert's `web/lib/toki.js`; the build script inlines the
+   mascot SVG + gsap + mascot-v3.js (+ acting.js) + `window.CUES` (Rhubarb
+   mouthCues) as in Lightning's `build_insert_page.py`. Then
+   `const toki = await createToki({THREE, scene, camera, svgText, cues,
+   cueOffset: -cfg.start, duration, anchorAt})`,
+   `toki.segments(poses, segTimes)` for a pose + explain-beat per line, and
+   `await toki.update(t)` inside an **async** `renderTime` before
+   `renderer.render`. Default `mode:"plane"` puts Toki inside the scene
+   (real depth/occlusion, billboard); `mode:"overlay"` is the Lightning
+   DOM-overlay path. Full guide: `three-kit/TOKI-3D.md`; test:
+   `node three-kit/toki-demo/run.mjs`. Only transforming `#mascot-wrap`
+   (rotate/hop) is NOT Toki animation — poses, expressions and lip-sync
+   must come from the rig timeline via toki.js.
 6. **Layout QA gate.** `node tools/layout-qa.mjs <page>` — OUT/CLIP/SPILL/
    OVERLAP checks must report **FAILS 0** before rendering. Fix, don't waive.
 7. **Render.** Inserts frame-by-frame via the episode `render.mjs` /
@@ -190,6 +214,10 @@ Verify setup by rendering the sample:
   to `HYPERFRAMES_EXTRACT_CACHE_DIR=$PWD/.tmp/extract TMPDIR=$PWD/.tmp` bhi.
 - Render `Not a directory` error → render project folder leta hai, file
   nahi: `hyperframes render . -c compositions/<file>.html`.
+- Toki sirf ghum/hop kar raha hai, pose/expression/lip-sync nahi → rig
+  timeline wired nahi hai. `three-kit/toki.js` use karo (TOKI-3D.md):
+  `toki.segments()` + har frame `await toki.update(t)`. Mouth na hile to
+  cues khaali/offset galat hai — Rhubarb `bash tools/setup_rhubarb.sh` se.
 - Toki wrong in thumbnail → reference sheet not attached, or old identity
   lock used. Use identity lock v2 in `agents/thumbnail/TOKI-REFERENCE.md`.
 - Render very slow → normal without GPU. Sequential only; parallel renders
