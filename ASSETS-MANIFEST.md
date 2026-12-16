@@ -9,10 +9,10 @@ hogi** taaki system asal mein chal sake.
 
 | Asset | Size | Kaam | Kaise laayein / regenerate karein |
 |---|---|---|---|
-| `agents/thumbnail/toki-reference/toki-reference-sheet.png` | ~1.0 MB | Thumbnail generation mein Toki identity reference (sabse zaroori image) | `mascot-v3/` ke rig se banti hai: `tools/make_mascot_sheet.py` chalao, ya koi bhi 3-pose sheet banao (present + surprised + point) aur isi path par rakho. Identity details `agents/thumbnail/toki-reference/` ke docs mein hain |
+| `agents/thumbnail/toki-reference/toki-reference-sheet.png` | ~0.4 MB | Thumbnail generation mein Toki identity reference (sabse zaroori image) | `mascot-v3/` ke rig se banti hai: pehle `cd mascot-v3 && node qa/make_contact_sheet.mjs` (QA shots), phir repo root se `python3 tools/make_toki_reference_sheet.py` — sheet + dono canonical PNGs isi folder mein ban jayenge. Identity lock `agents/thumbnail/TOKI-REFERENCE.md` mein hai |
 | `agents/thumbnail/toki-reference/toki-canonical-present.png` | ~145 KB | Toki canonical pose | `mascot-v3/qa/shots/pose-present.png` ki copy hai — neeche wale shots regenerate karke copy kar lo |
 | `agents/thumbnail/toki-reference/toki-canonical-surprised.png` | ~130 KB | Toki surprised pose | `mascot-v3/qa/shots/expr-surprised.png` ki copy |
-| `mascot-v3/qa/shots/*.png` (28 files: 10 expressions + 18 poses) | ~130 KB each, kul ~3.7 MB | Toki pose/expression reference | `mascot-v3/mascot-v3.svg` + mascot JS se render hote hain; `tools/make_mascot_sheet.py` aur mascot-v3 ke QA scripts dekho |
+| `mascot-v3/qa/shots/*.png` (28 files: 10 expressions + 18 poses) | ~130 KB each, kul ~3.7 MB | Toki pose/expression reference | `mascot-v3/mascot-v3.svg` + mascot JS se render hote hain: `cd mascot-v3 && node qa/make_contact_sheet.mjs` (puppeteer-core + Chromium chahiye; Chromium na mile to `CHROME_PATH=/path/to/chrome` set karo) |
 | `mascot-v3/qa/contact-expressions.png`, `contact-poses.png` | 336 KB + 1.6 MB | QA contact sheets | Upar wale shots se banti hain, zaroori nahi |
 | Rhubarb Lip Sync 1.14.0 binary (`tools/rhubarb`) | ~200 MB folder | Lip-sync cues | github.com/DanielSWolf/rhubarb-lip-sync releases se 1.14.0 build download karke `tools/` mein extract karo (SETUP.md step 2) |
 | `node_modules/` | ~224 MB | HyperFrames + GSAP runtime | `npm install` se ban jata hai (package.json pinned hai) |

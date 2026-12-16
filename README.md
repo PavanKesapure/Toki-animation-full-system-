@@ -40,7 +40,8 @@ package.json / hyperframes.json             pinned deps (HyperFrames 0.10.46, GS
 agents/thumbnail/     Thumbnail designer system (7 agents: orchestrator,
                       topic analyst, competitor scout, concept designer,
                       prompt writer, QA reviewer, design critic) +
-                      toki-reference/ (identity lock + reference protocol)
+                      TOKI-REFERENCE.md (identity lock v2 + protocol) +
+                      toki-reference/ (reference PNGs, binary, regenerate)
 skills/               threejs skill + thumbnail skill (agent instructions)
 three-kit/            Three.js kit: kit.js (CameraRig, LabelProjector),
                       vfx.js (three.quarks wrapper), VFX.md, vendor/
@@ -52,7 +53,8 @@ compositions/         HyperFrames example compositions
 templates/            script / title-description / caption templates
 thumbnail-references/ thumbnail principles + channel pattern notes
 tools/                layout-qa.mjs (QA gate), make_bed.py (music),
-                      make_captions.py, make_mascot_sheet.py, embed_mascot.py
+                      make_captions.py, make_toki_reference_sheet.py,
+                      make_mascot_sheet.py (purana v1 QA), embed_mascot.py
 examples/             chhote working examples
 repo-eval-*/          GitHub repo evaluations (kya integrate kiya, kya nahi, kyun)
 

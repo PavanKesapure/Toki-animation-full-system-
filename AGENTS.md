@@ -33,7 +33,8 @@ upload pack (title/description/tags).
 ## Folder map
 
 ```
-agents/thumbnail/   7 thumbnail agents + toki-reference/ (identity lock)
+agents/thumbnail/   7 thumbnail agents + TOKI-REFERENCE.md (identity lock v2)
+                    + toki-reference/ (reference PNGs, binary, regenerate)
 skills/             threejs + thumbnail skill instructions
 three-kit/          kit.js (CameraRig, LabelProjector), vfx.js (three.quarks
                     wrapper: plume/sparks/smoke/trail), VFX.md, vendor/
@@ -54,19 +55,26 @@ ASSETS-MANIFEST.md  binary assets NOT in repo + how to regenerate each
 npm install                      # HyperFrames 0.10.46 + GSAP 3.15.1 pinned
 pip install pillow numpy
 ./node_modules/.bin/hyperframes doctor
-HYPERFRAMES_CACHE_DIR=$PWD/.cache ./node_modules/.bin/hyperframes browser ensure
+# NOTE (2026-12-16 OpenCode test mein verify): render file nahi, project
+# folder leta hai — composition -c se do. Cache dir private hona chahiye
+# (group-writable parent ho to HyperFrames refuse karta hai), isliye
+# $PWD/.cache ki jagah ~/.hf-private/cache use karo:
+mkdir -p ~/.hf-private/cache .tmp
+export HYPERFRAMES_CACHE_DIR=$HOME/.hf-private/cache
+export HYPERFRAMES_EXTRACT_CACHE_DIR=$PWD/.tmp/extract TMPDIR=$PWD/.tmp
+./node_modules/.bin/hyperframes browser ensure
 ```
 
 Binary pieces not in the repo (see ASSETS-MANIFEST.md): Rhubarb Lip Sync
 1.14.0 binary (download from its GitHub releases into `tools/`), Toki
-reference sheet PNG (regenerate via `tools/make_mascot_sheet.py` from
-`mascot-v3/`), node_modules (npm install). If something binary is missing,
+reference sheet PNG (regenerate: `cd mascot-v3 && node qa/make_contact_sheet.mjs`
+then `python3 tools/make_toki_reference_sheet.py`), node_modules (npm install). If something binary is missing,
 regenerate/download it per the manifest — do not skip the stage silently.
 
 Verify setup by rendering the sample:
 ```bash
 ./node_modules/.bin/hyperframes lint compositions/hello-mascot.html
-HYPERFRAMES_CACHE_DIR=$PWD/.cache ./node_modules/.bin/hyperframes render compositions/hello-mascot.html
+./node_modules/.bin/hyperframes render . -c compositions/hello-mascot.html
 ```
 
 ## Pipeline — make a video in this exact order
@@ -113,7 +121,8 @@ HYPERFRAMES_CACHE_DIR=$PWD/.cache ./node_modules/.bin/hyperframes render composi
    - 3 genuinely different concepts (different idea/composition, not
      colours), scored 7 criteria × 1–5 = /35 with reasons.
    - Generate with the **Toki reference sheet as a reference image**
-     (`agents/thumbnail/toki-reference/`). Identity lock v2 there is the
+     (`agents/thumbnail/toki-reference/toki-reference-sheet.png`).
+     Identity lock v2 in `agents/thumbnail/TOKI-REFERENCE.md` is the
      truth: ONE antenna (coral orb + cream star), amber eyes. Never use a
      previous thumbnail as the character reference.
    - Locked style: human-designer clean, restrained palette, no glossy AI
@@ -148,9 +157,14 @@ HYPERFRAMES_CACHE_DIR=$PWD/.cache ./node_modules/.bin/hyperframes render composi
 ## Common failures
 
 - three.quarks import error → version mismatch (r160 needs quarks 0.12.0).
-- HyperFrames cache refused → use `HYPERFRAMES_CACHE_DIR=$PWD/.cache`.
+- HyperFrames cache refused → cache dir private chahiye (group-writable
+  parent refuse hota hai). `mkdir -p ~/.hf-private/cache` karke
+  `HYPERFRAMES_CACHE_DIR=$HOME/.hf-private/cache` use karo; chhota /tmp ho
+  to `HYPERFRAMES_EXTRACT_CACHE_DIR=$PWD/.tmp/extract TMPDIR=$PWD/.tmp` bhi.
+- Render `Not a directory` error → render project folder leta hai, file
+  nahi: `hyperframes render . -c compositions/<file>.html`.
 - Toki wrong in thumbnail → reference sheet not attached, or old identity
-  lock used. Use `agents/thumbnail/toki-reference/` v2.
+  lock used. Use identity lock v2 in `agents/thumbnail/TOKI-REFERENCE.md`.
 - Render very slow → normal without GPU. Sequential only; parallel renders
   OOM. Estimate from measured frames/min.
 - Captions out of sync → word timings must come from the actual narration

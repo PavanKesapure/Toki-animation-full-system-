@@ -51,10 +51,11 @@ Toki reference sheet — ye do binary cheezein repo mein nahi hain:
 ln -s Rhubarb-Lip-Sync-1.14.0-Linux/rhubarb tools/rhubarb   # Linux example
 tools/rhubarb --version
 
-# Toki reference sheet mascot se regenerate karo:
-python3 tools/make_mascot_sheet.py
-# output ko agents/thumbnail/toki-reference/toki-reference-sheet.png par rakho
-# (details ASSETS-MANIFEST.md mein)
+# Toki reference sheet mascot se regenerate karo (2 steps):
+cd mascot-v3 && node qa/make_contact_sheet.mjs && cd ..   # QA shots
+python3 tools/make_toki_reference_sheet.py               # reference pack
+# output agents/thumbnail/toki-reference/ mein banta hai
+# (details ASSETS-MANIFEST.md mein; identity lock agents/thumbnail/TOKI-REFERENCE.md)
 ```
 
 ## Step 2: Sample video render karke test karo (pehli video, 6 second)
@@ -65,8 +66,15 @@ karke confirm karo ki poora system chal raha hai:
 
 ```bash
 ./node_modules/.bin/hyperframes lint compositions/hello-mascot.html
-HYPERFRAMES_CACHE_DIR=$PWD/.cache ./node_modules/.bin/hyperframes browser ensure
-HYPERFRAMES_CACHE_DIR=$PWD/.cache ./node_modules/.bin/hyperframes render compositions/hello-mascot.html
+# NOTE (2026-12-16 OpenCode test mein verify): render file nahi, project
+# folder leta hai — composition -c se do. Cache dir private hona chahiye
+# (group-writable parent ho to HyperFrames refuse karta hai), isliye
+# $PWD/.cache ki jagah ~/.hf-private/cache use karo:
+mkdir -p ~/.hf-private/cache .tmp
+export HYPERFRAMES_CACHE_DIR=$HOME/.hf-private/cache
+export HYPERFRAMES_EXTRACT_CACHE_DIR=$PWD/.tmp/extract TMPDIR=$PWD/.tmp
+./node_modules/.bin/hyperframes browser ensure
+./node_modules/.bin/hyperframes render . -c compositions/hello-mascot.html
 ```
 
 Render khatm hone par output MP4 milega — use khol kar dekho. Toki dikha
@@ -74,7 +82,7 @@ aur move kiya, matlab setup 100% sahi hai. 🎉
 
 Snapshot (single frame test) chahiye to:
 ```bash
-HYPERFRAMES_CACHE_DIR=$PWD/.cache ./node_modules/.bin/hyperframes snapshot compositions/hello-mascot.html --at 0.8,2.6,5.4 --no-end --output examples/snapshots
+./node_modules/.bin/hyperframes snapshot compositions/hello-mascot.html --at 0.8,2.6,5.4 --no-end --output examples/snapshots
 ```
 
 ## Step 3: Apni pehli asli video banao
@@ -140,7 +148,14 @@ cd Toki-animation-full-system-
 npm install                                   # hyperframes + gsap + lucide
 pip install pillow numpy
 ./node_modules/.bin/hyperframes doctor        # environment check
-HYPERFRAMES_CACHE_DIR=$PWD/.cache ./node_modules/.bin/hyperframes browser ensure
+# NOTE (2026-12-16 OpenCode test mein verify): render file nahi, project
+# folder leta hai — composition -c se do. Cache dir private hona chahiye
+# (group-writable parent ho to HyperFrames refuse karta hai), isliye
+# $PWD/.cache ki jagah ~/.hf-private/cache use karo:
+mkdir -p ~/.hf-private/cache .tmp
+export HYPERFRAMES_CACHE_DIR=$HOME/.hf-private/cache
+export HYPERFRAMES_EXTRACT_CACHE_DIR=$PWD/.tmp/extract TMPDIR=$PWD/.tmp
+./node_modules/.bin/hyperframes browser ensure
 ```
 
 **Rhubarb Lip Sync** (binary repo mein nahi hai — ASSETS-MANIFEST dekho):
@@ -156,7 +171,8 @@ tools/rhubarb --version
 **Binary assets** (Toki reference images, mascot QA shots, fonts agar koi):
 ASSETS-MANIFEST.md mein list hai ki kya chahiye aur kaise regenerate hoga.
 Mascot ka source `mascot-v3/` mein hai (SVG rig + JS), reference images usi
-se banti hain (`tools/make_mascot_sheet.py`).
+se banti hain (`mascot-v3/qa/make_contact_sheet.mjs` +
+`tools/make_toki_reference_sheet.py`).
 
 ## 3. Pipeline — ek video start to end
 
@@ -209,7 +225,7 @@ FAILS 0 hona chahiye, warna pehle fix karo. Details: `tools/layout-qa.md`.
 - 2D composition HyperFrames se:
   ```bash
   ./node_modules/.bin/hyperframes lint compositions/<episode>.html
-  HYPERFRAMES_CACHE_DIR=$PWD/.cache ./node_modules/.bin/hyperframes render compositions/<episode>.html
+  ./node_modules/.bin/hyperframes render . -c compositions/<episode>.html
   ```
 
 ### Stage 8: Composite
@@ -224,7 +240,8 @@ FAILS 0 hona chahiye, warna pehle fix karo. Details: `tools/layout-qa.md`.
 - Pehle same-topic competitor thumbnails asal mein dekho (image download
   karke inspect), phir 3 genuinely alag concepts, /35 scoring.
 - Generate hamesha Toki reference sheet ko reference image bana kar
-  (`agents/thumbnail/toki-reference/` — identity lock wahi hai; purana
+  (`agents/thumbnail/toki-reference/toki-reference-sheet.png` —
+  identity lock `agents/thumbnail/TOKI-REFERENCE.md` mein hai; purana
   galat lock mat use karna). Pichla thumbnail reference nahi banta.
 - Locked style: designer-clean, restrained colours, no glossy AI look,
   detailed realistic Toki, topic-creative background, big bold text
@@ -249,8 +266,14 @@ FAILS 0 hona chahiye, warna pehle fix karo. Details: `tools/layout-qa.md`.
 - **Render slow hai:** GPU nahi hai to normal hai (~40 frames/min).
   Frames gin kar time estimate do, andaza mat lagao.
 - **three.quarks error:** version check karo — r160 ke saath sirf 0.12.0.
-- **HyperFrames Chrome cache error:** `HYPERFRAMES_CACHE_DIR=$PWD/.cache`
-  use karo (group-writable `~/.cache` refuse hota hai).
+- **HyperFrames Chrome cache error:** cache dir aur uske parents private
+  hone chahiye — group-writable `~/.cache` ya repo ke andar ka `.cache`
+  (agar home group-writable hai) refuse hota hai. `mkdir -p ~/.hf-private/cache`
+  karke `HYPERFRAMES_CACHE_DIR=$HOME/.hf-private/cache` use karo. /tmp chhota
+  ho to `HYPERFRAMES_EXTRACT_CACHE_DIR=$PWD/.tmp/extract TMPDIR=$PWD/.tmp` bhi
+  set karo, warna `Low disk space` par render rukega.
+- **Render `Not a directory` error:** render project folder leta hai, HTML
+  file nahi — `hyperframes render . -c compositions/<file>.html` chalao.
 - **Toki thumbnail mein galat dikha:** reference sheet attach nahi hui hogi,
-  ya purana identity lock use hua hoga — `agents/thumbnail/toki-reference/`
+  ya purana identity lock use hua hoga — `agents/thumbnail/TOKI-REFERENCE.md`
   ka v2 lock hi sahi hai (ek antenna, coral orb + cream star, amber eyes).

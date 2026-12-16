@@ -43,7 +43,32 @@ const POSES = ["idle","present","presentL","explain","pointUp","think",
                "shrug","celebrate","worried","wave","hold","thumbsUp",
                "surprised","sad","determined","dizzy","relieved","bow"];
 
-const exe = join(homedir(), ".cache/ms-playwright/chromium-1148/chrome-linux/chrome");
+// Chromium discovery: CHROME_PATH env > Playwright cache > Puppeteer cache
+// > system Chrome/Chromium. (Pehle ek hardcoded path tha jo doosri machine
+// par fail hota tha.)
+import { existsSync, readdirSync } from "node:fs";
+function findChrome() {
+  if (process.env.CHROME_PATH && existsSync(process.env.CHROME_PATH))
+    return process.env.CHROME_PATH;
+  for (const base of [join(homedir(), ".cache/ms-playwright"),
+                      join(homedir(), ".cache/puppeteer/chrome")]) {
+    try {
+      for (const d of readdirSync(base).sort().reverse()) {
+        for (const rel of ["chrome-linux/chrome", "chrome-linux64/chrome",
+                           "chrome-mac/Chromium.app/Contents/MacOS/Chromium"]) {
+          const c = join(base, d, rel);
+          if (existsSync(c)) return c;
+        }
+      }
+    } catch {}
+  }
+  for (const c of ["/usr/bin/chromium", "/usr/bin/chromium-browser",
+                   "/usr/bin/google-chrome", "/usr/bin/google-chrome-stable"])
+    if (existsSync(c)) return c;
+  throw new Error("Chromium nahi mila. `hyperframes browser ensure` chalao " +
+                  "ya CHROME_PATH=/path/to/chrome set karo.");
+}
+const exe = findChrome();
 const browser = await puppeteer.launch({
   executablePath: exe, headless: true,
   args: ["--no-sandbox", "--disable-gpu", "--disable-dev-shm-usage",
