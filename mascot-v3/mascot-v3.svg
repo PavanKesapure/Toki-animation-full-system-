@@ -1,0 +1,536 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 780" role="img" aria-label="Toki v3, original mascot robot">
+  <!-- TOKI v3 (2026-12-15) — artist pass 2 on the original design.
+       Identity unchanged (mint robot, cream face screen, coral pods/antenna,
+       mustard scarf). v3 vs v2:
+       - Cleaner silhouette, wider line-weight range (outer 12 / mid 8 /
+         inner 5.5 / detail 3.5), filled tapered brows + lashes.
+       - SOFT shading: gradient-fade shade shapes (no hard flat cel edge),
+         ambient occlusion under scarf/head/arms, rim light kept one side.
+       - Two-bone arms (shoulder ball + elbow ball, robot joints) drawn in
+         FRONT layer so raised hands never vanish behind the head (v2 flaw);
+         forearm groups #forearm-left/#forearm-right bend for think /
+         hands-on-cheeks / hold / shrug / thumbs-up.
+       - Real hands: 3 fingers + thumb silhouette, point + thumbs-up swaps.
+       - Blush with hatch strokes (#blush-left/#blush-right, JS-driven),
+         scarf knot + striped tail + fringe, antenna halo + star filament,
+         shoe toe-cap + laces + sole tread, chest pulse emblem.
+       - 10 expressions (neutral happy surprised thinking worried
+         celebrating sad determined dizzy relieved), mouths A-H+X unchanged.
+       - #held-object (hidden sample star-bubble for pose "hold"),
+         #tk-grain (hidden, optional texture, Mascot.grain()).
+       Rig coords identical to v2: head 320,420 arms 196/444,478
+       legs 272/368,600 antenna 320,118 scarf-tail 428,452. -->
+  <defs>
+    <linearGradient id="tk-mint" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#A8E9D2"/><stop offset=".5" stop-color="#7FD1B9"/>
+      <stop offset="1" stop-color="#4FAE90"/>
+    </linearGradient>
+    <linearGradient id="tk-mint-d" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6CC7AB"/><stop offset="1" stop-color="#35876C"/>
+    </linearGradient>
+    <linearGradient id="tk-screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFDF6"/><stop offset=".65" stop-color="#FFF6E9"/>
+      <stop offset="1" stop-color="#FFE3C2"/>
+    </linearGradient>
+    <linearGradient id="tk-coral" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF9A86"/><stop offset="1" stop-color="#E8432F"/>
+    </linearGradient>
+    <linearGradient id="tk-mustard" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFD97A"/><stop offset="1" stop-color="#EE9C14"/>
+    </linearGradient>
+    <radialGradient id="tk-iris" cx=".42" cy=".36" r=".78">
+      <stop offset="0" stop-color="#FFD08A"/><stop offset=".4" stop-color="#F09A35"/>
+      <stop offset=".8" stop-color="#A85D12"/><stop offset="1" stop-color="#5E3006"/>
+    </radialGradient>
+    <radialGradient id="tk-blush" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#FF8F78" stop-opacity=".9"/>
+      <stop offset=".6" stop-color="#FF9D8A" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#FF9D8A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="tk-bulb" cx=".38" cy=".32" r=".82">
+      <stop offset="0" stop-color="#FFE3DE"/><stop offset=".38" stop-color="#FF8A7A"/>
+      <stop offset="1" stop-color="#D93424"/>
+    </radialGradient>
+    <radialGradient id="tk-shadow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#2E2240" stop-opacity=".34"/>
+      <stop offset=".65" stop-color="#2E2240" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#2E2240" stop-opacity="0"/>
+    </radialGradient>
+    <!-- soft shade fades: hard cel edge -> gradient terminator -->
+    <linearGradient id="tk-shade-r" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2E2240" stop-opacity="0"/>
+      <stop offset="1" stop-color="#2E2240" stop-opacity=".20"/>
+    </linearGradient>
+    <linearGradient id="tk-shade-l" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0" stop-color="#2E2240" stop-opacity="0"/>
+      <stop offset="1" stop-color="#2E2240" stop-opacity=".16"/>
+    </linearGradient>
+    <linearGradient id="tk-ao" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2E2240" stop-opacity=".26"/>
+      <stop offset="1" stop-color="#2E2240" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="tk-glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity=".65"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="tk-grain-f" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="7"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.18  0 0 0 0 0.13  0 0 0 0 0.25  0 0 0 .55 0"/>
+    </filter>
+    <clipPath id="tk-clip">
+      <path d="M320 104 q152-6 170 94 q14 80 4 162 q-8 74-74 86 q-100 16-200 0 q-66-12-74-86 q-10-82 4-162 q18-100 170-94z"/>
+      <path d="M196 436 q124-34 248 0 q28 80 12 154 q-8 42-54 48 q-82 12-164 0 q-46-6-54-48 q-16-74 12-154z"/>
+    </clipPath>
+    <style>
+      .ol  { stroke:#2E2240; stroke-width:12; stroke-linejoin:round; stroke-linecap:round; }
+      .ol8 { stroke:#2E2240; stroke-width:8;  stroke-linejoin:round; stroke-linecap:round; }
+      .ol6 { stroke:#2E2240; stroke-width:5.5; stroke-linejoin:round; stroke-linecap:round; }
+      .ol4 { stroke:#2E2240; stroke-width:3.5; stroke-linejoin:round; stroke-linecap:round; }
+      .shade { fill:#2E2240; opacity:.13; }
+      .rim { fill:none; stroke:#E2FFF4; stroke-width:7; stroke-linecap:round; opacity:.9; }
+      .rim4{ fill:none; stroke:#E2FFF4; stroke-width:4; stroke-linecap:round; opacity:.8; }
+      .mouth-in{ fill:#5B2A3C; } .tongue{ fill:#FF8FA3; } .teeth{ fill:#FFFFFF; }
+      .sclera{ fill:#FFFFFF; } .ink{ fill:#2E2240; }
+      .lid { fill:none; stroke:#2E2240; stroke-width:9; stroke-linecap:round; }
+      .lid7{ fill:none; stroke:#2E2240; stroke-width:7; stroke-linecap:round; }
+    </style>
+  </defs>
+
+  <!-- grounding shadow: soft outer + contact core (group squashes with jump) -->
+  <g id="ground-shadow">
+    <ellipse cx="320" cy="744" rx="196" ry="34" fill="url(#tk-shadow)"/>
+    <ellipse cx="320" cy="740" rx="128" ry="20" fill="#2E2240" opacity=".20"/>
+  </g>
+
+  <g id="mascot-root">
+    <!-- ===== legs + shoes (toe cap, laces, tread) ===== -->
+    <g id="leg-left" style="transform-origin:272px 600px">
+      <path class="ol" fill="url(#tk-mint-d)" d="M246 590 q-6 54 0 90 l52 0 q8-46 2-90 q-27-11-54 0z"/>
+      <path fill="url(#tk-shade-r)" d="M276 592 q8 42 4 88 l18 0 q8-46 2-90 q-12-5-24 2z"/>
+      <path class="ol" fill="url(#tk-coral)" d="M226 672 q46-16 88-6 q28 7 26 32 q-2 22-30 22 l-74 0 q-26 0-26-24 q0-19 16-24z"/>
+      <path class="ol6" fill="#FFF6E9" d="M210 692 q-2 28 26 28 l22 0 q-16-16-18-34 q-18 0-30 6z"/>
+      <path class="ol4" fill="none" d="M262 676 l22 10 M284 676 l-22 10 M266 692 l20 8 M286 692 l-20 8"/>
+      <path class="ol6" fill="#FFF6E9" d="M210 706 q65 13 130 0 l0 13 q-65 13-130 0z"/>
+      <path class="ol4" fill="none" opacity=".55" d="M232 712 l0 9 M262 715 l0 9 M292 715 l0 9 M318 712 l0 9"/>
+      <path class="rim" d="M232 680 q30-9 60-5"/>
+    </g>
+    <g id="leg-right" style="transform-origin:368px 600px">
+      <path class="ol" fill="url(#tk-mint-d)" d="M340 590 q-6 54 0 90 l52 0 q8-46 2-90 q-27-11-54 0z"/>
+      <path fill="url(#tk-shade-r)" d="M370 592 q8 42 4 88 l18 0 q8-46 2-90 q-12-5-24 2z"/>
+      <path class="ol" fill="url(#tk-coral)" d="M320 672 q46-16 88-6 q28 7 26 32 q-2 22-30 22 l-74 0 q-26 0-26-24 q0-19 16-24z"/>
+      <path class="ol6" fill="#FFF6E9" d="M304 692 q-2 28 26 28 l22 0 q-16-16-18-34 q-18 0-30 6z"/>
+      <path class="ol4" fill="none" d="M356 676 l22 10 M378 676 l-22 10 M360 692 l20 8 M380 692 l-20 8"/>
+      <path class="ol6" fill="#FFF6E9" d="M304 706 q65 13 130 0 l0 13 q-65 13-130 0z"/>
+      <path class="ol4" fill="none" opacity=".55" d="M326 712 l0 9 M356 715 l0 9 M386 715 l0 9 M412 712 l0 9"/>
+      <path class="rim" d="M326 680 q30-9 60-5"/>
+    </g>
+
+    <!-- ===== torso ===== -->
+    <g id="torso">
+      <path class="ol" fill="url(#tk-mint)" d="M196 434 q124-36 248 0 q28 80 12 156 q-8 42-54 48 q-82 12-164 0 q-46-6-54-48 q-16-76 12-156z"/>
+      <path fill="url(#tk-shade-r)" d="M386 420 q52 12 62 66 q14 70-2 122 q-10 28-50 34 q30-112-10-222z"/>
+      <path fill="url(#tk-ao)" d="M196 452 q124 30 248 0 q4 26 2 48 q-126 28-252 0 q-2-22 2-48z"/>
+      <path class="rim" d="M204 452 q-20 68-10 132"/>
+      <!-- chest glass panel + pulse emblem + buttons -->
+      <path class="ol8" fill="url(#tk-screen)" d="M242 490 q78-15 156 0 q11 46 2 86 q-80 17-160 0 q-9-40 2-86z"/>
+      <path fill="url(#tk-glass)" d="M260 494 l46-7-32 88-28-5z"/>
+      <path id="chest-emblem" fill="none" stroke="#E8432F" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"
+            d="M272 534 h26 l9-18 13 34 10-16 h38"/>
+      <circle class="ol6" fill="url(#tk-mustard)" cx="284" cy="562" r="11"/>
+      <circle class="ol6" fill="url(#tk-mint-d)" cx="320" cy="566" r="11"/>
+      <circle class="ol6" fill="url(#tk-coral)" cx="356" cy="562" r="11"/>
+      <circle fill="#FFF" cx="280" cy="558" r="3.5"/><circle fill="#FFF" cx="316" cy="562" r="3.5"/>
+      <circle fill="#FFF" cx="352" cy="558" r="3.5"/>
+      <path class="ol4" fill="none" opacity=".45" d="M208 614 q112 24 224 0"/>
+      <circle fill="#2E2240" opacity=".4" cx="220" cy="472" r="5"/>
+      <circle fill="#2E2240" opacity=".4" cx="420" cy="472" r="5"/>
+    </g>
+
+    <!-- ===== scarf: striped tail + fringe, wrap, knot ===== -->
+    <g id="scarf">
+      <g id="scarf-tail" style="transform-origin:428px 452px">
+        <path class="ol" fill="url(#tk-mustard)" d="M402 444 q54 8 68 54 q15 50-6 96 q-7 15-26 13 l-36-4 q-17-2-15-21 l6-108 q2-26 9-30z"/>
+        <path fill="url(#tk-shade-r)" d="M440 462 q26 48 14 112 l-22-2 q18-56 8-110z"/>
+        <path fill="#E8432F" opacity=".85" d="M394 540 l72 8 q2 16-2 30 l-72-8 q0-16 2-30z"/>
+        <path class="ol4" fill="none" opacity=".5" d="M398 492 q30 6 58 4 M396 516 q32 6 62 4"/>
+        <g id="scarf-fringe" style="transform-origin:430px 600px">
+          <path class="ol6" fill="none" d="M402 604 l-3 26 M424 608 l-1 27 M446 608 l2 26 M464 602 l6 24"/>
+        </g>
+      </g>
+      <path class="ol" fill="url(#tk-mustard)" d="M190 406 q130 48 260 0 q9 32-4 60 q-126 42-252 0 q-13-28-4-60z"/>
+      <path fill="url(#tk-shade-r)" d="M378 428 q42-7 68-22 q9 32-4 60 q-32 11-66 15 q12-28 2-53z"/>
+      <path fill="url(#tk-ao)" d="M196 448 q124 38 248 0 q-2 12-6 20 q-118 34-236 0 q-4-8-6-20z"/>
+      <path class="ol4" fill="none" opacity=".5" d="M230 422 q7 24 2 46 M298 436 q5 22 0 44 M366 424 q-5 24 0 46"/>
+      <path class="rim" d="M202 414 q62 24 126 26"/>
+      <circle class="ol8" fill="url(#tk-mustard)" cx="428" cy="450" r="24"/>
+      <path class="ol4" fill="none" opacity=".55" d="M414 438 q14 10 28 2 M416 458 q12 8 24 0"/>
+    </g>
+
+
+    <!-- ===== head ===== -->
+    <g id="head-group" style="transform-origin:320px 420px">
+      <g id="antenna" style="transform-origin:320px 118px">
+        <path class="ol8" fill="none" d="M320 124 q-8-54 34-82"/>
+        <circle id="antenna-glow" cx="366" cy="36" r="52" fill="#FF8A7A" opacity=".22"/>
+        <circle id="antenna-glow2" cx="366" cy="36" r="38" fill="#FFB3A6" opacity=".30"/>
+        <circle class="ol" fill="url(#tk-bulb)" cx="366" cy="36" r="28"/>
+        <path fill="#FFF3C4" d="M366 20 l4.5 10.5 11.5 1.2-8.6 7.6 2.6 11.2-10-6-10 6 2.6-11.2-8.6-7.6 11.5-1.2z"/>
+        <ellipse fill="#FFFFFF" opacity=".9" cx="354" cy="24" rx="9" ry="6" transform="rotate(-30 354 24)"/>
+        <g id="antenna-sparkles" fill="#FFD97A">
+          <path d="M414 8 l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/>
+          <path d="M322 2 l2.4 6.4 6.4 2.4-6.4 2.4-2.4 6.4-2.4-6.4-6.4-2.4 6.4-2.4z"/>
+        </g>
+      </g>
+      <!-- ear pods -->
+      <g id="pod-left">
+        <path class="ol" fill="url(#tk-coral)" d="M144 234 q-36 4-38 46 l0 46 q2 42 38 46 q23 2 27-23 l0-92 q-4-25-27-23z"/>
+        <path class="ol6" fill="#C23324" d="M130 268 q-13 37 0 72 q15 7 21-11 l0-50 q-6-18-21-11z"/>
+        <circle fill="#FFD9D4" cx="138" cy="292" r="4"/><circle fill="#FFD9D4" cx="138" cy="308" r="4"/>
+        <circle fill="#FFD9D4" cx="138" cy="324" r="4"/>
+        <path class="rim" d="M118 254 q-9 48 0 96"/>
+      </g>
+      <g id="pod-right">
+        <path class="ol" fill="url(#tk-coral)" d="M496 234 q36 4 38 46 l0 46 q-2 42-38 46 q-23 2-27-23 l0-92 q4-25 27-23z"/>
+        <path class="ol6" fill="#C23324" d="M510 268 q13 37 0 72 q-15 7-21-11 l0-50 q6-18 21-11z"/>
+        <circle fill="#FFD9D4" cx="502" cy="292" r="4"/><circle fill="#FFD9D4" cx="502" cy="308" r="4"/>
+        <circle fill="#FFD9D4" cx="502" cy="324" r="4"/>
+        <path fill="url(#tk-shade-r)" d="M506 238 q26 10 28 44 l0 44 q-2 38-30 46 q14-66 2-134z"/>
+      </g>
+      <!-- head shell -->
+      <path class="ol" fill="url(#tk-mint)" d="M320 102 q152-6 170 94 q14 80 4 162 q-8 74-74 86 q-100 16-200 0 q-66-12-74-86 q-10-82 4-162 q18-100 170-94z"/>
+      <path fill="url(#tk-shade-r)" d="M424 118 q56 32 62 100 q12 80 2 146 q-8 64-66 80 q36-166 2-326z"/>
+      <path class="rim" d="M184 148 q-27 42-31 108"/>
+      <path fill="url(#tk-glass)" d="M206 126 q74-18 150-11 q-72 9-138 29z"/>
+      <circle fill="#2E2240" opacity=".35" cx="176" cy="392" r="5"/>
+      <circle fill="#2E2240" opacity=".35" cx="464" cy="392" r="5"/>
+      <!-- face screen -->
+      <path class="ol" fill="url(#tk-screen)" d="M320 144 q120-4 134 76 q10 64 2 122 q-6 56-60 66 q-76 12-152 0 q-54-10-60-66 q-8-58 2-122 q14-80 134-76z"/>
+      <path fill="url(#tk-ao)" d="M192 176 q14-28 60-34 q68-8 136 0 q46 6 60 34 q-128-22-256 0z"/>
+      <path fill="url(#tk-glass)" d="M212 166 q46-15 96-15 l-54 156 q-36-4-54-17z"/>
+      <path fill="url(#tk-shade-r)" d="M414 160 q34 16 40 64 q9 60 2 116 q-6 50-52 64 q24-122 10-244z"/>
+      <!-- blush + hatch (JS sets group opacity per expression) -->
+      <g id="blush-left" opacity=".75">
+        <ellipse fill="url(#tk-blush)" cx="220" cy="338" rx="40" ry="22"/>
+        <path stroke="#F0765F" stroke-width="4" stroke-linecap="round" opacity=".65" d="M196 330 l16 12 M214 326 l16 13 M232 328 l14 11"/>
+      </g>
+      <g id="blush-right" opacity=".75">
+        <ellipse fill="url(#tk-blush)" cx="420" cy="338" rx="40" ry="22"/>
+        <path stroke="#F0765F" stroke-width="4" stroke-linecap="round" opacity=".65" d="M396 330 l16 12 M414 326 l16 13 M432 328 l14 11"/>
+      </g>
+      <path class="ol4" fill="none" opacity=".4" d="M315 314 q6 8 12 0"/>
+
+      <!-- ===== expressions ===== -->
+      <g class="expr-eyes" data-expr="neutral">
+        <path class="ink" d="M204 212 q46-21 92-6 q7 2 5 9 q-2 7-11 5 q-42-10-80 5 q-9 3-11-4 q-2-6 5-9z"/>
+        <path class="ink" d="M344 206 q46-15 92 6 q7 3 5 9 q-2 7-11 4 q-38-15-80-5 q-9 2-11-5 q-2-7 5-9z"/>
+        <g class="eye-ball" style="transform-origin:250px 266px">
+          <path class="ol6 sclera" d="M202 268 q15-36 50-38 q38 0 48 36 q-13 32-50 34 q-36-2-48-32z"/>
+          <g class="iris">
+            <circle cx="252" cy="266" r="26" fill="url(#tk-iris)"/>
+            <circle cx="252" cy="266" r="26" fill="none" stroke="#5E3006" stroke-width="3" opacity=".7"/>
+            <path stroke="#6E3A08" stroke-width="2.4" opacity=".6" d="M252 243 v10 M235 249 l6 8 M269 249 l-6 8 M231 266 h10 M263 266 h10 M237 283 l7-7 M267 283 l-7-7"/>
+            <circle cx="252" cy="266" r="12" fill="#241633"/>
+            <circle cx="242" cy="255" r="7" fill="#FFF"/><circle cx="262" cy="277" r="3.4" fill="#FFF" opacity=".9"/>
+          </g>
+          <path class="lid" d="M204 264 q17-34 50-36 q34 0 46 34"/>
+          <path class="ol4" fill="none" d="M210 242 l-13-11 M227 231 l-7-14"/>
+          <path class="ol4" fill="none" opacity=".45" d="M214 294 q36 15 72 0 M212 220 q40-17 80-2"/>
+        </g>
+        <g class="eye-ball" style="transform-origin:390px 266px">
+          <path class="ol6 sclera" d="M340 268 q15-36 50-38 q38 0 48 36 q-13 32-50 34 q-36-2-48-32z"/>
+          <g class="iris">
+            <circle cx="392" cy="266" r="26" fill="url(#tk-iris)"/>
+            <circle cx="392" cy="266" r="26" fill="none" stroke="#5E3006" stroke-width="3" opacity=".7"/>
+            <path stroke="#6E3A08" stroke-width="2.4" opacity=".6" d="M392 243 v10 M375 249 l6 8 M409 249 l-6 8 M371 266 h10 M403 266 h10 M377 283 l7-7 M407 283 l-7-7"/>
+            <circle cx="392" cy="266" r="12" fill="#241633"/>
+            <circle cx="382" cy="255" r="7" fill="#FFF"/><circle cx="402" cy="277" r="3.4" fill="#FFF" opacity=".9"/>
+          </g>
+          <path class="lid" d="M342 264 q17-34 50-36 q34 0 46 34"/>
+          <path class="ol4" fill="none" d="M430 242 l13-11 M413 231 l7-14"/>
+          <path class="ol4" fill="none" opacity=".45" d="M352 294 q36 15 72 0 M348 220 q40-17 80-2"/>
+        </g>
+      </g>
+
+      <g class="expr-eyes" data-expr="happy" style="display:none">
+        <path class="ink" d="M204 206 q46-23 92-8 q7 2 5 9 q-2 7-11 5 q-42-10-80 6 q-9 4-11-3 q-2-6 5-9z"/>
+        <path class="ink" d="M344 198 q46-15 92 8 q7 3 5 9 q-2 7-11 3 q-38-16-80-6 q-9 2-11-5 q-2-7 5-9z"/>
+        <path fill="none" stroke="#2E2240" stroke-width="11" stroke-linecap="round" d="M206 278 q44-47 88 0"/>
+        <path fill="none" stroke="#2E2240" stroke-width="11" stroke-linecap="round" d="M346 278 q44-47 88 0"/>
+        <path class="ol4" fill="none" d="M210 262 l-13-9 M430 262 l13-9"/>
+        <path class="ol4" fill="none" opacity=".45" d="M218 298 q32 13 64 0 M358 298 q32 13 64 0"/>
+      </g>
+
+      <g class="expr-eyes" data-expr="celebrating" style="display:none">
+        <path class="ink" d="M204 200 q46-25 92-9 q7 2 5 9 q-2 7-11 5 q-42-11-80 7 q-9 4-11-3 q-2-6 5-9z"/>
+        <path class="ink" d="M344 191 q46-16 92 9 q7 3 5 9 q-2 7-11 3 q-38-18-80-7 q-9 2-11-5 q-2-7 5-9z"/>
+        <path fill="none" stroke="#2E2240" stroke-width="12" stroke-linecap="round" d="M204 280 q46-52 92 0"/>
+        <path fill="none" stroke="#2E2240" stroke-width="12" stroke-linecap="round" d="M344 280 q46-52 92 0"/>
+        <path class="ol4" fill="none" d="M208 262 l-14-10 M432 262 l14-10"/>
+        <g fill="#F5A623">
+          <path d="M172 206 l4 12 12 4-12 4-4 12-4-12-12-4 12-4z"/>
+          <path d="M468 196 l4 12 12 4-12 4-4 12-4-12-12-4 12-4z"/>
+          <circle cx="188" cy="166" r="6" fill="#E8432F"/><circle cx="452" cy="158" r="6" fill="#57B79B"/>
+          <rect x="160" y="252" width="16" height="7" rx="3" fill="#57B79B" transform="rotate(-28 168 255)"/>
+          <rect x="464" y="246" width="16" height="7" rx="3" fill="#E8432F" transform="rotate(28 472 249)"/>
+        </g>
+      </g>
+
+      <g class="expr-eyes" data-expr="surprised" style="display:none">
+        <path class="ink" d="M202 194 q48-25 96-10 q7 2 5 10 q-2 7-12 4 q-44-10-83 8 q-9 4-11-3 q-2-7 5-9z"/>
+        <path class="ink" d="M342 184 q48-15 96 10 q7 2 5 9 q-2 7-11 3 q-39-18-83-8 q-10 3-12-4 q-2-8 5-10z"/>
+        <g class="eye-ball" style="transform-origin:250px 264px">
+          <ellipse class="ol6 sclera" cx="250" cy="264" rx="44" ry="42"/>
+          <g class="iris"><circle cx="250" cy="269" r="18" fill="url(#tk-iris)"/>
+            <circle cx="250" cy="269" r="8.5" fill="#241633"/>
+            <circle cx="243" cy="260" r="5" fill="#FFF"/></g>
+          <path class="lid7" d="M210 242 q40-28 80 0"/>
+          <path class="ol4" fill="none" d="M214 230 l-11-12 M426 230 l11-12" opacity="0"/>
+        </g>
+        <g class="eye-ball" style="transform-origin:390px 264px">
+          <ellipse class="ol6 sclera" cx="390" cy="264" rx="44" ry="42"/>
+          <g class="iris"><circle cx="390" cy="269" r="18" fill="url(#tk-iris)"/>
+            <circle cx="390" cy="269" r="8.5" fill="#241633"/>
+            <circle cx="383" cy="260" r="5" fill="#FFF"/></g>
+          <path class="lid7" d="M350 242 q40-28 80 0"/>
+        </g>
+        <path class="ol4" fill="none" d="M196 222 l-16-8 M444 222 l16-8"/>
+      </g>
+
+      <g class="expr-eyes" data-expr="thinking" style="display:none">
+        <path class="ink" d="M204 228 l88-17 q8-1 9 7 q1 7-8 8 l-84 15 q-9 1-10-6 q-1-6 5-7z"/>
+        <path class="ink" d="M344 204 q46-15 92 6 q7 3 5 9 q-2 7-11 4 q-38-15-80-5 q-9 2-11-5 q-2-7 5-9z"/>
+        <g class="eye-ball" style="transform-origin:250px 266px">
+          <path class="ol6 sclera" d="M202 268 q15-36 50-38 q38 0 48 36 q-13 32-50 34 q-36-2-48-32z"/>
+          <g class="iris"><circle cx="267" cy="253" r="24" fill="url(#tk-iris)"/>
+            <circle cx="267" cy="253" r="11" fill="#241633"/>
+            <circle cx="258" cy="243" r="6.5" fill="#FFF"/></g>
+          <path class="lid" d="M204 264 q17-34 50-36 q34 0 46 34"/>
+        </g>
+        <g class="eye-ball" style="transform-origin:390px 266px">
+          <path class="ol6 sclera" d="M340 268 q15-36 50-38 q38 0 48 36 q-13 32-50 34 q-36-2-48-32z"/>
+          <g class="iris"><circle cx="407" cy="253" r="24" fill="url(#tk-iris)"/>
+            <circle cx="407" cy="253" r="11" fill="#241633"/>
+            <circle cx="398" cy="243" r="6.5" fill="#FFF"/></g>
+          <path class="lid" d="M342 264 q17-34 50-36 q34 0 46 34"/>
+        </g>
+        <circle class="ol6" fill="url(#tk-mustard)" cx="488" cy="122" r="21"/>
+        <path class="ol6" fill="none" d="M481 115 q7-11 15-2 q6 7-6 12 l0 7 M488 143 l0 1"/>
+      </g>
+
+      <g class="expr-eyes" data-expr="worried" style="display:none">
+        <path class="ink" d="M206 232 l86-32 q8-3 11 4 q3 7-5 10 l-84 30 q-9 3-12-4 q-3-6 4-8z"/>
+        <path class="ink" d="M434 232 l-86-32 q-8-3-11 4 q-3 7 5 10 l84 30 q9 3 12-4 q3-6-4-8z"/>
+        <g class="eye-ball" style="transform-origin:250px 272px">
+          <path class="ol6 sclera" d="M206 274 q13-32 46-34 q34 0 44 32 q-11 28-46 30 q-34-2-44-28z"/>
+          <g class="iris"><circle cx="250" cy="279" r="22" fill="url(#tk-iris)"/>
+            <circle cx="250" cy="279" r="10.5" fill="#241633"/>
+            <circle cx="242" cy="270" r="6" fill="#FFF"/></g>
+          <path class="lid" d="M208 270 q15-30 46-32 q30 0 42 30"/>
+        </g>
+        <g class="eye-ball" style="transform-origin:390px 272px">
+          <path class="ol6 sclera" d="M344 274 q13-32 46-34 q34 0 44 32 q-11 28-46 30 q-34-2-44-28z"/>
+          <g class="iris"><circle cx="390" cy="279" r="22" fill="url(#tk-iris)"/>
+            <circle cx="390" cy="279" r="10.5" fill="#241633"/>
+            <circle cx="382" cy="270" r="6" fill="#FFF"/></g>
+          <path class="lid" d="M346 270 q15-30 46-32 q30 0 42 30"/>
+        </g>
+        <path class="ol6" fill="#8FD8FF" d="M452 192 q21 32 0 49 q-21-17 0-49z"/>
+        <ellipse fill="#FFF" opacity=".85" cx="445" cy="220" rx="4.5" ry="8"/>
+      </g>
+
+      <g class="expr-eyes" data-expr="sad" style="display:none">
+        <path class="ink" d="M208 236 l78-36 q8-3 11 4 q3 7-5 11 l-76 33 q-9 4-12-3 q-3-7 4-9z"/>
+        <path class="ink" d="M432 236 l-78-36 q-8-3-11 4 q-3 7 5 11 l76 33 q9 4 12-3 q3-7-4-9z"/>
+        <g class="eye-ball" style="transform-origin:250px 278px">
+          <path class="ol6 sclera" d="M208 272 q42-16 84 0 q-4 30-42 32 q-38-2-42-32z"/>
+          <g class="iris"><circle cx="250" cy="288" r="20" fill="url(#tk-iris)"/>
+            <circle cx="250" cy="288" r="9.5" fill="#241633"/>
+            <circle cx="243" cy="280" r="5.5" fill="#FFF"/></g>
+          <path class="lid" d="M206 270 q44-18 88 0"/>
+          <path class="ol4" fill="none" opacity=".5" d="M216 306 q34 12 68 0"/>
+        </g>
+        <g class="eye-ball" style="transform-origin:390px 278px">
+          <path class="ol6 sclera" d="M348 272 q42-16 84 0 q-4 30-42 32 q-38-2-42-32z"/>
+          <g class="iris"><circle cx="390" cy="288" r="20" fill="url(#tk-iris)"/>
+            <circle cx="390" cy="288" r="9.5" fill="#241633"/>
+            <circle cx="383" cy="280" r="5.5" fill="#FFF"/></g>
+          <path class="lid" d="M346 270 q44-18 88 0"/>
+          <path class="ol4" fill="none" opacity=".5" d="M356 306 q34 12 68 0"/>
+        </g>
+        <path class="ol6" fill="#8FD8FF" d="M196 296 q15 24 0 37 q-15-13 0-37z"/>
+        <ellipse fill="#FFF" opacity=".85" cx="191" cy="316" rx="3.5" ry="6"/>
+      </g>
+
+      <g class="expr-eyes" data-expr="determined" style="display:none">
+        <path class="ink" d="M202 206 l92 26 q8 3 5 11 q-3 8-12 5 l-88-27 q-9-3-6-11 q2-7 9-4z"/>
+        <path class="ink" d="M438 206 l-92 26 q-8 3-5 11 q3 8 12 5 l88-27 q9-3 6-11 q-2-7-9-4z"/>
+        <g class="eye-ball" style="transform-origin:250px 272px">
+          <path class="ol6 sclera" d="M204 280 q18-30 50-30 q32 2 44 26 q-16 24-48 24 q-34 0-46-20z"/>
+          <g class="iris"><circle cx="254" cy="276" r="21" fill="url(#tk-iris)"/>
+            <circle cx="254" cy="276" r="8.5" fill="#241633"/>
+            <circle cx="246" cy="267" r="5.5" fill="#FFF"/></g>
+          <path class="lid" d="M202 282 q20-34 54-33 q30 2 44 27"/>
+          <path class="ol4" fill="none" d="M216 300 q34 12 68 0"/>
+        </g>
+        <g class="eye-ball" style="transform-origin:390px 272px">
+          <path class="ol6 sclera" d="M342 276 q12-24 44-26 q32 0 50 30 q-12 20-46 20 q-32 0-48-24z"/>
+          <g class="iris"><circle cx="386" cy="276" r="21" fill="url(#tk-iris)"/>
+            <circle cx="386" cy="276" r="8.5" fill="#241633"/>
+            <circle cx="378" cy="267" r="5.5" fill="#FFF"/></g>
+          <path class="lid" d="M340 276 q14-25 44-27 q34-1 54 33"/>
+          <path class="ol4" fill="none" d="M356 300 q34 12 68 0"/>
+        </g>
+        <path class="ol4" fill="none" d="M182 252 l-18-6 M184 276 l-19 2 M458 252 l18-6 M456 276 l19 2"/>
+      </g>
+
+      <g class="expr-eyes" data-expr="dizzy" style="display:none">
+        <path fill="none" stroke="#2E2240" stroke-width="8" stroke-linecap="round" d="M206 214 q22-14 44 0 q22 14 44 0"/>
+        <path fill="none" stroke="#2E2240" stroke-width="8" stroke-linecap="round" d="M346 214 q22-14 44 0 q22 14 44 0"/>
+        <g class="eye-ball" style="transform-origin:250px 268px">
+          <ellipse class="ol6 sclera" cx="250" cy="268" rx="42" ry="38"/>
+          <path fill="none" stroke="#2E2240" stroke-width="6" stroke-linecap="round"
+                d="M250 268 m0-4 a4 4 0 1 1-4 4 a9 9 0 1 1 9-9 a15 15 0 1 1-15 15 a22 22 0 1 1 22-22"/>
+        </g>
+        <g class="eye-ball" style="transform-origin:390px 268px">
+          <ellipse class="ol6 sclera" cx="390" cy="268" rx="42" ry="38"/>
+          <path fill="none" stroke="#2E2240" stroke-width="6" stroke-linecap="round"
+                d="M390 268 m0-4 a4 4 0 1 0 4 4 a9 9 0 1 0-9-9 a15 15 0 1 0 15 15 a22 22 0 1 0-22-22"/>
+        </g>
+        <g id="dizzy-stars" style="transform-origin:320px 150px" fill="#F5A623">
+          <path d="M320 96 l4 12 12 4-12 4-4 12-4-12-12-4 12-4z"/>
+          <path d="M196 114 l3.4 10 10 3.4-10 3.4-3.4 10-3.4-10-10-3.4 10-3.4z"/>
+          <path d="M444 114 l3.4 10 10 3.4-10 3.4-3.4 10-3.4-10-10-3.4 10-3.4z"/>
+        </g>
+      </g>
+
+      <g class="expr-eyes" data-expr="relieved" style="display:none">
+        <path class="ink" d="M206 208 q44-20 88-7 q7 2 5 9 q-2 7-11 5 q-40-10-76 5 q-9 3-11-4 q-2-6 5-8z"/>
+        <path class="ink" d="M346 201 q44-13 88 7 q7 2 5 8 q-2 7-11 4 q-36-15-76-5 q-9 2-11-5 q-2-7 5-9z"/>
+        <path fill="none" stroke="#2E2240" stroke-width="11" stroke-linecap="round" d="M208 262 q42 40 84 0"/>
+        <path fill="none" stroke="#2E2240" stroke-width="11" stroke-linecap="round" d="M348 262 q42 40 84 0"/>
+        <path class="ol4" fill="none" opacity=".45" d="M220 296 q30 12 60 0 M360 296 q30 12 60 0"/>
+        <path class="ol6" fill="#8FD8FF" d="M466 216 q14-20 30-22 q-4 16-18 26 q-10 6-12-4z"/>
+        <g fill="#DFF3FF" stroke="#2E2240" stroke-width="4">
+          <circle cx="484" cy="370" r="11"/><circle cx="504" cy="360" r="14"/><circle cx="520" cy="374" r="9"/>
+        </g>
+      </g>
+
+      <!-- mouths A-H + X (unchanged from v2, centre ~(320,362)) -->
+      <g class="mouth" id="mouth-A" style="display:none"><path class="ol6" fill="none" d="M280 366 q40 10 80 0"/></g>
+      <g class="mouth" id="mouth-B" style="display:none">
+        <rect class="ol6 teeth" x="276" y="348" width="88" height="32" rx="16"/>
+        <path class="ol4" fill="none" d="M276 364 h88 M298 350 v28 M320 350 v28 M342 350 v28"/>
+      </g>
+      <g class="mouth" id="mouth-C" style="display:none">
+        <ellipse class="ol6 mouth-in" cx="320" cy="368" rx="44" ry="32"/>
+        <path class="teeth" d="M280 352 q40-14 80 0 l-4 15 q-36-11-72 0z"/>
+        <ellipse class="tongue" cx="320" cy="388" rx="25" ry="11"/>
+      </g>
+      <g class="mouth" id="mouth-D" style="display:none">
+        <ellipse class="ol6 mouth-in" cx="320" cy="372" rx="48" ry="46"/>
+        <path class="teeth" d="M276 348 q44-18 88 0 l-5 17 q-39-13-78 0z"/>
+        <ellipse class="tongue" cx="320" cy="402" rx="29" ry="14"/>
+      </g>
+      <g class="mouth" id="mouth-E" style="display:none">
+        <ellipse class="ol6 mouth-in" cx="320" cy="370" rx="28" ry="36"/>
+        <ellipse class="tongue" cx="320" cy="392" rx="16" ry="9"/>
+      </g>
+      <g class="mouth" id="mouth-F" style="display:none">
+        <circle class="ol6 mouth-in" cx="320" cy="368" r="17"/>
+        <path class="ol4" fill="none" d="M290 354 q11 6 15 15 M350 354 q-11 6-15 15"/>
+      </g>
+      <g class="mouth" id="mouth-G" style="display:none">
+        <path class="ol6 teeth" d="M278 348 h84 v22 q-42 13-84 0z"/>
+        <path class="ol4" fill="none" d="M299 350 v17 M320 350 v19 M341 350 v17"/>
+        <path class="ol6" fill="none" d="M280 380 q40 15 80 0"/>
+      </g>
+      <g class="mouth" id="mouth-H" style="display:none">
+        <ellipse class="ol6 mouth-in" cx="320" cy="370" rx="42" ry="34"/>
+        <path class="ol6 tongue" d="M301 386 q-2-32 19-36 q21 4 19 36 q-19 11-38 0z"/>
+      </g>
+      <g class="mouth" id="mouth-X"><path class="ol6" fill="none" d="M282 356 q38 28 76 0"/></g>
+    </g>
+
+    <!-- ===== arms FRONT layer: shoulder ball, upper arm, elbow ball,
+         forearm, cuff, fingered hand (+ point / thumbs swaps) ===== -->
+    <g id="arm-left" style="transform-origin:196px 478px">
+      <path fill="#2E2240" opacity=".12" d="M224 470 q-78 16-118 74 q-16 24 2 40 q20 16 44-2 q44-34 82-66 q22-20 12-38 q-6-12-22-8z"/>
+      <path class="ol" fill="url(#tk-mint)" d="M222 456 q-72 10-112 66 q-18 26-2 44 q18 20 44 2 q46-32 80-64 q20-20 10-38 q-6-12-20-10z"/>
+      <path fill="url(#tk-shade-l)" d="M150 496 q-30 24-40 48 q14 14 36 2 q30-18 58-44 q-26 8-54-6z"/>
+      <path class="rim" d="M208 466 q-56 12-88 52"/>
+      <circle class="ol8" fill="url(#tk-mint-d)" cx="198" cy="486" r="30"/>
+      <circle fill="#E2FFF4" opacity=".85" cx="187" cy="474" r="7"/>
+      <circle fill="#2E2240" opacity=".45" cx="198" cy="486" r="5"/>
+      <g id="forearm-left" style="transform-origin:124px 548px">
+        <path class="ol" fill="url(#tk-mint)" d="M102 532 q-14 54-18 104 l46 6 q6-52 20-88 q4-24-16-30 q-24-6-32 8z"/>
+        <path fill="url(#tk-shade-r)" d="M124 528 q18 6 16 28 q-12 38-16 84 l-16-2 q10-58 16-110z"/>
+        <path class="rim4" d="M98 546 q-10 44-12 82"/>
+        <circle class="ol8" fill="url(#tk-mint-d)" cx="124" cy="548" r="26"/>
+        <circle fill="#E2FFF4" opacity=".85" cx="115" cy="538" r="6"/>
+        <path class="ol8" fill="url(#tk-mustard)" d="M82 618 l50 6-2 26-50-6z"/>
+        <path class="ol4" fill="none" opacity=".55" d="M84 632 l48 6"/>
+        <g id="hand-left">
+          <path class="ol" fill="#FFF6E9" d="M84 640 q-20 8-22 34 l-2 22 q0 14 13 15 q12 1 14-12 l2-20 1 28 q1 15 14 15 q13 0 14-14 l1-27 2 24 q2 14 15 12 q12-2 11-16 l-3-34 q14 4 22-6 q8-12-2-22 q-12-11-28-8 l-52 9z"/>
+          <path class="ol4" fill="none" d="M88 682 q0 12-1 22 M118 684 q1 12 2 20"/>
+          <path class="shade" d="M132 644 q20 8 18 30 q-2 20-18 28 q12-30 0-58z"/>
+        </g>
+        <g id="hand-left-point" style="display:none">
+          <path class="ol" fill="#FFF6E9" d="M84 640 q-18 10-16 34 q2 20 20 24 l4 30 q2 15 15 14 q13-1 13-16 l-2-28 q20 2 28-12 q8-16-4-28 q-14-13-34-12 l-24-10z"/>
+          <path class="ol4" fill="none" d="M92 664 q14 8 28 4 M94 684 q12 6 24 2"/>
+          <path class="shade" d="M128 652 q18 10 14 28 q-4 16-20 20 q12-24 6-48z"/>
+        </g>
+      </g>
+    </g>
+
+    <g id="arm-right" style="transform-origin:444px 478px">
+      <path fill="#2E2240" opacity=".12" d="M416 470 q78 16 118 74 q16 24-2 40 q-20 16-44-2 q-44-34-82-66 q-22-20-12-38 q6-12 22-8z"/>
+      <path class="ol" fill="url(#tk-mint)" d="M418 456 q72 10 112 66 q18 26 2 44 q-18 20-44 2 q-46-32-80-64 q-20-20-10-38 q6-12 20-10z"/>
+      <path fill="url(#tk-shade-r)" d="M490 496 q30 24 40 48 q-14 14-36 2 q-30-18-58-44 q26 8 54-6z"/>
+      <path class="rim" d="M432 466 q56 12 88 52"/>
+      <circle class="ol8" fill="url(#tk-mint-d)" cx="442" cy="486" r="30"/>
+      <circle fill="#E2FFF4" opacity=".85" cx="431" cy="474" r="7"/>
+      <circle fill="#2E2240" opacity=".45" cx="442" cy="486" r="5"/>
+      <g id="forearm-right" style="transform-origin:516px 548px">
+        <path class="ol" fill="url(#tk-mint)" d="M538 532 q14 54 18 104 l-46 6 q-6-52-20-88 q-4-24 16-30 q24-6 32 8z"/>
+        <path fill="url(#tk-shade-r)" d="M530 530 q16 54 20 108 l-18 2 q-6-56-16-104 q4-10 14-6z"/>
+        <path class="rim4" d="M542 546 q10 44 12 82"/>
+        <circle class="ol8" fill="url(#tk-mint-d)" cx="516" cy="548" r="26"/>
+        <circle fill="#E2FFF4" opacity=".85" cx="507" cy="538" r="6"/>
+        <path class="ol8" fill="url(#tk-mustard)" d="M558 618 l-50 6 2 26 50-6z"/>
+        <path class="ol4" fill="none" opacity=".55" d="M556 632 l-48 6"/>
+        <g id="hand-right">
+          <path class="ol" fill="#FFF6E9" d="M556 640 q20 8 22 34 l2 22 q0 14-13 15 q-12 1-14-12 l-2-20-1 28 q-1 15-14 15 q-13 0-14-14 l-1-27-2 24 q-2 14-15 12 q-12-2-11-16 l3-34 q-14 4-22-6 q-8-12 2-22 q12-11 28-8 l52 9z"/>
+          <path class="ol4" fill="none" d="M552 682 q0 12 1 22 M522 684 q-1 12-2 20"/>
+          <path class="shade" d="M508 644 q-20 8-18 30 q2 20 18 28 q-12-30 0-58z"/>
+        </g>
+        <g id="hand-right-point" style="display:none">
+          <path class="ol" fill="#FFF6E9" d="M556 640 q18 10 16 34 q-2 20-20 24 l-4 30 q-2 15-15 14 q-13-1-13-16 l2-28 q-20 2-28-12 q-8-16 4-28 q14-13 34-12 l24-10z"/>
+          <path class="ol4" fill="none" d="M548 664 q-14 8-28 4 M546 684 q-12 6-24 2"/>
+          <path class="shade" d="M512 652 q-18 10-14 28 q4 16 20 20 q-12-24-6-48z"/>
+        </g>
+        <g id="hand-right-thumbs" style="display:none" transform="rotate(-108 536 648)">
+          <!-- local thumb points up-right; thumbsUp pose rotates it upright -->
+          <path class="ol" fill="#FFF6E9" d="M512 650 q-16 4-18 22 q-2 22 16 32 q20 11 42 4 q20-6 24-26 q3-18-10-28 l14-26 q6-14-6-20 q-13-6-21 6 l-12 20 q-14-2-29 16z"/>
+          <path class="ol4" fill="none" d="M506 676 q16 8 34 4 M512 696 q14 6 30 2"/>
+          <path class="shade" d="M552 668 q18 8 16 26 q-2 16-18 22 q10-26 2-48z"/>
+        </g>
+      </g>
+    </g>
+
+    <!-- ===== held object (pose "hold"; replace inner art per episode) ===== -->
+    <g id="held-object" style="display:none">
+      <circle cx="320" cy="522" r="66" fill="#BDEBFF" opacity=".35"/>
+      <circle class="ol6" fill="#E8F9FF" fill-opacity=".55" cx="320" cy="522" r="58"/>
+      <path class="ol6" fill="url(#tk-mustard)" d="M320 478 l14 30 33 4-24 22 7 32-30-17-30 17 7-32-24-22 33-4z"/>
+      <ellipse fill="#FFFFFF" opacity=".85" cx="290" cy="488" rx="16" ry="9" transform="rotate(-32 292 516)"/>
+      <path fill="#FFD97A" d="M402 466 l4 11 11 4-11 4-4 11-4-11-11-4 11-4z"/>
+      <path fill="#FFD97A" d="M236 572 l3 9 9 3-9 3-3 9-3-9-9-3 9-3z"/>
+    </g>
+
+    <!-- optional texture (off by default; Mascot.grain(tl,true,at)) -->
+    <g id="tk-grain" style="display:none" clip-path="url(#tk-clip)">
+      <rect x="120" y="80" width="400" height="580" filter="url(#tk-grain-f)" opacity=".16"
+            style="mix-blend-mode:overlay"/>
+    </g>
+  </g>
+</svg>

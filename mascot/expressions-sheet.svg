@@ -1,0 +1,2355 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1155">
+<rect width="100%" height="100%" fill="#FFF4E0"/>
+<g transform="translate(15,5) scale(0.45)">
+  <!--
+    TOKI — original mascot for this studio (designed 2026-12-15 for this project).
+    A squarish mint-green robot with a cream face screen, coral antenna bulb and
+    a mustard scarf. Not based on any existing channel's character or palette.
+    Rig contract (see MASCOT.md):
+      #arm-left / #arm-right  rotate around shoulder (transform-origin set inline)
+      #head-group             bob / tilt
+      .expr-eyes[data-expr]   one visible at a time (neutral|happy|surprised|thinking|worried)
+      .mouth#mouth-A..H,#mouth-X  one visible at a time (Rhubarb cue values)
+    Default state: neutral expression, mouth X (idle).
+  -->
+  <defs>
+    <style>
+      .outline { stroke:#2E2240; stroke-width:10; stroke-linejoin:round; stroke-linecap:round; }
+      .thin    { stroke:#2E2240; stroke-width:7;  stroke-linejoin:round; stroke-linecap:round; }
+      .mint    { fill:#7FD1B9; }
+      .mint-d  { fill:#57B79B; }
+      .cream   { fill:#FFF6E9; }
+      .coral   { fill:#FF6B5E; }
+      .mustard { fill:#FFC24B; }
+      .plum    { fill:#2E2240; }
+      .mouth-in{ fill:#5B2A3C; }
+      .tongue  { fill:#FF8FA3; }
+      .teeth   { fill:#FFFFFF; }
+    </style>
+  </defs>
+
+  <g id="mascot-root">
+    <!-- feet -->
+    <g id="feet">
+      <path class="outline coral" d="M208 640 h70 a18 18 0 0 1 18 18 v14 h-106 v-14 a18 18 0 0 1 18-18z"/>
+      <path class="outline coral" d="M322 640 h70 a18 18 0 0 1 18 18 v14 h-106 v-14 a18 18 0 0 1 18-18z"/>
+      <rect class="outline mint-d" x="238" y="585" width="34" height="62" rx="14"/>
+      <rect class="outline mint-d" x="330" y="585" width="34" height="62" rx="14"/>
+    </g>
+
+    <!-- arms (behind torso at shoulder, hands in front visually via layering) -->
+    <g id="arm-left" style="transform-origin:172px 470px">
+      <path class="outline mint" d="M172 455 q-78 18 -88 96 q-3 26 22 30 q24 4 32-22 q12-44 52-62z"/>
+      <circle class="outline cream" cx="112" cy="578" r="30"/>
+    </g>
+    <g id="arm-right" style="transform-origin:428px 470px">
+      <path class="outline mint" d="M428 455 q78 18 88 96 q3 26 -22 30 q-24 4 -32-22 q-12-44 -52-62z"/>
+      <circle class="outline cream" cx="488" cy="578" r="30"/>
+    </g>
+
+    <!-- torso -->
+    <g id="torso">
+      <rect class="outline mint" x="165" y="420" width="270" height="185" rx="58"/>
+      <rect class="outline cream" x="225" y="478" width="150" height="92" rx="26"/>
+      <circle class="thin mustard" cx="262" cy="512" r="13"/>
+      <circle class="thin coral"   cx="300" cy="512" r="13"/>
+      <circle class="thin mint-d"  cx="338" cy="512" r="13"/>
+      <path class="thin" fill="none" d="M252 545 h96"/>
+    </g>
+
+    <!-- scarf -->
+    <g id="scarf">
+      <path class="outline mustard" d="M185 408 q115 44 230 0 l-6 52 q-109 38 -218 0z"/>
+      <path class="outline mustard" d="M392 448 l34 96 q4 16 -14 20 l-34 6 q-16 2 -18-14 l-10-92z"/>
+      <path class="thin" fill="none" d="M368 540 l44-8 M372 556 l42-8"/>
+    </g>
+
+    <!-- head -->
+    <g id="head-group" style="transform-origin:300px 400px">
+      <!-- antenna -->
+      <g id="antenna" style="transform-origin:300px 118px">
+        <path class="outline" fill="none" d="M300 122 q-4-44 26-66"/>
+        <circle class="outline coral" cx="338" cy="48" r="26"/>
+        <circle fill="#FFD9D4" cx="329" cy="39" r="8"/>
+      </g>
+      <!-- ear pods -->
+      <rect class="outline coral" x="98"  y="238" width="44" height="92" rx="20"/>
+      <rect class="outline coral" x="458" y="238" width="44" height="92" rx="20"/>
+      <!-- head shell -->
+      <rect class="outline mint" x="132" y="112" width="336" height="308" rx="86"/>
+      <!-- face screen -->
+      <rect class="outline cream" x="168" y="148" width="264" height="238" rx="64"/>
+      <!-- cheeks -->
+      <ellipse fill="#FFB3A7" opacity="0.85" cx="212" cy="318" rx="24" ry="14"/>
+      <ellipse fill="#FFB3A7" opacity="0.85" cx="388" cy="318" rx="24" ry="14"/>
+
+      <!-- ===== expressions: brows + eyes, one group visible ===== -->
+      <g class="expr-eyes" data-expr="neutral">
+        <path class="thin" fill="none" d="M222 208 q26-12 52 0 M326 208 q26-12 52 0"/>
+        <ellipse class="plum" cx="248" cy="248" rx="17" ry="24"/>
+        <ellipse class="plum" cx="352" cy="248" rx="17" ry="24"/>
+        <circle fill="#fff" cx="254" cy="239" r="6"/><circle fill="#fff" cx="358" cy="239" r="6"/>
+      </g>
+      <g class="expr-eyes" data-expr="happy" style="display:none">
+        <path class="thin" fill="none" d="M222 202 q26-16 52-2 M326 200 q26-14 52 2"/>
+        <path class="outline" fill="none" d="M224 256 q24-30 48 0 M328 256 q24-30 48 0"/>
+      </g>
+      <g class="expr-eyes" data-expr="surprised" style="display:none">
+        <path class="thin" fill="none" d="M220 190 q28-16 56-4 M324 186 q28-12 56 4"/>
+        <circle class="thin cream" cx="248" cy="246" r="27"/>
+        <circle class="thin cream" cx="352" cy="246" r="27"/>
+        <circle class="plum" cx="248" cy="250" r="10"/>
+        <circle class="plum" cx="352" cy="250" r="10"/>
+      </g>
+      <g class="expr-eyes" data-expr="thinking" style="display:none">
+        <path class="thin" fill="none" d="M222 214 l52-10 M326 200 q26-12 52 0"/>
+        <ellipse class="plum" cx="262" cy="242" rx="15" ry="21"/>
+        <ellipse class="plum" cx="366" cy="242" rx="15" ry="21"/>
+        <circle fill="#fff" cx="267" cy="234" r="5"/><circle fill="#fff" cx="371" cy="234" r="5"/>
+        <circle class="thin mustard" cx="428" cy="150" r="17"/>
+        <path class="thin" fill="none" d="M422 144 q6-9 12-2 q5 6-4 10 l0 6 M430 168 l0 1"/>
+      </g>
+      <g class="expr-eyes" data-expr="worried" style="display:none">
+        <path class="thin" fill="none" d="M222 196 l50 18 M378 196 l-50 18"/>
+        <ellipse class="plum" cx="248" cy="252" rx="15" ry="20"/>
+        <ellipse class="plum" cx="352" cy="252" rx="15" ry="20"/>
+        <circle fill="#fff" cx="253" cy="244" r="5"/><circle fill="#fff" cx="357" cy="244" r="5"/>
+        <path class="thin" fill="#8FD8FF" d="M420 196 q16 24 0 36 q-16-12 0-36z"/>
+      </g>
+
+      <!-- ===== mouths A-H + X (Rhubarb / Preston Blair), centre ~(300,330) ===== -->
+      <!-- A: closed, lips pressed (M/B/P) -->
+      <g class="mouth" id="mouth-A" style="display:none">
+        <path class="thin" fill="none" d="M262 334 q38 10 76 0"/>
+      </g>
+      <!-- B: slightly open, teeth together (most consonants) -->
+      <g class="mouth" id="mouth-B" style="display:none">
+        <rect class="thin teeth" x="258" y="318" width="84" height="30" rx="15"/>
+        <path class="thin" fill="none" d="M258 333 h84 M279 320 v26 M300 320 v26 M321 320 v26"/>
+      </g>
+      <!-- C: open vowel (eh) -->
+      <g class="mouth" id="mouth-C" style="display:none">
+        <ellipse class="thin mouth-in" cx="300" cy="336" rx="42" ry="30"/>
+        <path class="teeth" d="M262 322 q38-14 76 0 l-4 14 q-34-10-68 0z"/>
+        <ellipse class="tongue" cx="300" cy="354" rx="24" ry="11"/>
+      </g>
+      <!-- D: wide open (ah) -->
+      <g class="mouth" id="mouth-D" style="display:none">
+        <ellipse class="thin mouth-in" cx="300" cy="340" rx="46" ry="44"/>
+        <path class="teeth" d="M258 318 q42-18 84 0 l-5 16 q-37-12-74 0z"/>
+        <ellipse class="tongue" cx="300" cy="368" rx="28" ry="14"/>
+      </g>
+      <!-- E: rounded (oh) -->
+      <g class="mouth" id="mouth-E" style="display:none">
+        <ellipse class="thin mouth-in" cx="300" cy="338" rx="27" ry="34"/>
+        <ellipse class="tongue" cx="300" cy="358" rx="15" ry="9"/>
+      </g>
+      <!-- F: pursed (oo/w) -->
+      <g class="mouth" id="mouth-F" style="display:none">
+        <circle class="thin mouth-in" cx="300" cy="336" r="16"/>
+        <path class="thin" fill="none" d="M272 322 q10 6 14 14 M328 322 q-10 6-14 14"/>
+      </g>
+      <!-- G: upper teeth on lower lip (f/v) -->
+      <g class="mouth" id="mouth-G" style="display:none">
+        <path class="thin teeth" d="M260 318 h80 v20 q-40 12-80 0z"/>
+        <path class="thin" fill="none" d="M280 320 v16 M300 320 v18 M320 320 v16"/>
+        <path class="thin" fill="none" d="M262 348 q38 14 76 0"/>
+      </g>
+      <!-- H: open, tongue up (l) -->
+      <g class="mouth" id="mouth-H" style="display:none">
+        <ellipse class="thin mouth-in" cx="300" cy="338" rx="40" ry="32"/>
+        <path class="thin tongue" d="M282 352 q-2-30 18-34 q20 4 18 34 q-18 10-36 0z"/>
+      </g>
+      <!-- X: idle / rest, gentle smile -->
+      <g class="mouth" id="mouth-X">
+        <path class="thin" fill="none" d="M264 326 q36 26 72 0"/>
+      </g>
+    </g>
+  </g>
+</g>
+<text x="150" y="367" font-family="sans-serif" font-size="26" font-weight="bold" fill="#2E2240" text-anchor="middle">neutral</text>
+<g transform="translate(315,5) scale(0.45)">
+  <!--
+    TOKI — original mascot for this studio (designed 2026-12-15 for this project).
+    A squarish mint-green robot with a cream face screen, coral antenna bulb and
+    a mustard scarf. Not based on any existing channel's character or palette.
+    Rig contract (see MASCOT.md):
+      #arm-left / #arm-right  rotate around shoulder (transform-origin set inline)
+      #head-group             bob / tilt
+      .expr-eyes[data-expr]   one visible at a time (neutral|happy|surprised|thinking|worried)
+      .mouth#mouth-A..H,#mouth-X  one visible at a time (Rhubarb cue values)
+    Default state: neutral expression, mouth X (idle).
+  -->
+  <defs>
+    <style>
+      .outline { stroke:#2E2240; stroke-width:10; stroke-linejoin:round; stroke-linecap:round; }
+      .thin    { stroke:#2E2240; stroke-width:7;  stroke-linejoin:round; stroke-linecap:round; }
+      .mint    { fill:#7FD1B9; }
+      .mint-d  { fill:#57B79B; }
+      .cream   { fill:#FFF6E9; }
+      .coral   { fill:#FF6B5E; }
+      .mustard { fill:#FFC24B; }
+      .plum    { fill:#2E2240; }
+      .mouth-in{ fill:#5B2A3C; }
+      .tongue  { fill:#FF8FA3; }
+      .teeth   { fill:#FFFFFF; }
+    </style>
+  </defs>
+
+  <g id="mascot-root">
+    <!-- feet -->
+    <g id="feet">
+      <path class="outline coral" d="M208 640 h70 a18 18 0 0 1 18 18 v14 h-106 v-14 a18 18 0 0 1 18-18z"/>
+      <path class="outline coral" d="M322 640 h70 a18 18 0 0 1 18 18 v14 h-106 v-14 a18 18 0 0 1 18-18z"/>
+      <rect class="outline mint-d" x="238" y="585" width="34" height="62" rx="14"/>
+      <rect class="outline mint-d" x="330" y="585" width="34" height="62" rx="14"/>
+    </g>
+
+    <!-- arms (behind torso at shoulder, hands in front visually via layering) -->
+    <g id="arm-left" style="transform-origin:172px 470px">
+      <path class="outline mint" d="M172 455 q-78 18 -88 96 q-3 26 22 30 q24 4 32-22 q12-44 52-62z"/>
+      <circle class="outline cream" cx="112" cy="578" r="30"/>
+    </g>
+    <g id="arm-right" style="transform-origin:428px 470px">
+      <path class="outline mint" d="M428 455 q78 18 88 96 q3 26 -22 30 q-24 4 -32-22 q-12-44 -52-62z"/>
+      <circle class="outline cream" cx="488" cy="578" r="30"/>
+    </g>
+
+    <!-- torso -->
+    <g id="torso">
+      <rect class="outline mint" x="165" y="420" width="270" height="185" rx="58"/>
+      <rect class="outline cream" x="225" y="478" width="150" height="92" rx="26"/>
+      <circle class="thin mustard" cx="262" cy="512" r="13"/>
+      <circle class="thin coral"   cx="300" cy="512" r="13"/>
+      <circle class="thin mint-d"  cx="338" cy="512" r="13"/>
+      <path class="thin" fill="none" d="M252 545 h96"/>
+    </g>
+
+    <!-- scarf -->
+    <g id="scarf">
+      <path class="outline mustard" d="M185 408 q115 44 230 0 l-6 52 q-109 38 -218 0z"/>
+      <path class="outline mustard" d="M392 448 l34 96 q4 16 -14 20 l-34 6 q-16 2 -18-14 l-10-92z"/>
+      <path class="thin" fill="none" d="M368 540 l44-8 M372 556 l42-8"/>
+    </g>
+
+    <!-- head -->
+    <g id="head-group" style="transform-origin:300px 400px">
+      <!-- antenna -->
+      <g id="antenna" style="transform-origin:300px 118px">
+        <path class="outline" fill="none" d="M300 122 q-4-44 26-66"/>
+        <circle class="outline coral" cx="338" cy="48" r="26"/>
+        <circle fill="#FFD9D4" cx="329" cy="39" r="8"/>
+      </g>
+      <!-- ear pods -->
+      <rect class="outline coral" x="98"  y="238" width="44" height="92" rx="20"/>
+      <rect class="outline coral" x="458" y="238" width="44" height="92" rx="20"/>
+      <!-- head shell -->
+      <rect class="outline mint" x="132" y="112" width="336" height="308" rx="86"/>
+      <!-- face screen -->
+      <rect class="outline cream" x="168" y="148" width="264" height="238" rx="64"/>
+      <!-- cheeks -->
+      <ellipse fill="#FFB3A7" opacity="0.85" cx="212" cy="318" rx="24" ry="14"/>
+      <ellipse fill="#FFB3A7" opacity="0.85" cx="388" cy="318" rx="24" ry="14"/>
+
+      <!-- ===== expressions: brows + eyes, one group visible ===== -->
+      <g class="expr-eyes" data-expr="neutral" style="display:none">
+        <path class="thin" fill="none" d="M222 208 q26-12 52 0 M326 208 q26-12 52 0"/>
+        <ellipse class="plum" cx="248" cy="248" rx="17" ry="24"/>
+        <ellipse class="plum" cx="352" cy="248" rx="17" ry="24"/>
+        <circle fill="#fff" cx="254" cy="239" r="6"/><circle fill="#fff" cx="358" cy="239" r="6"/>
+      </g>
+      <g class="expr-eyes" data-expr="happy">
+        <path class="thin" fill="none" d="M222 202 q26-16 52-2 M326 200 q26-14 52 2"/>
+        <path class="outline" fill="none" d="M224 256 q24-30 48 0 M328 256 q24-30 48 0"/>
+      </g>
+      <g class="expr-eyes" data-expr="surprised" style="display:none">
+        <path class="thin" fill="none" d="M220 190 q28-16 56-4 M324 186 q28-12 56 4"/>
+        <circle class="thin cream" cx="248" cy="246" r="27"/>
+        <circle class="thin cream" cx="352" cy="246" r="27"/>
+        <circle class="plum" cx="248" cy="250" r="10"/>
+        <circle class="plum" cx="352" cy="250" r="10"/>
+      </g>
+      <g class="expr-eyes" data-expr="thinking" style="display:none">
+        <path class="thin" fill="none" d="M222 214 l52-10 M326 200 q26-12 52 0"/>
+        <ellipse class="plum" cx="262" cy="242" rx="15" ry="21"/>
+        <ellipse class="plum" cx="366" cy="242" rx="15" ry="21"/>
+        <circle fill="#fff" cx="267" cy="234" r="5"/><circle fill="#fff" cx="371" cy="234" r="5"/>
+        <circle class="thin mustard" cx="428" cy="150" r="17"/>
+        <path class="thin" fill="none" d="M422 144 q6-9 12-2 q5 6-4 10 l0 6 M430 168 l0 1"/>
+      </g>
+      <g class="expr-eyes" data-expr="worried" style="display:none">
+        <path class="thin" fill="none" d="M222 196 l50 18 M378 196 l-50 18"/>
+        <ellipse class="plum" cx="248" cy="252" rx="15" ry="20"/>
+        <ellipse class="plum" cx="352" cy="252" rx="15" ry="20"/>
+        <circle fill="#fff" cx="253" cy="244" r="5"/><circle fill="#fff" cx="357" cy="244" r="5"/>
+        <path class="thin" fill="#8FD8FF" d="M420 196 q16 24 0 36 q-16-12 0-36z"/>
+      </g>
+
+      <!-- ===== mouths A-H + X (Rhubarb / Preston Blair), centre ~(300,330) ===== -->
+      <!-- A: closed, lips pressed (M/B/P) -->
+      <g class="mouth" id="mouth-A" style="display:none">
+        <path class="thin" fill="none" d="M262 334 q38 10 76 0"/>
+      </g>
+      <!-- B: slightly open, teeth together (most consonants) -->
+      <g class="mouth" id="mouth-B" style="display:none">
+        <rect class="thin teeth" x="258" y="318" width="84" height="30" rx="15"/>
+        <path class="thin" fill="none" d="M258 333 h84 M279 320 v26 M300 320 v26 M321 320 v26"/>
+      </g>
+      <!-- C: open vowel (eh) -->
+      <g class="mouth" id="mouth-C" style="display:none">
+        <ellipse class="thin mouth-in" cx="300" cy="336" rx="42" ry="30"/>
+        <path class="teeth" d="M262 322 q38-14 76 0 l-4 14 q-34-10-68 0z"/>
+        <ellipse class="tongue" cx="300" cy="354" rx="24" ry="11"/>
+      </g>
+      <!-- D: wide open (ah) -->
+      <g class="mouth" id="mouth-D" style="display:none">
+        <ellipse class="thin mouth-in" cx="300" cy="340" rx="46" ry="44"/>
+        <path class="teeth" d="M258 318 q42-18 84 0 l-5 16 q-37-12-74 0z"/>
+        <ellipse class="tongue" cx="300" cy="368" rx="28" ry="14"/>
+      </g>
+      <!-- E: rounded (oh) -->
+      <g class="mouth" id="mouth-E" style="display:none">
+        <ellipse class="thin mouth-in" cx="300" cy="338" rx="27" ry="34"/>
+        <ellipse class="tongue" cx="300" cy="358" rx="15" ry="9"/>
+      </g>
+      <!-- F: pursed (oo/w) -->
+      <g class="mouth" id="mouth-F" style="display:none">
+        <circle class="thin mouth-in" cx="300" cy="336" r="16"/>
+        <path class="thin" fill="none" d="M272 322 q10 6 14 14 M328 322 q-10 6-14 14"/>
+      </g>
+      <!-- G: upper teeth on lower lip (f/v) -->
+      <g class="mouth" id="mouth-G" style="display:none">
+        <path class="thin teeth" d="M260 318 h80 v20 q-40 12-80 0z"/>
+        <path class="thin" fill="none" d="M280 320 v16 M300 320 v18 M320 320 v16"/>
+        <path class="thin" fill="none" d="M262 348 q38 14 76 0"/>
+      </g>
+      <!-- H: open, tongue up (l) -->
+      <g class="mouth" id="mouth-H" style="display:none">
+        <ellipse class="thin mouth-in" cx="300" cy="338" rx="40" ry="32"/>
+        <path class="thin tongue" d="M282 352 q-2-30 18-34 q20 4 18 34 q-18 10-36 0z"/>
+      </g>
+      <!-- X: idle / rest, gentle smile -->
+      <g class="mouth" id="mouth-X">
+        <path class="thin" fill="none" d="M264 326 q36 26 72 0"/>
+      </g>
+    </g>
+  </g>
+</g>
+<text x="450" y="367" font-family="sans-serif" font-size="26" font-weight="bold" fill="#2E2240" text-anchor="middle">happy</text>
+<g transform="translate(615,5) scale(0.45)">
+  <!--
+    TOKI — original mascot for this studio (designed 2026-12-15 for this project).
+    A squarish mint-green robot with a cream face screen, coral antenna bulb and
+    a mustard scarf. Not based on any existing channel's character or palette.
+    Rig contract (see MASCOT.md):
+      #arm-left / #arm-right  rotate around shoulder (transform-origin set inline)
+      #head-group             bob / tilt
+      .expr-eyes[data-expr]   one visible at a time (neutral|happy|surprised|thinking|worried)
+      .mouth#mouth-A..H,#mouth-X  one visible at a time (Rhubarb cue values)
+    Default state: neutral expression, mouth X (idle).
+  -->
+  <defs>
+    <style>
+      .outline { stroke:#2E2240; stroke-width:10; stroke-linejoin:round; stroke-linecap:round; }
+      .thin    { stroke:#2E2240; stroke-width:7;  stroke-linejoin:round; stroke-linecap:round; }
+      .mint    { fill:#7FD1B9; }
+      .mint-d  { fill:#57B79B; }
+      .cream   { fill:#FFF6E9; }
+      .coral   { fill:#FF6B5E; }
+      .mustard { fill:#FFC24B; }
+      .plum    { fill:#2E2240; }
+      .mouth-in{ fill:#5B2A3C; }
+      .tongue  { fill:#FF8FA3; }
+      .teeth   { fill:#FFFFFF; }
+    </style>
+  </defs>
+
+  <g id="mascot-root">
+    <!-- feet -->
+    <g id="feet">
+      <path class="outline coral" d="M208 640 h70 a18 18 0 0 1 18 18 v14 h-106 v-14 a18 18 0 0 1 18-18z"/>
+      <path class="outline coral" d="M322 640 h70 a18 18 0 0 1 18 18 v14 h-106 v-14 a18 18 0 0 1 18-18z"/>
+      <rect class="outline mint-d" x="238" y="585" width="34" height="62" rx="14"/>
+      <rect class="outline mint-d" x="330" y="585" width="34" height="62" rx="14"/>
+    </g>
+
+    <!-- arms (behind torso at shoulder, hands in front visually via layering) -->
+    <g id="arm-left" style="transform-origin:172px 470px">
+      <path class="outline mint" d="M172 455 q-78 18 -88 96 q-3 26 22 30 q24 4 32-22 q12-44 52-62z"/>
+      <circle class="outline cream" cx="112" cy="578" r="30"/>
+    </g>
+    <g id="arm-right" style="transform-origin:428px 470px">
+      <path class="outline mint" d="M428 455 q78 18 88 96 q3 26 -22 30 q-24 4 -32-22 q-12-44 -52-62z"/>
+      <circle class="outline cream" cx="488" cy="578" r="30"/>
+    </g>
+
+    <!-- torso -->
+    <g id="torso">
+      <rect class="outline mint" x="165" y="420" width="270" height="185" rx="58"/>
+      <rect class="outline cream" x="225" y="478" width="150" height="92" rx="26"/>
+      <circle class="thin mustard" cx="262" cy="512" r="13"/>
+      <circle class="thin coral"   cx="300" cy="512" r="13"/>
+      <circle class="thin mint-d"  cx="338" cy="512" r="13"/>
+      <path class="thin" fill="none" d="M252 545 h96"/>
+    </g>
+
+    <!-- scarf -->
+    <g id="scarf">
+      <path class="outline mustard" d="M185 408 q115 44 230 0 l-6 52 q-109 38 -218 0z"/>
+      <path class="outline mustard" d="M392 448 l34 96 q4 16 -14 20 l-34 6 q-16 2 -18-14 l-10-92z"/>
+      <path class="thin" fill="none" d="M368 540 l44-8 M372 556 l42-8"/>
+    </g>
+
+    <!-- head -->
+    <g id="head-group" style="transform-origin:300px 400px">
+      <!-- antenna -->
+      <g id="antenna" style="transform-origin:300px 118px">
+        <path class="outline" fill="none" d="M300 122 q-4-44 26-66"/>
+        <circle class="outline coral" cx="338" cy="48" r="26"/>
+        <circle fill="#FFD9D4" cx="329" cy="39" r="8"/>
+      </g>
+      <!-- ear pods -->
+      <rect class="outline coral" x="98"  y="238" width="44" height="92" rx="20"/>
+      <rect class="outline coral" x="458" y="238" width="44" height="92" rx="20"/>
+      <!-- head shell -->
+      <rect class="outline mint" x="132" y="112" width="336" height="308" rx="86"/>
+      <!-- face screen -->
+      <rect class="outline cream" x="168" y="148" width="264" height="238" rx="64"/>
+      <!-- cheeks -->
+      <ellipse fill="#FFB3A7" opacity="0.85" cx="212" cy="318" rx="24" ry="14"/>
+      <ellipse fill="#FFB3A7" opacity="0.85" cx="388" cy="318" rx="24" ry="14"/>
+
+      <!-- ===== expressions: brows + eyes, one group visible ===== -->
+      <g class="expr-eyes" data-expr="neutral" style="display:none">
+        <path class="thin" fill="none" d="M222 208 q26-12 52 0 M326 208 q26-12 52 0"/>
+        <ellipse class="plum" cx="248" cy="248" rx="17" ry="24"/>
+        <ellipse class="plum" cx="352" cy="248" rx="17" ry="24"/>
+        <circle fill="#fff" cx="254" cy="239" r="6"/><circle fill="#fff" cx="358" cy="239" r="6"/>
+      </g>
+      <g class="expr-eyes" data-expr="happy" style="display:none">
+        <path class="thin" fill="none" d="M222 202 q26-16 52-2 M326 200 q26-14 52 2"/>
+        <path class="outline" fill="none" d="M224 256 q24-30 48 0 M328 256 q24-30 48 0"/>
+      </g>
+      <g class="expr-eyes" data-expr="surprised">
+        <path class="thin" fill="none" d="M220 190 q28-16 56-4 M324 186 q28-12 56 4"/>
+        <circle class="thin cream" cx="248" cy="246" r="27"/>
+        <circle class="thin cream" cx="352" cy="246" r="27"/>
+        <circle class="plum" cx="248" cy="250" r="10"/>
+        <circle class="plum" cx="352" cy="250" r="10"/>
+      </g>
+      <g class="expr-eyes" data-expr="thinking" style="display:none">
+        <path class="thin" fill="none" d="M222 214 l52-10 M326 200 q26-12 52 0"/>
+        <ellipse class="plum" cx="262" cy="242" rx="15" ry="21"/>
+        <ellipse class="plum" cx="366" cy="242" rx="15" ry="21"/>
+        <circle fill="#fff" cx="267" cy="234" r="5"/><circle fill="#fff" cx="371" cy="234" r="5"/>
+        <circle class="thin mustard" cx="428" cy="150" r="17"/>
+        <path class="thin" fill="none" d="M422 144 q6-9 12-2 q5 6-4 10 l0 6 M430 168 l0 1"/>
+      </g>
+      <g class="expr-eyes" data-expr="worried" style="display:none">
+        <path class="thin" fill="none" d="M222 196 l50 18 M378 196 l-50 18"/>
+        <ellipse class="plum" cx="248" cy="252" rx="15" ry="20"/>
+        <ellipse class="plum" cx="352" cy="252" rx="15" ry="20"/>
+        <circle fill="#fff" cx="253" cy="244" r="5"/><circle fill="#fff" cx="357" cy="244" r="5"/>
+        <path class="thin" fill="#8FD8FF" d="M420 196 q16 24 0 36 q-16-12 0-36z"/>
+      </g>
+
+      <!-- ===== mouths A-H + X (Rhubarb / Preston Blair), centre ~(300,330) ===== -->
+      <!-- A: closed, lips pressed (M/B/P) -->
+      <g class="mouth" id="mouth-A" style="display:none">
+        <path class="thin" fill="none" d="M262 334 q38 10 76 0"/>
+      </g>
+      <!-- B: slightly open, teeth together (most consonants) -->
+      <g class="mouth" id="mouth-B" style="display:none">
+        <rect class="thin teeth" x="258" y="318" width="84" height="30" rx="15"/>
+        <path class="thin" fill="none" d="M258 333 h84 M279 320 v26 M300 320 v26 M321 320 v26"/>
+      </g>
+      <!-- C: open vowel (eh) -->
+      <g class="mouth" id="mouth-C" style="display:none">
+        <ellipse class="thin mouth-in" cx="300" cy="336" rx="42" ry="30"/>
+        <path class="teeth" d="M262 322 q38-14 76 0 l-4 14 q-34-10-68 0z"/>
+        <ellipse class="tongue" cx="300" cy="354" rx="24" ry="11"/>
+      </g>
+      <!-- D: wide open (ah) -->
+      <g class="mouth" id="mouth-D" style="display:none">
+        <ellipse class="thin mouth-in" cx="300" cy="340" rx="46" ry="44"/>
+        <path class="teeth" d="M258 318 q42-18 84 0 l-5 16 q-37-12-74 0z"/>
+        <ellipse class="tongue" cx="300" cy="368" rx="28" ry="14"/>
+      </g>
+      <!-- E: rounded (oh) -->
+      <g class="mouth" id="mouth-E" style="display:none">
+        <ellipse class="thin mouth-in" cx="300" cy="338" rx="27" ry="34"/>
+        <ellipse class="tongue" cx="300" cy="358" rx="15" ry="9"/>
+      </g>
+      <!-- F: pursed (oo/w) -->
+      <g class="mouth" id="mouth-F" style="display:none">
+        <circle class="thin mouth-in" cx="300" cy="336" r="16"/>
+        <path class="thin" fill="none" d="M272 322 q10 6 14 14 M328 322 q-10 6-14 14"/>
+      </g>
+      <!-- G: upper teeth on lower lip (f/v) -->
+      <g class="mouth" id="mouth-G" style="display:none">
+        <path class="thin teeth" d="M260 318 h80 v20 q-40 12-80 0z"/>
+        <path class="thin" fill="none" d="M280 320 v16 M300 320 v18 M320 320 v16"/>
+        <path class="thin" fill="none" d="M262 348 q38 14 76 0"/>
+      </g>
+      <!-- H: open, tongue up (l) -->
+      <g class="mouth" id="mouth-H" style="display:none">
+        <ellipse class="thin mouth-in" cx="300" cy="338" rx="40" ry="32"/>
+        <path class="thin tongue" d="M282 352 q-2-30 18-34 q20 4 18 34 q-18 10-36 0z"/>
+      </g>
+      <!-- X: idle / rest, gentle smile -->
+      <g class="mouth" id="mouth-X">
+        <path class="thin" fill="none" d="M264 326 q36 26 72 0"/>
+      </g>
+    </g>
+  </g>
+</g>
+<text x="750" y="367" font-family="sans-serif" font-size="26" font-weight="bold" fill="#2E2240" text-anchor="middle">surprised</text>
+<g transform="translate(915,5) scale(0.45)">
+  <!--
+    TOKI — original mascot for this studio (designed 2026-12-15 for this project).
+    A squarish mint-green robot with a cream face screen, coral antenna bulb and
+    a mustard scarf. Not based on any existing channel's character or palette.
+    Rig contract (see MASCOT.md):
+      #arm-left / #arm-right  rotate around shoulder (transform-origin set inline)
+      #head-group             bob / tilt
+      .expr-eyes[data-expr]   one visible at a time (neutral|happy|surprised|thinking|worried)
+      .mouth#mouth-A..H,#mouth-X  one visible at a time (Rhubarb cue values)
+    Default state: neutral expression, mouth X (idle).
+  -->
+  <defs>
+    <style>
+      .outline { stroke:#2E2240; stroke-width:10; stroke-linejoin:round; stroke-linecap:round; }
+      .thin    { stroke:#2E2240; stroke-width:7;  stroke-linejoin:round; stroke-linecap:round; }
+      .mint    { fill:#7FD1B9; }
+      .mint-d  { fill:#57B79B; }
+      .cream   { fill:#FFF6E9; }
+      .coral   { fill:#FF6B5E; }
+      .mustard { fill:#FFC24B; }
+      .plum    { fill:#2E2240; }
+      .mouth-in{ fill:#5B2A3C; }
+      .tongue  { fill:#FF8FA3; }
+      .teeth   { fill:#FFFFFF; }
+    </style>
+  </defs>
+
+  <g id="mascot-root">
+    <!-- feet -->
+    <g id="feet">
+      <path class="outline coral" d="M208 640 h70 a18 18 0 0 1 18 18 v14 h-106 v-14 a18 18 0 0 1 18-18z"/>
+      <path class="outline coral" d="M322 640 h70 a18 18 0 0 1 18 18 v14 h-106 v-14 a18 18 0 0 1 18-18z"/>
+      <rect class="outline mint-d" x="238" y="585" width="34" height="62" rx="14"/>
+      <rect class="outline mint-d" x="330" y="585" width="34" height="62" rx="14"/>
+    </g>
+
+    <!-- arms (behind torso at shoulder, hands in front visually via layering) -->
+    <g id="arm-left" style="transform-origin:172px 470px">
+      <path class="outline mint" d="M172 455 q-78 18 -88 96 q-3 26 22 30 q24 4 32-22 q12-44 52-62z"/>
+      <circle class="outline cream" cx="112" cy="578" r="30"/>
+    </g>
+    <g id="arm-right" style="transform-origin:428px 470px">
+      <path class="outline mint" d="M428 455 q78 18 88 96 q3 26 -22 30 q-24 4 -32-22 q-12-44 -52-62z"/>
+      <circle class="outline cream" cx="488" cy="578" r="30"/>
+    </g>
+
+    <!-- torso -->
+    <g id="torso">
+      <rect class="outline mint" x="165" y="420" width="270" height="185" rx="58"/>
+      <rect class="outline cream" x="225" y="478" width="150" height="92" rx="26"/>
+      <circle class="thin mustard" cx="262" cy="512" r="13"/>
+      <circle class="thin coral"   cx="300" cy="512" r="13"/>
+      <circle class="thin mint-d"  cx="338" cy="512" r="13"/>
+      <path class="thin" fill="none" d="M252 545 h96"/>
+    </g>
+
+    <!-- scarf -->
+    <g id="scarf">
+      <path class="outline mustard" d="M185 408 q115 44 230 0 l-6 52 q-109 38 -218 0z"/>
+      <path class="outline mustard" d="M392 448 l34 96 q4 16 -14 20 l-34 6 q-16 2 -18-14 l-10-92z"/>
+      <path class="thin" fill="none" d="M368 540 l44-8 M372 556 l42-8"/>
+    </g>
+
+    <!-- head -->
+    <g id="head-group" style="transform-origin:300px 400px">
+      <!-- antenna -->
+      <g id="antenna" style="transform-origin:300px 118px">
+        <path class="outline" fill="none" d="M300 122 q-4-44 26-66"/>
+        <circle class="outline coral" cx="338" cy="48" r="26"/>
+        <circle fill="#FFD9D4" cx="329" cy="39" r="8"/>
+      </g>
+      <!-- ear pods -->
+      <rect class="outline coral" x="98"  y="238" width="44" height="92" rx="20"/>
+      <rect class="outline coral" x="458" y="238" width="44" height="92" rx="20"/>
+      <!-- head shell -->
+      <rect class="outline mint" x="132" y="112" width="336" height="308" rx="86"/>
+      <!-- face screen -->
+      <rect class="outline cream" x="168" y="148" width="264" height="238" rx="64"/>
+      <!-- cheeks -->
+      <ellipse fill="#FFB3A7" opacity="0.85" cx="212" cy="318" rx="24" ry="14"/>
+      <ellipse fill="#FFB3A7" opacity="0.85" cx="388" cy="318" rx="24" ry="14"/>
+
+      <!-- ===== expressions: brows + eyes, one group visible ===== -->
+      <g class="expr-eyes" data-expr="neutral" style="display:none">
+        <path class="thin" fill="none" d="M222 208 q26-12 52 0 M326 208 q26-12 52 0"/>
+        <ellipse class="plum" cx="248" cy="248" rx="17" ry="24"/>
+        <ellipse class="plum" cx="352" cy="248" rx="17" ry="24"/>
+        <circle fill="#fff" cx="254" cy="239" r="6"/><circle fill="#fff" cx="358" cy="239" r="6"/>
+      </g>
+      <g class="expr-eyes" data-expr="happy" style="display:none">
+        <path class="thin" fill="none" d="M222 202 q26-16 52-2 M326 200 q26-14 52 2"/>
+        <path class="outline" fill="none" d="M224 256 q24-30 48 0 M328 256 q24-30 48 0"/>
+      </g>
+      <g class="expr-eyes" data-expr="surprised" style="display:none">
+        <path class="thin" fill="none" d="M220 190 q28-16 56-4 M324 186 q28-12 56 4"/>
+        <circle class="thin cream" cx="248" cy="246" r="27"/>
+        <circle class="thin cream" cx="352" cy="246" r="27"/>
+        <circle class="plum" cx="248" cy="250" r="10"/>
+        <circle class="plum" cx="352" cy="250" r="10"/>
+      </g>
+      <g class="expr-eyes" data-expr="thinking">
+        <path class="thin" fill="none" d="M222 214 l52-10 M326 200 q26-12 52 0"/>
+        <ellipse class="plum" cx="262" cy="242" rx="15" ry="21"/>
+        <ellipse class="plum" cx="366" cy="242" rx="15" ry="21"/>
+        <circle fill="#fff" cx="267" cy="234" r="5"/><circle fill="#fff" cx="371" cy="234" r="5"/>
+        <circle class="thin mustard" cx="428" cy="150" r="17"/>
+        <path class="thin" fill="none" d="M422 144 q6-9 12-2 q5 6-4 10 l0 6 M430 168 l0 1"/>
+      </g>
+      <g class="expr-eyes" data-expr="worried" style="display:none">
+        <path class="thin" fill="none" d="M222 196 l50 18 M378 196 l-50 18"/>
+        <ellipse class="plum" cx="248" cy="252" rx="15" ry="20"/>
+        <ellipse class="plum" cx="352" cy="252" rx="15" ry="20"/>
+        <circle fill="#fff" cx="253" cy="244" r="5"/><circle fill="#fff" cx="357" cy="244" r="5"/>
+        <path class="thin" fill="#8FD8FF" d="M420 196 q16 24 0 36 q-16-12 0-36z"/>
+      </g>
+
+      <!-- ===== mouths A-H + X (Rhubarb / Preston Blair), centre ~(300,330) ===== -->
+      <!-- A: closed, lips pressed (M/B/P) -->
+      <g class="mouth" id="mouth-A" style="display:none">
+        <path class="thin" fill="none" d="M262 334 q38 10 76 0"/>
+      </g>
+      <!-- B: slightly open, teeth together (most consonants) -->
+      <g class="mouth" id="mouth-B" style="display:none">
+        <rect class="thin teeth" x="258" y="318" width="84" height="30" rx="15"/>
+        <path class="thin" fill="none" d="M258 333 h84 M279 320 v26 M300 320 v26 M321 320 v26"/>
+      </g>
+      <!-- C: open vowel (eh) -->
+      <g class="mouth" id="mouth-C" style="display:none">
+        <ellipse class="thin mouth-in" cx="300" cy="336" rx="42" ry="30"/>
+        <path class="teeth" d="M262 322 q38-14 76 0 l-4 14 q-34-10-68 0z"/>
+        <ellipse class="tongue" cx="300" cy="354" rx="24" ry="11"/>
+      </g>
+      <!-- D: wide open (ah) -->
+      <g class="mouth" id="mouth-D" style="display:none">
+        <ellipse class="thin mouth-in" cx="300" cy="340" rx="46" ry="44"/>
+        <path class="teeth" d="M258 318 q42-18 84 0 l-5 16 q-37-12-74 0z"/>
+        <ellipse class="tongue" cx="300" cy="368" rx="28" ry="14"/>
+      </g>
+      <!-- E: rounded (oh) -->
+      <g class="mouth" id="mouth-E" style="display:none">
+        <ellipse class="thin mouth-in" cx="300" cy="338" rx="27" ry="34"/>
+        <ellipse class="tongue" cx="300" cy="358" rx="15" ry="9"/>
+      </g>
+      <!-- F: pursed (oo/w) -->
+      <g class="mouth" id="mouth-F" style="display:none">
+        <circle class="thin mouth-in" cx="300" cy="336" r="16"/>
+        <path class="thin" fill="none" d="M272 322 q10 6 14 14 M328 322 q-10 6-14 14"/>
+      </g>
+      <!-- G: upper teeth on lower lip (f/v) -->
+      <g class="mouth" id="mouth-G" style="display:none">
+        <path class="thin teeth" d="M260 318 h80 v20 q-40 12-80 0z"/>
+        <path class="thin" fill="none" d="M280 320 v16 M300 320 v18 M320 320 v16"/>
+        <path class="thin" fill="none" d="M262 348 q38 14 76 0"/>
+      </g>
+      <!-- H: open, tongue up (l) -->
+      <g class="mouth" id="mouth-H" style="display:none">
+        <ellipse class="thin mouth-in" cx="300" cy="338" rx="40" ry="32"/>
+        <path class="thin tongue" d="M282 352 q-2-30 18-34 q20 4 18 34 q-18 10-36 0z"/>
+      </g>
+      <!-- X: idle / rest, gentle smile -->
+      <g class="mouth" id="mouth-X">
+        <path class="thin" fill="none" d="M264 326 q36 26 72 0"/>
+      </g>
+    </g>
+  </g>
+</g>
+<text x="1050" y="367" font-family="sans-serif" font-size="26" font-weight="bold" fill="#2E2240" text-anchor="middle">thinking</text>
+<g transform="translate(1215,5) scale(0.45)">
+  <!--
+    TOKI — original mascot for this studio (designed 2026-12-15 for this project).
+    A squarish mint-green robot with a cream face screen, coral antenna bulb and
+    a mustard scarf. Not based on any existing channel's character or palette.
+    Rig contract (see MASCOT.md):
+      #arm-left / #arm-right  rotate around shoulder (transform-origin set inline)
+      #head-group             bob / tilt
+      .expr-eyes[data-expr]   one visible at a time (neutral|happy|surprised|thinking|worried)
+      .mouth#mouth-A..H,#mouth-X  one visible at a time (Rhubarb cue values)
+    Default state: neutral expression, mouth X (idle).
+  -->
+  <defs>
+    <style>
+      .outline { stroke:#2E2240; stroke-width:10; stroke-linejoin:round; stroke-linecap:round; }
+      .thin    { stroke:#2E2240; stroke-width:7;  stroke-linejoin:round; stroke-linecap:round; }
+      .mint    { fill:#7FD1B9; }
+      .mint-d  { fill:#57B79B; }
+      .cream   { fill:#FFF6E9; }
+      .coral   { fill:#FF6B5E; }
+      .mustard { fill:#FFC24B; }
+      .plum    { fill:#2E2240; }
+      .mouth-in{ fill:#5B2A3C; }
+      .tongue  { fill:#FF8FA3; }
+      .teeth   { fill:#FFFFFF; }
+    </style>
+  </defs>
+
+  <g id="mascot-root">
+    <!-- feet -->
+    <g id="feet">
+      <path class="outline coral" d="M208 640 h70 a18 18 0 0 1 18 18 v14 h-106 v-14 a18 18 0 0 1 18-18z"/>
+      <path class="outline coral" d="M322 640 h70 a18 18 0 0 1 18 18 v14 h-106 v-14 a18 18 0 0 1 18-18z"/>
+      <rect class="outline mint-d" x="238" y="585" width="34" height="62" rx="14"/>
+      <rect class="outline mint-d" x="330" y="585" width="34" height="62" rx="14"/>
+    </g>
+
+    <!-- arms (behind torso at shoulder, hands in front visually via layering) -->
+    <g id="arm-left" style="transform-origin:172px 470px">
+      <path class="outline mint" d="M172 455 q-78 18 -88 96 q-3 26 22 30 q24 4 32-22 q12-44 52-62z"/>
+      <circle class="outline cream" cx="112" cy="578" r="30"/>
+    </g>
+    <g id="arm-right" style="transform-origin:428px 470px">
+      <path class="outline mint" d="M428 455 q78 18 88 96 q3 26 -22 30 q-24 4 -32-22 q-12-44 -52-62z"/>
+      <circle class="outline cream" cx="488" cy="578" r="30"/>
+    </g>
+
+    <!-- torso -->
+    <g id="torso">
+      <rect class="outline mint" x="165" y="420" width="270" height="185" rx="58"/>
+      <rect class="outline cream" x="225" y="478" width="150" height="92" rx="26"/>
+      <circle class="thin mustard" cx="262" cy="512" r="13"/>
+      <circle class="thin coral"   cx="300" cy="512" r="13"/>
+      <circle class="thin mint-d"  cx="338" cy="512" r="13"/>
+      <path class="thin" fill="none" d="M252 545 h96"/>
+    </g>
+
+    <!-- scarf -->
+    <g id="scarf">
+      <path class="outline mustard" d="M185 408 q115 44 230 0 l-6 52 q-109 38 -218 0z"/>
+      <path class="outline mustard" d="M392 448 l34 96 q4 16 -14 20 l-34 6 q-16 2 -18-14 l-10-92z"/>
+      <path class="thin" fill="none" d="M368 540 l44-8 M372 556 l42-8"/>
+    </g>
+
+    <!-- head -->
+    <g id="head-group" style="transform-origin:300px 400px">
+      <!-- antenna -->
+      <g id="antenna" style="transform-origin:300px 118px">
+        <path class="outline" fill="none" d="M300 122 q-4-44 26-66"/>
+        <circle class="outline coral" cx="338" cy="48" r="26"/>
+        <circle fill="#FFD9D4" cx="329" cy="39" r="8"/>
+      </g>
+      <!-- ear pods -->
+      <rect class="outline coral" x="98"  y="238" width="44" height="92" rx="20"/>
+      <rect class="outline coral" x="458" y="238" width="44" height="92" rx="20"/>
+      <!-- head shell -->
+      <rect class="outline mint" x="132" y="112" width="336" height="308" rx="86"/>
+      <!-- face screen -->
+      <rect class="outline cream" x="168" y="148" width="264" height="238" rx="64"/>
+      <!-- cheeks -->
+      <ellipse fill="#FFB3A7" opacity="0.85" cx="212" cy="318" rx="24" ry="14"/>
+      <ellipse fill="#FFB3A7" opacity="0.85" cx="388" cy="318" rx="24" ry="14"/>
+
+      <!-- ===== expressions: brows + eyes, one group visible ===== -->
+      <g class="expr-eyes" data-expr="neutral" style="display:none">
+        <path class="thin" fill="none" d="M222 208 q26-12 52 0 M326 208 q26-12 52 0"/>
+        <ellipse class="plum" cx="248" cy="248" rx="17" ry="24"/>
+        <ellipse class="plum" cx="352" cy="248" rx="17" ry="24"/>
+        <circle fill="#fff" cx="254" cy="239" r="6"/><circle fill="#fff" cx="358" cy="239" r="6"/>
+      </g>
+      <g class="expr-eyes" data-expr="happy" style="display:none">
+        <path class="thin" fill="none" d="M222 202 q26-16 52-2 M326 200 q26-14 52 2"/>
+        <path class="outline" fill="none" d="M224 256 q24-30 48 0 M328 256 q24-30 48 0"/>
+      </g>
+      <g class="expr-eyes" data-expr="surprised" style="display:none">
+        <path class="thin" fill="none" d="M220 190 q28-16 56-4 M324 186 q28-12 56 4"/>
+        <circle class="thin cream" cx="248" cy="246" r="27"/>
+        <circle class="thin cream" cx="352" cy="246" r="27"/>
+        <circle class="plum" cx="248" cy="250" r="10"/>
+        <circle class="plum" cx="352" cy="250" r="10"/>
+      </g>
+      <g class="expr-eyes" data-expr="thinking" style="display:none">
+        <path class="thin" fill="none" d="M222 214 l52-10 M326 200 q26-12 52 0"/>
+        <ellipse class="plum" cx="262" cy="242" rx="15" ry="21"/>
+        <ellipse class="plum" cx="366" cy="242" rx="15" ry="21"/>
+        <circle fill="#fff" cx="267" cy="234" r="5"/><circle fill="#fff" cx="371" cy="234" r="5"/>
+        <circle class="thin mustard" cx="428" cy="150" r="17"/>
+        <path class="thin" fill="none" d="M422 144 q6-9 12-2 q5 6-4 10 l0 6 M430 168 l0 1"/>
+      </g>
+      <g class="expr-eyes" data-expr="worried">
+        <path class="thin" fill="none" d="M222 196 l50 18 M378 196 l-50 18"/>
+        <ellipse class="plum" cx="248" cy="252" rx="15" ry="20"/>
+        <ellipse class="plum" cx="352" cy="252" rx="15" ry="20"/>
+        <circle fill="#fff" cx="253" cy="244" r="5"/><circle fill="#fff" cx="357" cy="244" r="5"/>
+        <path class="thin" fill="#8FD8FF" d="M420 196 q16 24 0 36 q-16-12 0-36z"/>
+      </g>
+
+      <!-- ===== mouths A-H + X (Rhubarb / Preston Blair), centre ~(300,330) ===== -->
+      <!-- A: closed, lips pressed (M/B/P) -->
+      <g class="mouth" id="mouth-A" style="display:none">
+        <path class="thin" fill="none" d="M262 334 q38 10 76 0"/>
+      </g>
+      <!-- B: slightly open, teeth together (most consonants) -->
+      <g class="mouth" id="mouth-B" style="display:none">
+        <rect class="thin teeth" x="258" y="318" width="84" height="30" rx="15"/>
+        <path class="thin" fill="none" d="M258 333 h84 M279 320 v26 M300 320 v26 M321 320 v26"/>
+      </g>
+      <!-- C: open vowel (eh) -->
+      <g class="mouth" id="mouth-C" style="display:none">
+        <ellipse class="thin mouth-in" cx="300" cy="336" rx="42" ry="30"/>
+        <path class="teeth" d="M262 322 q38-14 76 0 l-4 14 q-34-10-68 0z"/>
+        <ellipse class="tongue" cx="300" cy="354" rx="24" ry="11"/>
+      </g>
+      <!-- D: wide open (ah) -->
+      <g class="mouth" id="mouth-D" style="display:none">
+        <ellipse class="thin mouth-in" cx="300" cy="340" rx="46" ry="44"/>
+        <path class="teeth" d="M258 318 q42-18 84 0 l-5 16 q-37-12-74 0z"/>
+        <ellipse class="tongue" cx="300" cy="368" rx="28" ry="14"/>
+      </g>
+      <!-- E: rounded (oh) -->
+      <g class="mouth" id="mouth-E" style="display:none">
+        <ellipse class="thin mouth-in" cx="300" cy="338" rx="27" ry="34"/>
+        <ellipse class="tongue" cx="300" cy="358" rx="15" ry="9"/>
+      </g>
+      <!-- F: pursed (oo/w) -->
+      <g class="mouth" id="mouth-F" style="display:none">
+        <circle class="thin mouth-in" cx="300" cy="336" r="16"/>
+        <path class="thin" fill="none" d="M272 322 q10 6 14 14 M328 322 q-10 6-14 14"/>
+      </g>
+      <!-- G: upper teeth on lower lip (f/v) -->
+      <g class="mouth" id="mouth-G" style="display:none">
+        <path class="thin teeth" d="M260 318 h80 v20 q-40 12-80 0z"/>
+        <path class="thin" fill="none" d="M280 320 v16 M300 320 v18 M320 320 v16"/>
+        <path class="thin" fill="none" d="M262 348 q38 14 76 0"/>
+      </g>
+      <!-- H: open, tongue up (l) -->
+      <g class="mouth" id="mouth-H" style="display:none">
+        <ellipse class="thin mouth-in" cx="300" cy="338" rx="40" ry="32"/>
+        <path class="thin tongue" d="M282 352 q-2-30 18-34 q20 4 18 34 q-18 10-36 0z"/>
+      </g>
+      <!-- X: idle / rest, gentle smile -->
+      <g class="mouth" id="mouth-X">
+        <path class="thin" fill="none" d="M264 326 q36 26 72 0"/>
+      </g>
+    </g>
+  </g>
+</g>
+<text x="1350" y="367" font-family="sans-serif" font-size="26" font-weight="bold" fill="#2E2240" text-anchor="middle">worried</text>
+<g transform="translate(15,390) scale(0.45)">
+  <!--
+    TOKI — original mascot for this studio (designed 2026-12-15 for this project).
+    A squarish mint-green robot with a cream face screen, coral antenna bulb and
+    a mustard scarf. Not based on any existing channel's character or palette.
+    Rig contract (see MASCOT.md):
+      #arm-left / #arm-right  rotate around shoulder (transform-origin set inline)
+      #head-group             bob / tilt
+      .expr-eyes[data-expr]   one visible at a time (neutral|happy|surprised|thinking|worried)
+      .mouth#mouth-A..H,#mouth-X  one visible at a time (Rhubarb cue values)
+    Default state: neutral expression, mouth X (idle).
+  -->
+  <defs>
+    <style>
+      .outline { stroke:#2E2240; stroke-width:10; stroke-linejoin:round; stroke-linecap:round; }
+      .thin    { stroke:#2E2240; stroke-width:7;  stroke-linejoin:round; stroke-linecap:round; }
+      .mint    { fill:#7FD1B9; }
+      .mint-d  { fill:#57B79B; }
+      .cream   { fill:#FFF6E9; }
+      .coral   { fill:#FF6B5E; }
+      .mustard { fill:#FFC24B; }
+      .plum    { fill:#2E2240; }
+      .mouth-in{ fill:#5B2A3C; }
+      .tongue  { fill:#FF8FA3; }
+      .teeth   { fill:#FFFFFF; }
+    </style>
+  </defs>
+
+  <g id="mascot-root">
+    <!-- feet -->
+    <g id="feet">
+      <path class="outline coral" d="M208 640 h70 a18 18 0 0 1 18 18 v14 h-106 v-14 a18 18 0 0 1 18-18z"/>
+      <path class="outline coral" d="M322 640 h70 a18 18 0 0 1 18 18 v14 h-106 v-14 a18 18 0 0 1 18-18z"/>
+      <rect class="outline mint-d" x="238" y="585" width="34" height="62" rx="14"/>
+      <rect class="outline mint-d" x="330" y="585" width="34" height="62" rx="14"/>
+    </g>
+
+    <!-- arms (behind torso at shoulder, hands in front visually via layering) -->
+    <g id="arm-left" style="transform-origin:172px 470px">
+      <path class="outline mint" d="M172 455 q-78 18 -88 96 q-3 26 22 30 q24 4 32-22 q12-44 52-62z"/>
+      <circle class="outline cream" cx="112" cy="578" r="30"/>
+    </g>
+    <g id="arm-right" style="transform-origin:428px 470px">
+      <path class="outline mint" d="M428 455 q78 18 88 96 q3 26 -22 30 q-24 4 -32-22 q-12-44 -52-62z"/>
+      <circle class="outline cream" cx="488" cy="578" r="30"/>
+    </g>
+
+    <!-- torso -->
+    <g id="torso">
+      <rect class="outline mint" x="165" y="420" width="270" height="185" rx="58"/>
+      <rect class="outline cream" x="225" y="478" width="150" height="92" rx="26"/>
+      <circle class="thin mustard" cx="262" cy="512" r="13"/>
+      <circle class="thin coral"   cx="300" cy="512" r="13"/>
+      <circle class="thin mint-d"  cx="338" cy="512" r="13"/>
+      <path class="thin" fill="none" d="M252 545 h96"/>
+    </g>
+
+    <!-- scarf -->
+    <g id="scarf">
+      <path class="outline mustard" d="M185 408 q115 44 230 0 l-6 52 q-109 38 -218 0z"/>
+      <path class="outline mustard" d="M392 448 l34 96 q4 16 -14 20 l-34 6 q-16 2 -18-14 l-10-92z"/>
+      <path class="thin" fill="none" d="M368 540 l44-8 M372 556 l42-8"/>
+    </g>
+
+    <!-- head -->
+    <g id="head-group" style="transform-origin:300px 400px">
+      <!-- antenna -->
+      <g id="antenna" style="transform-origin:300px 118px">
+        <path class="outline" fill="none" d="M300 122 q-4-44 26-66"/>
+        <circle class="outline coral" cx="338" cy="48" r="26"/>
+        <circle fill="#FFD9D4" cx="329" cy="39" r="8"/>
+      </g>
+      <!-- ear pods -->
+      <rect class="outline coral" x="98"  y="238" width="44" height="92" rx="20"/>
+      <rect class="outline coral" x="458" y="238" width="44" height="92" rx="20"/>
+      <!-- head shell -->
+      <rect class="outline mint" x="132" y="112" width="336" height="308" rx="86"/>
+      <!-- face screen -->
+      <rect class="outline cream" x="168" y="148" width="264" height="238" rx="64"/>
+      <!-- cheeks -->
+      <ellipse fill="#FFB3A7" opacity="0.85" cx="212" cy="318" rx="24" ry="14"/>
+      <ellipse fill="#FFB3A7" opacity="0.85" cx="388" cy="318" rx="24" ry="14"/>
+
+      <!-- ===== expressions: brows + eyes, one group visible ===== -->
+      <g class="expr-eyes" data-expr="neutral">
+        <path class="thin" fill="none" d="M222 208 q26-12 52 0 M326 208 q26-12 52 0"/>
+        <ellipse class="plum" cx="248" cy="248" rx="17" ry="24"/>
+        <ellipse class="plum" cx="352" cy="248" rx="17" ry="24"/>
+        <circle fill="#fff" cx="254" cy="239" r="6"/><circle fill="#fff" cx="358" cy="239" r="6"/>
+      </g>
+      <g class="expr-eyes" data-expr="happy" style="display:none">
+        <path class="thin" fill="none" d="M222 202 q26-16 52-2 M326 200 q26-14 52 2"/>
+        <path class="outline" fill="none" d="M224 256 q24-30 48 0 M328 256 q24-30 48 0"/>
+      </g>
+      <g class="expr-eyes" data-expr="surprised" style="display:none">
+        <path class="thin" fill="none" d="M220 190 q28-16 56-4 M324 186 q28-12 56 4"/>
+        <circle class="thin cream" cx="248" cy="246" r="27"/>
+        <circle class="thin cream" cx="352" cy="246" r="27"/>
+        <circle class="plum" cx="248" cy="250" r="10"/>
+        <circle class="plum" cx="352" cy="250" r="10"/>
+      </g>
+      <g class="expr-eyes" data-expr="thinking" style="display:none">
+        <path class="thin" fill="none" d="M222 214 l52-10 M326 200 q26-12 52 0"/>
+        <ellipse class="plum" cx="262" cy="242" rx="15" ry="21"/>
+        <ellipse class="plum" cx="366" cy="242" rx="15" ry="21"/>
+        <circle fill="#fff" cx="267" cy="234" r="5"/><circle fill="#fff" cx="371" cy="234" r="5"/>
+        <circle class="thin mustard" cx="428" cy="150" r="17"/>
+        <path class="thin" fill="none" d="M422 144 q6-9 12-2 q5 6-4 10 l0 6 M430 168 l0 1"/>
+      </g>
+      <g class="expr-eyes" data-expr="worried" style="display:none">
+        <path class="thin" fill="none" d="M222 196 l50 18 M378 196 l-50 18"/>
+        <ellipse class="plum" cx="248" cy="252" rx="15" ry="20"/>
+        <ellipse class="plum" cx="352" cy="252" rx="15" ry="20"/>
+        <circle fill="#fff" cx="253" cy="244" r="5"/><circle fill="#fff" cx="357" cy="244" r="5"/>
+        <path class="thin" fill="#8FD8FF" d="M420 196 q16 24 0 36 q-16-12 0-36z"/>
+      </g>
+
+      <!-- ===== mouths A-H + X (Rhubarb / Preston Blair), centre ~(300,330) ===== -->
+      <!-- A: closed, lips pressed (M/B/P) -->
+      <g class="mouth" id="mouth-A">
+        <path class="thin" fill="none" d="M262 334 q38 10 76 0"/>
+      </g>
+      <!-- B: slightly open, teeth together (most consonants) -->
+      <g class="mouth" id="mouth-B" style="display:none">
+        <rect class="thin teeth" x="258" y="318" width="84" height="30" rx="15"/>
+        <path class="thin" fill="none" d="M258 333 h84 M279 320 v26 M300 320 v26 M321 320 v26"/>
+      </g>
+      <!-- C: open vowel (eh) -->
+      <g class="mouth" id="mouth-C" style="display:none">
+        <ellipse class="thin mouth-in" cx="300" cy="336" rx="42" ry="30"/>
+        <path class="teeth" d="M262 322 q38-14 76 0 l-4 14 q-34-10-68 0z"/>
+        <ellipse class="tongue" cx="300" cy="354" rx="24" ry="11"/>
+      </g>
+      <!-- D: wide open (ah) -->
+      <g class="mouth" id="mouth-D" style="display:none">
+        <ellipse class="thin mouth-in" cx="300" cy="340" rx="46" ry="44"/>
+        <path class="teeth" d="M258 318 q42-18 84 0 l-5 16 q-37-12-74 0z"/>
+        <ellipse class="tongue" cx="300" cy="368" rx="28" ry="14"/>
+      </g>
+      <!-- E: rounded (oh) -->
+      <g class="mouth" id="mouth-E" style="display:none">
+        <ellipse class="thin mouth-in" cx="300" cy="338" rx="27" ry="34"/>
+        <ellipse class="tongue" cx="300" cy="358" rx="15" ry="9"/>
+      </g>
+      <!-- F: pursed (oo/w) -->
+      <g class="mouth" id="mouth-F" style="display:none">
+        <circle class="thin mouth-in" cx="300" cy="336" r="16"/>
+        <path class="thin" fill="none" d="M272 322 q10 6 14 14 M328 322 q-10 6-14 14"/>
+      </g>
+      <!-- G: upper teeth on lower lip (f/v) -->
+      <g class="mouth" id="mouth-G" style="display:none">
+        <path class="thin teeth" d="M260 318 h80 v20 q-40 12-80 0z"/>
+        <path class="thin" fill="none" d="M280 320 v16 M300 320 v18 M320 320 v16"/>
+        <path class="thin" fill="none" d="M262 348 q38 14 76 0"/>
+      </g>
+      <!-- H: open, tongue up (l) -->
+      <g class="mouth" id="mouth-H" style="display:none">
+        <ellipse class="thin mouth-in" cx="300" cy="338" rx="40" ry="32"/>
+        <path class="thin tongue" d="M282 352 q-2-30 18-34 q20 4 18 34 q-18 10-36 0z"/>
+      </g>
+      <!-- X: idle / rest, gentle smile -->
+      <g class="mouth" id="mouth-X" style="display:none">
+        <path class="thin" fill="none" d="M264 326 q36 26 72 0"/>
+      </g>
+    </g>
+  </g>
+</g>
+<text x="150" y="752" font-family="sans-serif" font-size="26" font-weight="bold" fill="#2E2240" text-anchor="middle">mouth A</text>
+<g transform="translate(315,390) scale(0.45)">
+  <!--
+    TOKI — original mascot for this studio (designed 2026-12-15 for this project).
+    A squarish mint-green robot with a cream face screen, coral antenna bulb and
+    a mustard scarf. Not based on any existing channel's character or palette.
+    Rig contract (see MASCOT.md):
+      #arm-left / #arm-right  rotate around shoulder (transform-origin set inline)
+      #head-group             bob / tilt
+      .expr-eyes[data-expr]   one visible at a time (neutral|happy|surprised|thinking|worried)
+      .mouth#mouth-A..H,#mouth-X  one visible at a time (Rhubarb cue values)
+    Default state: neutral expression, mouth X (idle).
+  -->
+  <defs>
+    <style>
+      .outline { stroke:#2E2240; stroke-width:10; stroke-linejoin:round; stroke-linecap:round; }
+      .thin    { stroke:#2E2240; stroke-width:7;  stroke-linejoin:round; stroke-linecap:round; }
+      .mint    { fill:#7FD1B9; }
+      .mint-d  { fill:#57B79B; }
+      .cream   { fill:#FFF6E9; }
+      .coral   { fill:#FF6B5E; }
+      .mustard { fill:#FFC24B; }
+      .plum    { fill:#2E2240; }
+      .mouth-in{ fill:#5B2A3C; }
+      .tongue  { fill:#FF8FA3; }
+      .teeth   { fill:#FFFFFF; }
+    </style>
+  </defs>
+
+  <g id="mascot-root">
+    <!-- feet -->
+    <g id="feet">
+      <path class="outline coral" d="M208 640 h70 a18 18 0 0 1 18 18 v14 h-106 v-14 a18 18 0 0 1 18-18z"/>
+      <path class="outline coral" d="M322 640 h70 a18 18 0 0 1 18 18 v14 h-106 v-14 a18 18 0 0 1 18-18z"/>
+      <rect class="outline mint-d" x="238" y="585" width="34" height="62" rx="14"/>
+      <rect class="outline mint-d" x="330" y="585" width="34" height="62" rx="14"/>
+    </g>
+
+    <!-- arms (behind torso at shoulder, hands in front visually via layering) -->
+    <g id="arm-left" style="transform-origin:172px 470px">
+      <path class="outline mint" d="M172 455 q-78 18 -88 96 q-3 26 22 30 q24 4 32-22 q12-44 52-62z"/>
+      <circle class="outline cream" cx="112" cy="578" r="30"/>
+    </g>
+    <g id="arm-right" style="transform-origin:428px 470px">
+      <path class="outline mint" d="M428 455 q78 18 88 96 q3 26 -22 30 q-24 4 -32-22 q-12-44 -52-62z"/>
+      <circle class="outline cream" cx="488" cy="578" r="30"/>
+    </g>
+
+    <!-- torso -->
+    <g id="torso">
+      <rect class="outline mint" x="165" y="420" width="270" height="185" rx="58"/>
+      <rect class="outline cream" x="225" y="478" width="150" height="92" rx="26"/>
+      <circle class="thin mustard" cx="262" cy="512" r="13"/>
+      <circle class="thin coral"   cx="300" cy="512" r="13"/>
+      <circle class="thin mint-d"  cx="338" cy="512" r="13"/>
+      <path class="thin" fill="none" d="M252 545 h96"/>
+    </g>
+
+    <!-- scarf -->
+    <g id="scarf">
+      <path class="outline mustard" d="M185 408 q115 44 230 0 l-6 52 q-109 38 -218 0z"/>
+      <path class="outline mustard" d="M392 448 l34 96 q4 16 -14 20 l-34 6 q-16 2 -18-14 l-10-92z"/>
+      <path class="thin" fill="none" d="M368 540 l44-8 M372 556 l42-8"/>
+    </g>
+
+    <!-- head -->
+    <g id="head-group" style="transform-origin:300px 400px">
+      <!-- antenna -->
+      <g id="antenna" style="transform-origin:300px 118px">
+        <path class="outline" fill="none" d="M300 122 q-4-44 26-66"/>
+        <circle class="outline coral" cx="338" cy="48" r="26"/>
+        <circle fill="#FFD9D4" cx="329" cy="39" r="8"/>
+      </g>
+      <!-- ear pods -->
+      <rect class="outline coral" x="98"  y="238" width="44" height="92" rx="20"/>
+      <rect class="outline coral" x="458" y="238" width="44" height="92" rx="20"/>
+      <!-- head shell -->
+      <rect class="outline mint" x="132" y="112" width="336" height="308" rx="86"/>
+      <!-- face screen -->
+      <rect class="outline cream" x="168" y="148" width="264" height="238" rx="64"/>
+      <!-- cheeks -->
+      <ellipse fill="#FFB3A7" opacity="0.85" cx="212" cy="318" rx="24" ry="14"/>
+      <ellipse fill="#FFB3A7" opacity="0.85" cx="388" cy="318" rx="24" ry="14"/>
+
+      <!-- ===== expressions: brows + eyes, one group visible ===== -->
+      <g class="expr-eyes" data-expr="neutral">
+        <path class="thin" fill="none" d="M222 208 q26-12 52 0 M326 208 q26-12 52 0"/>
+        <ellipse class="plum" cx="248" cy="248" rx="17" ry="24"/>
+        <ellipse class="plum" cx="352" cy="248" rx="17" ry="24"/>
+        <circle fill="#fff" cx="254" cy="239" r="6"/><circle fill="#fff" cx="358" cy="239" r="6"/>
+      </g>
+      <g class="expr-eyes" data-expr="happy" style="display:none">
+        <path class="thin" fill="none" d="M222 202 q26-16 52-2 M326 200 q26-14 52 2"/>
+        <path class="outline" fill="none" d="M224 256 q24-30 48 0 M328 256 q24-30 48 0"/>
+      </g>
+      <g class="expr-eyes" data-expr="surprised" style="display:none">
+        <path class="thin" fill="none" d="M220 190 q28-16 56-4 M324 186 q28-12 56 4"/>
+        <circle class="thin cream" cx="248" cy="246" r="27"/>
+        <circle class="thin cream" cx="352" cy="246" r="27"/>
+        <circle class="plum" cx="248" cy="250" r="10"/>
+        <circle class="plum" cx="352" cy="250" r="10"/>
+      </g>
+      <g class="expr-eyes" data-expr="thinking" style="display:none">
+        <path class="thin" fill="none" d="M222 214 l52-10 M326 200 q26-12 52 0"/>
+        <ellipse class="plum" cx="262" cy="242" rx="15" ry="21"/>
+        <ellipse class="plum" cx="366" cy="242" rx="15" ry="21"/>
+        <circle fill="#fff" cx="267" cy="234" r="5"/><circle fill="#fff" cx="371" cy="234" r="5"/>
+        <circle class="thin mustard" cx="428" cy="150" r="17"/>
+        <path class="thin" fill="none" d="M422 144 q6-9 12-2 q5 6-4 10 l0 6 M430 168 l0 1"/>
+      </g>
+      <g class="expr-eyes" data-expr="worried" style="display:none">
+        <path class="thin" fill="none" d="M222 196 l50 18 M378 196 l-50 18"/>
+        <ellipse class="plum" cx="248" cy="252" rx="15" ry="20"/>
+        <ellipse class="plum" cx="352" cy="252" rx="15" ry="20"/>
+        <circle fill="#fff" cx="253" cy="244" r="5"/><circle fill="#fff" cx="357" cy="244" r="5"/>
+        <path class="thin" fill="#8FD8FF" d="M420 196 q16 24 0 36 q-16-12 0-36z"/>
+      </g>
+
+      <!-- ===== mouths A-H + X (Rhubarb / Preston Blair), centre ~(300,330) ===== -->
+      <!-- A: closed, lips pressed (M/B/P) -->
+      <g class="mouth" id="mouth-A" style="display:none">
+        <path class="thin" fill="none" d="M262 334 q38 10 76 0"/>
+      </g>
+      <!-- B: slightly open, teeth together (most consonants) -->
+      <g class="mouth" id="mouth-B">
+        <rect class="thin teeth" x="258" y="318" width="84" height="30" rx="15"/>
+        <path class="thin" fill="none" d="M258 333 h84 M279 320 v26 M300 320 v26 M321 320 v26"/>
+      </g>
+      <!-- C: open vowel (eh) -->
+      <g class="mouth" id="mouth-C" style="display:none">
+        <ellipse class="thin mouth-in" cx="300" cy="336" rx="42" ry="30"/>
+        <path class="teeth" d="M262 322 q38-14 76 0 l-4 14 q-34-10-68 0z"/>
+        <ellipse class="tongue" cx="300" cy="354" rx="24" ry="11"/>
+      </g>
+      <!-- D: wide open (ah) -->
+      <g class="mouth" id="mouth-D" style="display:none">
+        <ellipse class="thin mouth-in" cx="300" cy="340" rx="46" ry="44"/>
+        <path class="teeth" d="M258 318 q42-18 84 0 l-5 16 q-37-12-74 0z"/>
+        <ellipse class="tongue" cx="300" cy="368" rx="28" ry="14"/>
+      </g>
+      <!-- E: rounded (oh) -->
+      <g class="mouth" id="mouth-E" style="display:none">
+        <ellipse class="thin mouth-in" cx="300" cy="338" rx="27" ry="34"/>
+        <ellipse class="tongue" cx="300" cy="358" rx="15" ry="9"/>
+      </g>
+      <!-- F: pursed (oo/w) -->
+      <g class="mouth" id="mouth-F" style="display:none">
+        <circle class="thin mouth-in" cx="300" cy="336" r="16"/>
+        <path class="thin" fill="none" d="M272 322 q10 6 14 14 M328 322 q-10 6-14 14"/>
+      </g>
+      <!-- G: upper teeth on lower lip (f/v) -->
+      <g class="mouth" id="mouth-G" style="display:none">
+        <path class="thin teeth" d="M260 318 h80 v20 q-40 12-80 0z"/>
+        <path class="thin" fill="none" d="M280 320 v16 M300 320 v18 M320 320 v16"/>
+        <path class="thin" fill="none" d="M262 348 q38 14 76 0"/>
+      </g>
+      <!-- H: open, tongue up (l) -->
+      <g class="mouth" id="mouth-H" style="display:none">
+        <ellipse class="thin mouth-in" cx="300" cy="338" rx="40" ry="32"/>
+        <path class="thin tongue" d="M282 352 q-2-30 18-34 q20 4 18 34 q-18 10-36 0z"/>
+      </g>
+      <!-- X: idle / rest, gentle smile -->
+      <g class="mouth" id="mouth-X" style="display:none">
+        <path class="thin" fill="none" d="M264 326 q36 26 72 0"/>
+      </g>
+    </g>
+  </g>
+</g>
+<text x="450" y="752" font-family="sans-serif" font-size="26" font-weight="bold" fill="#2E2240" text-anchor="middle">mouth B</text>
+<g transform="translate(615,390) scale(0.45)">
+  <!--
+    TOKI — original mascot for this studio (designed 2026-12-15 for this project).
+    A squarish mint-green robot with a cream face screen, coral antenna bulb and
+    a mustard scarf. Not based on any existing channel's character or palette.
+    Rig contract (see MASCOT.md):
+      #arm-left / #arm-right  rotate around shoulder (transform-origin set inline)
+      #head-group             bob / tilt
+      .expr-eyes[data-expr]   one visible at a time (neutral|happy|surprised|thinking|worried)
+      .mouth#mouth-A..H,#mouth-X  one visible at a time (Rhubarb cue values)
+    Default state: neutral expression, mouth X (idle).
+  -->
+  <defs>
+    <style>
+      .outline { stroke:#2E2240; stroke-width:10; stroke-linejoin:round; stroke-linecap:round; }
+      .thin    { stroke:#2E2240; stroke-width:7;  stroke-linejoin:round; stroke-linecap:round; }
+      .mint    { fill:#7FD1B9; }
+      .mint-d  { fill:#57B79B; }
+      .cream   { fill:#FFF6E9; }
+      .coral   { fill:#FF6B5E; }
+      .mustard { fill:#FFC24B; }
+      .plum    { fill:#2E2240; }
+      .mouth-in{ fill:#5B2A3C; }
+      .tongue  { fill:#FF8FA3; }
+      .teeth   { fill:#FFFFFF; }
+    </style>
+  </defs>
+
+  <g id="mascot-root">
+    <!-- feet -->
+    <g id="feet">
+      <path class="outline coral" d="M208 640 h70 a18 18 0 0 1 18 18 v14 h-106 v-14 a18 18 0 0 1 18-18z"/>
+      <path class="outline coral" d="M322 640 h70 a18 18 0 0 1 18 18 v14 h-106 v-14 a18 18 0 0 1 18-18z"/>
+      <rect class="outline mint-d" x="238" y="585" width="34" height="62" rx="14"/>
+      <rect class="outline mint-d" x="330" y="585" width="34" height="62" rx="14"/>
+    </g>
+
+    <!-- arms (behind torso at shoulder, hands in front visually via layering) -->
+    <g id="arm-left" style="transform-origin:172px 470px">
+      <path class="outline mint" d="M172 455 q-78 18 -88 96 q-3 26 22 30 q24 4 32-22 q12-44 52-62z"/>
+      <circle class="outline cream" cx="112" cy="578" r="30"/>
+    </g>
+    <g id="arm-right" style="transform-origin:428px 470px">
+      <path class="outline mint" d="M428 455 q78 18 88 96 q3 26 -22 30 q-24 4 -32-22 q-12-44 -52-62z"/>
+      <circle class="outline cream" cx="488" cy="578" r="30"/>
+    </g>
+
+    <!-- torso -->
+    <g id="torso">
+      <rect class="outline mint" x="165" y="420" width="270" height="185" rx="58"/>
+      <rect class="outline cream" x="225" y="478" width="150" height="92" rx="26"/>
+      <circle class="thin mustard" cx="262" cy="512" r="13"/>
+      <circle class="thin coral"   cx="300" cy="512" r="13"/>
+      <circle class="thin mint-d"  cx="338" cy="512" r="13"/>
+      <path class="thin" fill="none" d="M252 545 h96"/>
+    </g>
+
+    <!-- scarf -->
+    <g id="scarf">
+      <path class="outline mustard" d="M185 408 q115 44 230 0 l-6 52 q-109 38 -218 0z"/>
+      <path class="outline mustard" d="M392 448 l34 96 q4 16 -14 20 l-34 6 q-16 2 -18-14 l-10-92z"/>
+      <path class="thin" fill="none" d="M368 540 l44-8 M372 556 l42-8"/>
+    </g>
+
+    <!-- head -->
+    <g id="head-group" style="transform-origin:300px 400px">
+      <!-- antenna -->
+      <g id="antenna" style="transform-origin:300px 118px">
+        <path class="outline" fill="none" d="M300 122 q-4-44 26-66"/>
+        <circle class="outline coral" cx="338" cy="48" r="26"/>
+        <circle fill="#FFD9D4" cx="329" cy="39" r="8"/>
+      </g>
+      <!-- ear pods -->
+      <rect class="outline coral" x="98"  y="238" width="44" height="92" rx="20"/>
+      <rect class="outline coral" x="458" y="238" width="44" height="92" rx="20"/>
+      <!-- head shell -->
+      <rect class="outline mint" x="132" y="112" width="336" height="308" rx="86"/>
+      <!-- face screen -->
+      <rect class="outline cream" x="168" y="148" width="264" height="238" rx="64"/>
+      <!-- cheeks -->
+      <ellipse fill="#FFB3A7" opacity="0.85" cx="212" cy="318" rx="24" ry="14"/>
+      <ellipse fill="#FFB3A7" opacity="0.85" cx="388" cy="318" rx="24" ry="14"/>
+
+      <!-- ===== expressions: brows + eyes, one group visible ===== -->
+      <g class="expr-eyes" data-expr="neutral">
+        <path class="thin" fill="none" d="M222 208 q26-12 52 0 M326 208 q26-12 52 0"/>
+        <ellipse class="plum" cx="248" cy="248" rx="17" ry="24"/>
+        <ellipse class="plum" cx="352" cy="248" rx="17" ry="24"/>
+        <circle fill="#fff" cx="254" cy="239" r="6"/><circle fill="#fff" cx="358" cy="239" r="6"/>
+      </g>
+      <g class="expr-eyes" data-expr="happy" style="display:none">
+        <path class="thin" fill="none" d="M222 202 q26-16 52-2 M326 200 q26-14 52 2"/>
+        <path class="outline" fill="none" d="M224 256 q24-30 48 0 M328 256 q24-30 48 0"/>
+      </g>
+      <g class="expr-eyes" data-expr="surprised" style="display:none">
+        <path class="thin" fill="none" d="M220 190 q28-16 56-4 M324 186 q28-12 56 4"/>
+        <circle class="thin cream" cx="248" cy="246" r="27"/>
+        <circle class="thin cream" cx="352" cy="246" r="27"/>
+        <circle class="plum" cx="248" cy="250" r="10"/>
+        <circle class="plum" cx="352" cy="250" r="10"/>
+      </g>
+      <g class="expr-eyes" data-expr="thinking" style="display:none">
+        <path class="thin" fill="none" d="M222 214 l52-10 M326 200 q26-12 52 0"/>
+        <ellipse class="plum" cx="262" cy="242" rx="15" ry="21"/>
+        <ellipse class="plum" cx="366" cy="242" rx="15" ry="21"/>
+        <circle fill="#fff" cx="267" cy="234" r="5"/><circle fill="#fff" cx="371" cy="234" r="5"/>
+        <circle class="thin mustard" cx="428" cy="150" r="17"/>
+        <path class="thin" fill="none" d="M422 144 q6-9 12-2 q5 6-4 10 l0 6 M430 168 l0 1"/>
+      </g>
+      <g class="expr-eyes" data-expr="worried" style="display:none">
+        <path class="thin" fill="none" d="M222 196 l50 18 M378 196 l-50 18"/>
+        <ellipse class="plum" cx="248" cy="252" rx="15" ry="20"/>
+        <ellipse class="plum" cx="352" cy="252" rx="15" ry="20"/>
+        <circle fill="#fff" cx="253" cy="244" r="5"/><circle fill="#fff" cx="357" cy="244" r="5"/>
+        <path class="thin" fill="#8FD8FF" d="M420 196 q16 24 0 36 q-16-12 0-36z"/>
+      </g>
+
+      <!-- ===== mouths A-H + X (Rhubarb / Preston Blair), centre ~(300,330) ===== -->
+      <!-- A: closed, lips pressed (M/B/P) -->
+      <g class="mouth" id="mouth-A" style="display:none">
+        <path class="thin" fill="none" d="M262 334 q38 10 76 0"/>
+      </g>
+      <!-- B: slightly open, teeth together (most consonants) -->
+      <g class="mouth" id="mouth-B" style="display:none">
+        <rect class="thin teeth" x="258" y="318" width="84" height="30" rx="15"/>
+        <path class="thin" fill="none" d="M258 333 h84 M279 320 v26 M300 320 v26 M321 320 v26"/>
+      </g>
+      <!-- C: open vowel (eh) -->
+      <g class="mouth" id="mouth-C">
+        <ellipse class="thin mouth-in" cx="300" cy="336" rx="42" ry="30"/>
+        <path class="teeth" d="M262 322 q38-14 76 0 l-4 14 q-34-10-68 0z"/>
+        <ellipse class="tongue" cx="300" cy="354" rx="24" ry="11"/>
+      </g>
+      <!-- D: wide open (ah) -->
+      <g class="mouth" id="mouth-D" style="display:none">
+        <ellipse class="thin mouth-in" cx="300" cy="340" rx="46" ry="44"/>
+        <path class="teeth" d="M258 318 q42-18 84 0 l-5 16 q-37-12-74 0z"/>
+        <ellipse class="tongue" cx="300" cy="368" rx="28" ry="14"/>
+      </g>
+      <!-- E: rounded (oh) -->
+      <g class="mouth" id="mouth-E" style="display:none">
+        <ellipse class="thin mouth-in" cx="300" cy="338" rx="27" ry="34"/>
+        <ellipse class="tongue" cx="300" cy="358" rx="15" ry="9"/>
+      </g>
+      <!-- F: pursed (oo/w) -->
+      <g class="mouth" id="mouth-F" style="display:none">
+        <circle class="thin mouth-in" cx="300" cy="336" r="16"/>
+        <path class="thin" fill="none" d="M272 322 q10 6 14 14 M328 322 q-10 6-14 14"/>
+      </g>
+      <!-- G: upper teeth on lower lip (f/v) -->
+      <g class="mouth" id="mouth-G" style="display:none">
+        <path class="thin teeth" d="M260 318 h80 v20 q-40 12-80 0z"/>
+        <path class="thin" fill="none" d="M280 320 v16 M300 320 v18 M320 320 v16"/>
+        <path class="thin" fill="none" d="M262 348 q38 14 76 0"/>
+      </g>
+      <!-- H: open, tongue up (l) -->
+      <g class="mouth" id="mouth-H" style="display:none">
+        <ellipse class="thin mouth-in" cx="300" cy="338" rx="40" ry="32"/>
+        <path class="thin tongue" d="M282 352 q-2-30 18-34 q20 4 18 34 q-18 10-36 0z"/>
+      </g>
+      <!-- X: idle / rest, gentle smile -->
+      <g class="mouth" id="mouth-X" style="display:none">
+        <path class="thin" fill="none" d="M264 326 q36 26 72 0"/>
+      </g>
+    </g>
+  </g>
+</g>
+<text x="750" y="752" font-family="sans-serif" font-size="26" font-weight="bold" fill="#2E2240" text-anchor="middle">mouth C</text>
+<g transform="translate(915,390) scale(0.45)">
+  <!--
+    TOKI — original mascot for this studio (designed 2026-12-15 for this project).
+    A squarish mint-green robot with a cream face screen, coral antenna bulb and
+    a mustard scarf. Not based on any existing channel's character or palette.
+    Rig contract (see MASCOT.md):
+      #arm-left / #arm-right  rotate around shoulder (transform-origin set inline)
+      #head-group             bob / tilt
+      .expr-eyes[data-expr]   one visible at a time (neutral|happy|surprised|thinking|worried)
+      .mouth#mouth-A..H,#mouth-X  one visible at a time (Rhubarb cue values)
+    Default state: neutral expression, mouth X (idle).
+  -->
+  <defs>
+    <style>
+      .outline { stroke:#2E2240; stroke-width:10; stroke-linejoin:round; stroke-linecap:round; }
+      .thin    { stroke:#2E2240; stroke-width:7;  stroke-linejoin:round; stroke-linecap:round; }
+      .mint    { fill:#7FD1B9; }
+      .mint-d  { fill:#57B79B; }
+      .cream   { fill:#FFF6E9; }
+      .coral   { fill:#FF6B5E; }
+      .mustard { fill:#FFC24B; }
+      .plum    { fill:#2E2240; }
+      .mouth-in{ fill:#5B2A3C; }
+      .tongue  { fill:#FF8FA3; }
+      .teeth   { fill:#FFFFFF; }
+    </style>
+  </defs>
+
+  <g id="mascot-root">
+    <!-- feet -->
+    <g id="feet">
+      <path class="outline coral" d="M208 640 h70 a18 18 0 0 1 18 18 v14 h-106 v-14 a18 18 0 0 1 18-18z"/>
+      <path class="outline coral" d="M322 640 h70 a18 18 0 0 1 18 18 v14 h-106 v-14 a18 18 0 0 1 18-18z"/>
+      <rect class="outline mint-d" x="238" y="585" width="34" height="62" rx="14"/>
+      <rect class="outline mint-d" x="330" y="585" width="34" height="62" rx="14"/>
+    </g>
+
+    <!-- arms (behind torso at shoulder, hands in front visually via layering) -->
+    <g id="arm-left" style="transform-origin:172px 470px">
+      <path class="outline mint" d="M172 455 q-78 18 -88 96 q-3 26 22 30 q24 4 32-22 q12-44 52-62z"/>
+      <circle class="outline cream" cx="112" cy="578" r="30"/>
+    </g>
+    <g id="arm-right" style="transform-origin:428px 470px">
+      <path class="outline mint" d="M428 455 q78 18 88 96 q3 26 -22 30 q-24 4 -32-22 q-12-44 -52-62z"/>
+      <circle class="outline cream" cx="488" cy="578" r="30"/>
+    </g>
+
+    <!-- torso -->
+    <g id="torso">
+      <rect class="outline mint" x="165" y="420" width="270" height="185" rx="58"/>
+      <rect class="outline cream" x="225" y="478" width="150" height="92" rx="26"/>
+      <circle class="thin mustard" cx="262" cy="512" r="13"/>
+      <circle class="thin coral"   cx="300" cy="512" r="13"/>
+      <circle class="thin mint-d"  cx="338" cy="512" r="13"/>
+      <path class="thin" fill="none" d="M252 545 h96"/>
+    </g>
+
+    <!-- scarf -->
+    <g id="scarf">
+      <path class="outline mustard" d="M185 408 q115 44 230 0 l-6 52 q-109 38 -218 0z"/>
+      <path class="outline mustard" d="M392 448 l34 96 q4 16 -14 20 l-34 6 q-16 2 -18-14 l-10-92z"/>
+      <path class="thin" fill="none" d="M368 540 l44-8 M372 556 l42-8"/>
+    </g>
+
+    <!-- head -->
+    <g id="head-group" style="transform-origin:300px 400px">
+      <!-- antenna -->
+      <g id="antenna" style="transform-origin:300px 118px">
+        <path class="outline" fill="none" d="M300 122 q-4-44 26-66"/>
+        <circle class="outline coral" cx="338" cy="48" r="26"/>
+        <circle fill="#FFD9D4" cx="329" cy="39" r="8"/>
+      </g>
+      <!-- ear pods -->
+      <rect class="outline coral" x="98"  y="238" width="44" height="92" rx="20"/>
+      <rect class="outline coral" x="458" y="238" width="44" height="92" rx="20"/>
+      <!-- head shell -->
+      <rect class="outline mint" x="132" y="112" width="336" height="308" rx="86"/>
+      <!-- face screen -->
+      <rect class="outline cream" x="168" y="148" width="264" height="238" rx="64"/>
+      <!-- cheeks -->
+      <ellipse fill="#FFB3A7" opacity="0.85" cx="212" cy="318" rx="24" ry="14"/>
+      <ellipse fill="#FFB3A7" opacity="0.85" cx="388" cy="318" rx="24" ry="14"/>
+
+      <!-- ===== expressions: brows + eyes, one group visible ===== -->
+      <g class="expr-eyes" data-expr="neutral">
+        <path class="thin" fill="none" d="M222 208 q26-12 52 0 M326 208 q26-12 52 0"/>
+        <ellipse class="plum" cx="248" cy="248" rx="17" ry="24"/>
+        <ellipse class="plum" cx="352" cy="248" rx="17" ry="24"/>
+        <circle fill="#fff" cx="254" cy="239" r="6"/><circle fill="#fff" cx="358" cy="239" r="6"/>
+      </g>
+      <g class="expr-eyes" data-expr="happy" style="display:none">
+        <path class="thin" fill="none" d="M222 202 q26-16 52-2 M326 200 q26-14 52 2"/>
+        <path class="outline" fill="none" d="M224 256 q24-30 48 0 M328 256 q24-30 48 0"/>
+      </g>
+      <g class="expr-eyes" data-expr="surprised" style="display:none">
+        <path class="thin" fill="none" d="M220 190 q28-16 56-4 M324 186 q28-12 56 4"/>
+        <circle class="thin cream" cx="248" cy="246" r="27"/>
+        <circle class="thin cream" cx="352" cy="246" r="27"/>
+        <circle class="plum" cx="248" cy="250" r="10"/>
+        <circle class="plum" cx="352" cy="250" r="10"/>
+      </g>
+      <g class="expr-eyes" data-expr="thinking" style="display:none">
+        <path class="thin" fill="none" d="M222 214 l52-10 M326 200 q26-12 52 0"/>
+        <ellipse class="plum" cx="262" cy="242" rx="15" ry="21"/>
+        <ellipse class="plum" cx="366" cy="242" rx="15" ry="21"/>
+        <circle fill="#fff" cx="267" cy="234" r="5"/><circle fill="#fff" cx="371" cy="234" r="5"/>
+        <circle class="thin mustard" cx="428" cy="150" r="17"/>
+        <path class="thin" fill="none" d="M422 144 q6-9 12-2 q5 6-4 10 l0 6 M430 168 l0 1"/>
+      </g>
+      <g class="expr-eyes" data-expr="worried" style="display:none">
+        <path class="thin" fill="none" d="M222 196 l50 18 M378 196 l-50 18"/>
+        <ellipse class="plum" cx="248" cy="252" rx="15" ry="20"/>
+        <ellipse class="plum" cx="352" cy="252" rx="15" ry="20"/>
+        <circle fill="#fff" cx="253" cy="244" r="5"/><circle fill="#fff" cx="357" cy="244" r="5"/>
+        <path class="thin" fill="#8FD8FF" d="M420 196 q16 24 0 36 q-16-12 0-36z"/>
+      </g>
+
+      <!-- ===== mouths A-H + X (Rhubarb / Preston Blair), centre ~(300,330) ===== -->
+      <!-- A: closed, lips pressed (M/B/P) -->
+      <g class="mouth" id="mouth-A" style="display:none">
+        <path class="thin" fill="none" d="M262 334 q38 10 76 0"/>
+      </g>
+      <!-- B: slightly open, teeth together (most consonants) -->
+      <g class="mouth" id="mouth-B" style="display:none">
+        <rect class="thin teeth" x="258" y="318" width="84" height="30" rx="15"/>
+        <path class="thin" fill="none" d="M258 333 h84 M279 320 v26 M300 320 v26 M321 320 v26"/>
+      </g>
+      <!-- C: open vowel (eh) -->
+      <g class="mouth" id="mouth-C" style="display:none">
+        <ellipse class="thin mouth-in" cx="300" cy="336" rx="42" ry="30"/>
+        <path class="teeth" d="M262 322 q38-14 76 0 l-4 14 q-34-10-68 0z"/>
+        <ellipse class="tongue" cx="300" cy="354" rx="24" ry="11"/>
+      </g>
+      <!-- D: wide open (ah) -->
+      <g class="mouth" id="mouth-D">
+        <ellipse class="thin mouth-in" cx="300" cy="340" rx="46" ry="44"/>
+        <path class="teeth" d="M258 318 q42-18 84 0 l-5 16 q-37-12-74 0z"/>
+        <ellipse class="tongue" cx="300" cy="368" rx="28" ry="14"/>
+      </g>
+      <!-- E: rounded (oh) -->
+      <g class="mouth" id="mouth-E" style="display:none">
+        <ellipse class="thin mouth-in" cx="300" cy="338" rx="27" ry="34"/>
+        <ellipse class="tongue" cx="300" cy="358" rx="15" ry="9"/>
+      </g>
+      <!-- F: pursed (oo/w) -->
+      <g class="mouth" id="mouth-F" style="display:none">
+        <circle class="thin mouth-in" cx="300" cy="336" r="16"/>
+        <path class="thin" fill="none" d="M272 322 q10 6 14 14 M328 322 q-10 6-14 14"/>
+      </g>
+      <!-- G: upper teeth on lower lip (f/v) -->
+      <g class="mouth" id="mouth-G" style="display:none">
+        <path class="thin teeth" d="M260 318 h80 v20 q-40 12-80 0z"/>
+        <path class="thin" fill="none" d="M280 320 v16 M300 320 v18 M320 320 v16"/>
+        <path class="thin" fill="none" d="M262 348 q38 14 76 0"/>
+      </g>
+      <!-- H: open, tongue up (l) -->
+      <g class="mouth" id="mouth-H" style="display:none">
+        <ellipse class="thin mouth-in" cx="300" cy="338" rx="40" ry="32"/>
+        <path class="thin tongue" d="M282 352 q-2-30 18-34 q20 4 18 34 q-18 10-36 0z"/>
+      </g>
+      <!-- X: idle / rest, gentle smile -->
+      <g class="mouth" id="mouth-X" style="display:none">
+        <path class="thin" fill="none" d="M264 326 q36 26 72 0"/>
+      </g>
+    </g>
+  </g>
+</g>
+<text x="1050" y="752" font-family="sans-serif" font-size="26" font-weight="bold" fill="#2E2240" text-anchor="middle">mouth D</text>
+<g transform="translate(1215,390) scale(0.45)">
+  <!--
+    TOKI — original mascot for this studio (designed 2026-12-15 for this project).
+    A squarish mint-green robot with a cream face screen, coral antenna bulb and
+    a mustard scarf. Not based on any existing channel's character or palette.
+    Rig contract (see MASCOT.md):
+      #arm-left / #arm-right  rotate around shoulder (transform-origin set inline)
+      #head-group             bob / tilt
+      .expr-eyes[data-expr]   one visible at a time (neutral|happy|surprised|thinking|worried)
+      .mouth#mouth-A..H,#mouth-X  one visible at a time (Rhubarb cue values)
+    Default state: neutral expression, mouth X (idle).
+  -->
+  <defs>
+    <style>
+      .outline { stroke:#2E2240; stroke-width:10; stroke-linejoin:round; stroke-linecap:round; }
+      .thin    { stroke:#2E2240; stroke-width:7;  stroke-linejoin:round; stroke-linecap:round; }
+      .mint    { fill:#7FD1B9; }
+      .mint-d  { fill:#57B79B; }
+      .cream   { fill:#FFF6E9; }
+      .coral   { fill:#FF6B5E; }
+      .mustard { fill:#FFC24B; }
+      .plum    { fill:#2E2240; }
+      .mouth-in{ fill:#5B2A3C; }
+      .tongue  { fill:#FF8FA3; }
+      .teeth   { fill:#FFFFFF; }
+    </style>
+  </defs>
+
+  <g id="mascot-root">
+    <!-- feet -->
+    <g id="feet">
+      <path class="outline coral" d="M208 640 h70 a18 18 0 0 1 18 18 v14 h-106 v-14 a18 18 0 0 1 18-18z"/>
+      <path class="outline coral" d="M322 640 h70 a18 18 0 0 1 18 18 v14 h-106 v-14 a18 18 0 0 1 18-18z"/>
+      <rect class="outline mint-d" x="238" y="585" width="34" height="62" rx="14"/>
+      <rect class="outline mint-d" x="330" y="585" width="34" height="62" rx="14"/>
+    </g>
+
+    <!-- arms (behind torso at shoulder, hands in front visually via layering) -->
+    <g id="arm-left" style="transform-origin:172px 470px">
+      <path class="outline mint" d="M172 455 q-78 18 -88 96 q-3 26 22 30 q24 4 32-22 q12-44 52-62z"/>
+      <circle class="outline cream" cx="112" cy="578" r="30"/>
+    </g>
+    <g id="arm-right" style="transform-origin:428px 470px">
+      <path class="outline mint" d="M428 455 q78 18 88 96 q3 26 -22 30 q-24 4 -32-22 q-12-44 -52-62z"/>
+      <circle class="outline cream" cx="488" cy="578" r="30"/>
+    </g>
+
+    <!-- torso -->
+    <g id="torso">
+      <rect class="outline mint" x="165" y="420" width="270" height="185" rx="58"/>
+      <rect class="outline cream" x="225" y="478" width="150" height="92" rx="26"/>
+      <circle class="thin mustard" cx="262" cy="512" r="13"/>
+      <circle class="thin coral"   cx="300" cy="512" r="13"/>
+      <circle class="thin mint-d"  cx="338" cy="512" r="13"/>
+      <path class="thin" fill="none" d="M252 545 h96"/>
+    </g>
+
+    <!-- scarf -->
+    <g id="scarf">
+      <path class="outline mustard" d="M185 408 q115 44 230 0 l-6 52 q-109 38 -218 0z"/>
+      <path class="outline mustard" d="M392 448 l34 96 q4 16 -14 20 l-34 6 q-16 2 -18-14 l-10-92z"/>
+      <path class="thin" fill="none" d="M368 540 l44-8 M372 556 l42-8"/>
+    </g>
+
+    <!-- head -->
+    <g id="head-group" style="transform-origin:300px 400px">
+      <!-- antenna -->
+      <g id="antenna" style="transform-origin:300px 118px">
+        <path class="outline" fill="none" d="M300 122 q-4-44 26-66"/>
+        <circle class="outline coral" cx="338" cy="48" r="26"/>
+        <circle fill="#FFD9D4" cx="329" cy="39" r="8"/>
+      </g>
+      <!-- ear pods -->
+      <rect class="outline coral" x="98"  y="238" width="44" height="92" rx="20"/>
+      <rect class="outline coral" x="458" y="238" width="44" height="92" rx="20"/>
+      <!-- head shell -->
+      <rect class="outline mint" x="132" y="112" width="336" height="308" rx="86"/>
+      <!-- face screen -->
+      <rect class="outline cream" x="168" y="148" width="264" height="238" rx="64"/>
+      <!-- cheeks -->
+      <ellipse fill="#FFB3A7" opacity="0.85" cx="212" cy="318" rx="24" ry="14"/>
+      <ellipse fill="#FFB3A7" opacity="0.85" cx="388" cy="318" rx="24" ry="14"/>
+
+      <!-- ===== expressions: brows + eyes, one group visible ===== -->
+      <g class="expr-eyes" data-expr="neutral">
+        <path class="thin" fill="none" d="M222 208 q26-12 52 0 M326 208 q26-12 52 0"/>
+        <ellipse class="plum" cx="248" cy="248" rx="17" ry="24"/>
+        <ellipse class="plum" cx="352" cy="248" rx="17" ry="24"/>
+        <circle fill="#fff" cx="254" cy="239" r="6"/><circle fill="#fff" cx="358" cy="239" r="6"/>
+      </g>
+      <g class="expr-eyes" data-expr="happy" style="display:none">
+        <path class="thin" fill="none" d="M222 202 q26-16 52-2 M326 200 q26-14 52 2"/>
+        <path class="outline" fill="none" d="M224 256 q24-30 48 0 M328 256 q24-30 48 0"/>
+      </g>
+      <g class="expr-eyes" data-expr="surprised" style="display:none">
+        <path class="thin" fill="none" d="M220 190 q28-16 56-4 M324 186 q28-12 56 4"/>
+        <circle class="thin cream" cx="248" cy="246" r="27"/>
+        <circle class="thin cream" cx="352" cy="246" r="27"/>
+        <circle class="plum" cx="248" cy="250" r="10"/>
+        <circle class="plum" cx="352" cy="250" r="10"/>
+      </g>
+      <g class="expr-eyes" data-expr="thinking" style="display:none">
+        <path class="thin" fill="none" d="M222 214 l52-10 M326 200 q26-12 52 0"/>
+        <ellipse class="plum" cx="262" cy="242" rx="15" ry="21"/>
+        <ellipse class="plum" cx="366" cy="242" rx="15" ry="21"/>
+        <circle fill="#fff" cx="267" cy="234" r="5"/><circle fill="#fff" cx="371" cy="234" r="5"/>
+        <circle class="thin mustard" cx="428" cy="150" r="17"/>
+        <path class="thin" fill="none" d="M422 144 q6-9 12-2 q5 6-4 10 l0 6 M430 168 l0 1"/>
+      </g>
+      <g class="expr-eyes" data-expr="worried" style="display:none">
+        <path class="thin" fill="none" d="M222 196 l50 18 M378 196 l-50 18"/>
+        <ellipse class="plum" cx="248" cy="252" rx="15" ry="20"/>
+        <ellipse class="plum" cx="352" cy="252" rx="15" ry="20"/>
+        <circle fill="#fff" cx="253" cy="244" r="5"/><circle fill="#fff" cx="357" cy="244" r="5"/>
+        <path class="thin" fill="#8FD8FF" d="M420 196 q16 24 0 36 q-16-12 0-36z"/>
+      </g>
+
+      <!-- ===== mouths A-H + X (Rhubarb / Preston Blair), centre ~(300,330) ===== -->
+      <!-- A: closed, lips pressed (M/B/P) -->
+      <g class="mouth" id="mouth-A" style="display:none">
+        <path class="thin" fill="none" d="M262 334 q38 10 76 0"/>
+      </g>
+      <!-- B: slightly open, teeth together (most consonants) -->
+      <g class="mouth" id="mouth-B" style="display:none">
+        <rect class="thin teeth" x="258" y="318" width="84" height="30" rx="15"/>
+        <path class="thin" fill="none" d="M258 333 h84 M279 320 v26 M300 320 v26 M321 320 v26"/>
+      </g>
+      <!-- C: open vowel (eh) -->
+      <g class="mouth" id="mouth-C" style="display:none">
+        <ellipse class="thin mouth-in" cx="300" cy="336" rx="42" ry="30"/>
+        <path class="teeth" d="M262 322 q38-14 76 0 l-4 14 q-34-10-68 0z"/>
+        <ellipse class="tongue" cx="300" cy="354" rx="24" ry="11"/>
+      </g>
+      <!-- D: wide open (ah) -->
+      <g class="mouth" id="mouth-D" style="display:none">
+        <ellipse class="thin mouth-in" cx="300" cy="340" rx="46" ry="44"/>
+        <path class="teeth" d="M258 318 q42-18 84 0 l-5 16 q-37-12-74 0z"/>
+        <ellipse class="tongue" cx="300" cy="368" rx="28" ry="14"/>
+      </g>
+      <!-- E: rounded (oh) -->
+      <g class="mouth" id="mouth-E">
+        <ellipse class="thin mouth-in" cx="300" cy="338" rx="27" ry="34"/>
+        <ellipse class="tongue" cx="300" cy="358" rx="15" ry="9"/>
+      </g>
+      <!-- F: pursed (oo/w) -->
+      <g class="mouth" id="mouth-F" style="display:none">
+        <circle class="thin mouth-in" cx="300" cy="336" r="16"/>
+        <path class="thin" fill="none" d="M272 322 q10 6 14 14 M328 322 q-10 6-14 14"/>
+      </g>
+      <!-- G: upper teeth on lower lip (f/v) -->
+      <g class="mouth" id="mouth-G" style="display:none">
+        <path class="thin teeth" d="M260 318 h80 v20 q-40 12-80 0z"/>
+        <path class="thin" fill="none" d="M280 320 v16 M300 320 v18 M320 320 v16"/>
+        <path class="thin" fill="none" d="M262 348 q38 14 76 0"/>
+      </g>
+      <!-- H: open, tongue up (l) -->
+      <g class="mouth" id="mouth-H" style="display:none">
+        <ellipse class="thin mouth-in" cx="300" cy="338" rx="40" ry="32"/>
+        <path class="thin tongue" d="M282 352 q-2-30 18-34 q20 4 18 34 q-18 10-36 0z"/>
+      </g>
+      <!-- X: idle / rest, gentle smile -->
+      <g class="mouth" id="mouth-X" style="display:none">
+        <path class="thin" fill="none" d="M264 326 q36 26 72 0"/>
+      </g>
+    </g>
+  </g>
+</g>
+<text x="1350" y="752" font-family="sans-serif" font-size="26" font-weight="bold" fill="#2E2240" text-anchor="middle">mouth E</text>
+<g transform="translate(15,775) scale(0.45)">
+  <!--
+    TOKI — original mascot for this studio (designed 2026-12-15 for this project).
+    A squarish mint-green robot with a cream face screen, coral antenna bulb and
+    a mustard scarf. Not based on any existing channel's character or palette.
+    Rig contract (see MASCOT.md):
+      #arm-left / #arm-right  rotate around shoulder (transform-origin set inline)
+      #head-group             bob / tilt
+      .expr-eyes[data-expr]   one visible at a time (neutral|happy|surprised|thinking|worried)
+      .mouth#mouth-A..H,#mouth-X  one visible at a time (Rhubarb cue values)
+    Default state: neutral expression, mouth X (idle).
+  -->
+  <defs>
+    <style>
+      .outline { stroke:#2E2240; stroke-width:10; stroke-linejoin:round; stroke-linecap:round; }
+      .thin    { stroke:#2E2240; stroke-width:7;  stroke-linejoin:round; stroke-linecap:round; }
+      .mint    { fill:#7FD1B9; }
+      .mint-d  { fill:#57B79B; }
+      .cream   { fill:#FFF6E9; }
+      .coral   { fill:#FF6B5E; }
+      .mustard { fill:#FFC24B; }
+      .plum    { fill:#2E2240; }
+      .mouth-in{ fill:#5B2A3C; }
+      .tongue  { fill:#FF8FA3; }
+      .teeth   { fill:#FFFFFF; }
+    </style>
+  </defs>
+
+  <g id="mascot-root">
+    <!-- feet -->
+    <g id="feet">
+      <path class="outline coral" d="M208 640 h70 a18 18 0 0 1 18 18 v14 h-106 v-14 a18 18 0 0 1 18-18z"/>
+      <path class="outline coral" d="M322 640 h70 a18 18 0 0 1 18 18 v14 h-106 v-14 a18 18 0 0 1 18-18z"/>
+      <rect class="outline mint-d" x="238" y="585" width="34" height="62" rx="14"/>
+      <rect class="outline mint-d" x="330" y="585" width="34" height="62" rx="14"/>
+    </g>
+
+    <!-- arms (behind torso at shoulder, hands in front visually via layering) -->
+    <g id="arm-left" style="transform-origin:172px 470px">
+      <path class="outline mint" d="M172 455 q-78 18 -88 96 q-3 26 22 30 q24 4 32-22 q12-44 52-62z"/>
+      <circle class="outline cream" cx="112" cy="578" r="30"/>
+    </g>
+    <g id="arm-right" style="transform-origin:428px 470px">
+      <path class="outline mint" d="M428 455 q78 18 88 96 q3 26 -22 30 q-24 4 -32-22 q-12-44 -52-62z"/>
+      <circle class="outline cream" cx="488" cy="578" r="30"/>
+    </g>
+
+    <!-- torso -->
+    <g id="torso">
+      <rect class="outline mint" x="165" y="420" width="270" height="185" rx="58"/>
+      <rect class="outline cream" x="225" y="478" width="150" height="92" rx="26"/>
+      <circle class="thin mustard" cx="262" cy="512" r="13"/>
+      <circle class="thin coral"   cx="300" cy="512" r="13"/>
+      <circle class="thin mint-d"  cx="338" cy="512" r="13"/>
+      <path class="thin" fill="none" d="M252 545 h96"/>
+    </g>
+
+    <!-- scarf -->
+    <g id="scarf">
+      <path class="outline mustard" d="M185 408 q115 44 230 0 l-6 52 q-109 38 -218 0z"/>
+      <path class="outline mustard" d="M392 448 l34 96 q4 16 -14 20 l-34 6 q-16 2 -18-14 l-10-92z"/>
+      <path class="thin" fill="none" d="M368 540 l44-8 M372 556 l42-8"/>
+    </g>
+
+    <!-- head -->
+    <g id="head-group" style="transform-origin:300px 400px">
+      <!-- antenna -->
+      <g id="antenna" style="transform-origin:300px 118px">
+        <path class="outline" fill="none" d="M300 122 q-4-44 26-66"/>
+        <circle class="outline coral" cx="338" cy="48" r="26"/>
+        <circle fill="#FFD9D4" cx="329" cy="39" r="8"/>
+      </g>
+      <!-- ear pods -->
+      <rect class="outline coral" x="98"  y="238" width="44" height="92" rx="20"/>
+      <rect class="outline coral" x="458" y="238" width="44" height="92" rx="20"/>
+      <!-- head shell -->
+      <rect class="outline mint" x="132" y="112" width="336" height="308" rx="86"/>
+      <!-- face screen -->
+      <rect class="outline cream" x="168" y="148" width="264" height="238" rx="64"/>
+      <!-- cheeks -->
+      <ellipse fill="#FFB3A7" opacity="0.85" cx="212" cy="318" rx="24" ry="14"/>
+      <ellipse fill="#FFB3A7" opacity="0.85" cx="388" cy="318" rx="24" ry="14"/>
+
+      <!-- ===== expressions: brows + eyes, one group visible ===== -->
+      <g class="expr-eyes" data-expr="neutral">
+        <path class="thin" fill="none" d="M222 208 q26-12 52 0 M326 208 q26-12 52 0"/>
+        <ellipse class="plum" cx="248" cy="248" rx="17" ry="24"/>
+        <ellipse class="plum" cx="352" cy="248" rx="17" ry="24"/>
+        <circle fill="#fff" cx="254" cy="239" r="6"/><circle fill="#fff" cx="358" cy="239" r="6"/>
+      </g>
+      <g class="expr-eyes" data-expr="happy" style="display:none">
+        <path class="thin" fill="none" d="M222 202 q26-16 52-2 M326 200 q26-14 52 2"/>
+        <path class="outline" fill="none" d="M224 256 q24-30 48 0 M328 256 q24-30 48 0"/>
+      </g>
+      <g class="expr-eyes" data-expr="surprised" style="display:none">
+        <path class="thin" fill="none" d="M220 190 q28-16 56-4 M324 186 q28-12 56 4"/>
+        <circle class="thin cream" cx="248" cy="246" r="27"/>
+        <circle class="thin cream" cx="352" cy="246" r="27"/>
+        <circle class="plum" cx="248" cy="250" r="10"/>
+        <circle class="plum" cx="352" cy="250" r="10"/>
+      </g>
+      <g class="expr-eyes" data-expr="thinking" style="display:none">
+        <path class="thin" fill="none" d="M222 214 l52-10 M326 200 q26-12 52 0"/>
+        <ellipse class="plum" cx="262" cy="242" rx="15" ry="21"/>
+        <ellipse class="plum" cx="366" cy="242" rx="15" ry="21"/>
+        <circle fill="#fff" cx="267" cy="234" r="5"/><circle fill="#fff" cx="371" cy="234" r="5"/>
+        <circle class="thin mustard" cx="428" cy="150" r="17"/>
+        <path class="thin" fill="none" d="M422 144 q6-9 12-2 q5 6-4 10 l0 6 M430 168 l0 1"/>
+      </g>
+      <g class="expr-eyes" data-expr="worried" style="display:none">
+        <path class="thin" fill="none" d="M222 196 l50 18 M378 196 l-50 18"/>
+        <ellipse class="plum" cx="248" cy="252" rx="15" ry="20"/>
+        <ellipse class="plum" cx="352" cy="252" rx="15" ry="20"/>
+        <circle fill="#fff" cx="253" cy="244" r="5"/><circle fill="#fff" cx="357" cy="244" r="5"/>
+        <path class="thin" fill="#8FD8FF" d="M420 196 q16 24 0 36 q-16-12 0-36z"/>
+      </g>
+
+      <!-- ===== mouths A-H + X (Rhubarb / Preston Blair), centre ~(300,330) ===== -->
+      <!-- A: closed, lips pressed (M/B/P) -->
+      <g class="mouth" id="mouth-A" style="display:none">
+        <path class="thin" fill="none" d="M262 334 q38 10 76 0"/>
+      </g>
+      <!-- B: slightly open, teeth together (most consonants) -->
+      <g class="mouth" id="mouth-B" style="display:none">
+        <rect class="thin teeth" x="258" y="318" width="84" height="30" rx="15"/>
+        <path class="thin" fill="none" d="M258 333 h84 M279 320 v26 M300 320 v26 M321 320 v26"/>
+      </g>
+      <!-- C: open vowel (eh) -->
+      <g class="mouth" id="mouth-C" style="display:none">
+        <ellipse class="thin mouth-in" cx="300" cy="336" rx="42" ry="30"/>
+        <path class="teeth" d="M262 322 q38-14 76 0 l-4 14 q-34-10-68 0z"/>
+        <ellipse class="tongue" cx="300" cy="354" rx="24" ry="11"/>
+      </g>
+      <!-- D: wide open (ah) -->
+      <g class="mouth" id="mouth-D" style="display:none">
+        <ellipse class="thin mouth-in" cx="300" cy="340" rx="46" ry="44"/>
+        <path class="teeth" d="M258 318 q42-18 84 0 l-5 16 q-37-12-74 0z"/>
+        <ellipse class="tongue" cx="300" cy="368" rx="28" ry="14"/>
+      </g>
+      <!-- E: rounded (oh) -->
+      <g class="mouth" id="mouth-E" style="display:none">
+        <ellipse class="thin mouth-in" cx="300" cy="338" rx="27" ry="34"/>
+        <ellipse class="tongue" cx="300" cy="358" rx="15" ry="9"/>
+      </g>
+      <!-- F: pursed (oo/w) -->
+      <g class="mouth" id="mouth-F">
+        <circle class="thin mouth-in" cx="300" cy="336" r="16"/>
+        <path class="thin" fill="none" d="M272 322 q10 6 14 14 M328 322 q-10 6-14 14"/>
+      </g>
+      <!-- G: upper teeth on lower lip (f/v) -->
+      <g class="mouth" id="mouth-G" style="display:none">
+        <path class="thin teeth" d="M260 318 h80 v20 q-40 12-80 0z"/>
+        <path class="thin" fill="none" d="M280 320 v16 M300 320 v18 M320 320 v16"/>
+        <path class="thin" fill="none" d="M262 348 q38 14 76 0"/>
+      </g>
+      <!-- H: open, tongue up (l) -->
+      <g class="mouth" id="mouth-H" style="display:none">
+        <ellipse class="thin mouth-in" cx="300" cy="338" rx="40" ry="32"/>
+        <path class="thin tongue" d="M282 352 q-2-30 18-34 q20 4 18 34 q-18 10-36 0z"/>
+      </g>
+      <!-- X: idle / rest, gentle smile -->
+      <g class="mouth" id="mouth-X" style="display:none">
+        <path class="thin" fill="none" d="M264 326 q36 26 72 0"/>
+      </g>
+    </g>
+  </g>
+</g>
+<text x="150" y="1137" font-family="sans-serif" font-size="26" font-weight="bold" fill="#2E2240" text-anchor="middle">mouth F</text>
+<g transform="translate(315,775) scale(0.45)">
+  <!--
+    TOKI — original mascot for this studio (designed 2026-12-15 for this project).
+    A squarish mint-green robot with a cream face screen, coral antenna bulb and
+    a mustard scarf. Not based on any existing channel's character or palette.
+    Rig contract (see MASCOT.md):
+      #arm-left / #arm-right  rotate around shoulder (transform-origin set inline)
+      #head-group             bob / tilt
+      .expr-eyes[data-expr]   one visible at a time (neutral|happy|surprised|thinking|worried)
+      .mouth#mouth-A..H,#mouth-X  one visible at a time (Rhubarb cue values)
+    Default state: neutral expression, mouth X (idle).
+  -->
+  <defs>
+    <style>
+      .outline { stroke:#2E2240; stroke-width:10; stroke-linejoin:round; stroke-linecap:round; }
+      .thin    { stroke:#2E2240; stroke-width:7;  stroke-linejoin:round; stroke-linecap:round; }
+      .mint    { fill:#7FD1B9; }
+      .mint-d  { fill:#57B79B; }
+      .cream   { fill:#FFF6E9; }
+      .coral   { fill:#FF6B5E; }
+      .mustard { fill:#FFC24B; }
+      .plum    { fill:#2E2240; }
+      .mouth-in{ fill:#5B2A3C; }
+      .tongue  { fill:#FF8FA3; }
+      .teeth   { fill:#FFFFFF; }
+    </style>
+  </defs>
+
+  <g id="mascot-root">
+    <!-- feet -->
+    <g id="feet">
+      <path class="outline coral" d="M208 640 h70 a18 18 0 0 1 18 18 v14 h-106 v-14 a18 18 0 0 1 18-18z"/>
+      <path class="outline coral" d="M322 640 h70 a18 18 0 0 1 18 18 v14 h-106 v-14 a18 18 0 0 1 18-18z"/>
+      <rect class="outline mint-d" x="238" y="585" width="34" height="62" rx="14"/>
+      <rect class="outline mint-d" x="330" y="585" width="34" height="62" rx="14"/>
+    </g>
+
+    <!-- arms (behind torso at shoulder, hands in front visually via layering) -->
+    <g id="arm-left" style="transform-origin:172px 470px">
+      <path class="outline mint" d="M172 455 q-78 18 -88 96 q-3 26 22 30 q24 4 32-22 q12-44 52-62z"/>
+      <circle class="outline cream" cx="112" cy="578" r="30"/>
+    </g>
+    <g id="arm-right" style="transform-origin:428px 470px">
+      <path class="outline mint" d="M428 455 q78 18 88 96 q3 26 -22 30 q-24 4 -32-22 q-12-44 -52-62z"/>
+      <circle class="outline cream" cx="488" cy="578" r="30"/>
+    </g>
+
+    <!-- torso -->
+    <g id="torso">
+      <rect class="outline mint" x="165" y="420" width="270" height="185" rx="58"/>
+      <rect class="outline cream" x="225" y="478" width="150" height="92" rx="26"/>
+      <circle class="thin mustard" cx="262" cy="512" r="13"/>
+      <circle class="thin coral"   cx="300" cy="512" r="13"/>
+      <circle class="thin mint-d"  cx="338" cy="512" r="13"/>
+      <path class="thin" fill="none" d="M252 545 h96"/>
+    </g>
+
+    <!-- scarf -->
+    <g id="scarf">
+      <path class="outline mustard" d="M185 408 q115 44 230 0 l-6 52 q-109 38 -218 0z"/>
+      <path class="outline mustard" d="M392 448 l34 96 q4 16 -14 20 l-34 6 q-16 2 -18-14 l-10-92z"/>
+      <path class="thin" fill="none" d="M368 540 l44-8 M372 556 l42-8"/>
+    </g>
+
+    <!-- head -->
+    <g id="head-group" style="transform-origin:300px 400px">
+      <!-- antenna -->
+      <g id="antenna" style="transform-origin:300px 118px">
+        <path class="outline" fill="none" d="M300 122 q-4-44 26-66"/>
+        <circle class="outline coral" cx="338" cy="48" r="26"/>
+        <circle fill="#FFD9D4" cx="329" cy="39" r="8"/>
+      </g>
+      <!-- ear pods -->
+      <rect class="outline coral" x="98"  y="238" width="44" height="92" rx="20"/>
+      <rect class="outline coral" x="458" y="238" width="44" height="92" rx="20"/>
+      <!-- head shell -->
+      <rect class="outline mint" x="132" y="112" width="336" height="308" rx="86"/>
+      <!-- face screen -->
+      <rect class="outline cream" x="168" y="148" width="264" height="238" rx="64"/>
+      <!-- cheeks -->
+      <ellipse fill="#FFB3A7" opacity="0.85" cx="212" cy="318" rx="24" ry="14"/>
+      <ellipse fill="#FFB3A7" opacity="0.85" cx="388" cy="318" rx="24" ry="14"/>
+
+      <!-- ===== expressions: brows + eyes, one group visible ===== -->
+      <g class="expr-eyes" data-expr="neutral">
+        <path class="thin" fill="none" d="M222 208 q26-12 52 0 M326 208 q26-12 52 0"/>
+        <ellipse class="plum" cx="248" cy="248" rx="17" ry="24"/>
+        <ellipse class="plum" cx="352" cy="248" rx="17" ry="24"/>
+        <circle fill="#fff" cx="254" cy="239" r="6"/><circle fill="#fff" cx="358" cy="239" r="6"/>
+      </g>
+      <g class="expr-eyes" data-expr="happy" style="display:none">
+        <path class="thin" fill="none" d="M222 202 q26-16 52-2 M326 200 q26-14 52 2"/>
+        <path class="outline" fill="none" d="M224 256 q24-30 48 0 M328 256 q24-30 48 0"/>
+      </g>
+      <g class="expr-eyes" data-expr="surprised" style="display:none">
+        <path class="thin" fill="none" d="M220 190 q28-16 56-4 M324 186 q28-12 56 4"/>
+        <circle class="thin cream" cx="248" cy="246" r="27"/>
+        <circle class="thin cream" cx="352" cy="246" r="27"/>
+        <circle class="plum" cx="248" cy="250" r="10"/>
+        <circle class="plum" cx="352" cy="250" r="10"/>
+      </g>
+      <g class="expr-eyes" data-expr="thinking" style="display:none">
+        <path class="thin" fill="none" d="M222 214 l52-10 M326 200 q26-12 52 0"/>
+        <ellipse class="plum" cx="262" cy="242" rx="15" ry="21"/>
+        <ellipse class="plum" cx="366" cy="242" rx="15" ry="21"/>
+        <circle fill="#fff" cx="267" cy="234" r="5"/><circle fill="#fff" cx="371" cy="234" r="5"/>
+        <circle class="thin mustard" cx="428" cy="150" r="17"/>
+        <path class="thin" fill="none" d="M422 144 q6-9 12-2 q5 6-4 10 l0 6 M430 168 l0 1"/>
+      </g>
+      <g class="expr-eyes" data-expr="worried" style="display:none">
+        <path class="thin" fill="none" d="M222 196 l50 18 M378 196 l-50 18"/>
+        <ellipse class="plum" cx="248" cy="252" rx="15" ry="20"/>
+        <ellipse class="plum" cx="352" cy="252" rx="15" ry="20"/>
+        <circle fill="#fff" cx="253" cy="244" r="5"/><circle fill="#fff" cx="357" cy="244" r="5"/>
+        <path class="thin" fill="#8FD8FF" d="M420 196 q16 24 0 36 q-16-12 0-36z"/>
+      </g>
+
+      <!-- ===== mouths A-H + X (Rhubarb / Preston Blair), centre ~(300,330) ===== -->
+      <!-- A: closed, lips pressed (M/B/P) -->
+      <g class="mouth" id="mouth-A" style="display:none">
+        <path class="thin" fill="none" d="M262 334 q38 10 76 0"/>
+      </g>
+      <!-- B: slightly open, teeth together (most consonants) -->
+      <g class="mouth" id="mouth-B" style="display:none">
+        <rect class="thin teeth" x="258" y="318" width="84" height="30" rx="15"/>
+        <path class="thin" fill="none" d="M258 333 h84 M279 320 v26 M300 320 v26 M321 320 v26"/>
+      </g>
+      <!-- C: open vowel (eh) -->
+      <g class="mouth" id="mouth-C" style="display:none">
+        <ellipse class="thin mouth-in" cx="300" cy="336" rx="42" ry="30"/>
+        <path class="teeth" d="M262 322 q38-14 76 0 l-4 14 q-34-10-68 0z"/>
+        <ellipse class="tongue" cx="300" cy="354" rx="24" ry="11"/>
+      </g>
+      <!-- D: wide open (ah) -->
+      <g class="mouth" id="mouth-D" style="display:none">
+        <ellipse class="thin mouth-in" cx="300" cy="340" rx="46" ry="44"/>
+        <path class="teeth" d="M258 318 q42-18 84 0 l-5 16 q-37-12-74 0z"/>
+        <ellipse class="tongue" cx="300" cy="368" rx="28" ry="14"/>
+      </g>
+      <!-- E: rounded (oh) -->
+      <g class="mouth" id="mouth-E" style="display:none">
+        <ellipse class="thin mouth-in" cx="300" cy="338" rx="27" ry="34"/>
+        <ellipse class="tongue" cx="300" cy="358" rx="15" ry="9"/>
+      </g>
+      <!-- F: pursed (oo/w) -->
+      <g class="mouth" id="mouth-F" style="display:none">
+        <circle class="thin mouth-in" cx="300" cy="336" r="16"/>
+        <path class="thin" fill="none" d="M272 322 q10 6 14 14 M328 322 q-10 6-14 14"/>
+      </g>
+      <!-- G: upper teeth on lower lip (f/v) -->
+      <g class="mouth" id="mouth-G">
+        <path class="thin teeth" d="M260 318 h80 v20 q-40 12-80 0z"/>
+        <path class="thin" fill="none" d="M280 320 v16 M300 320 v18 M320 320 v16"/>
+        <path class="thin" fill="none" d="M262 348 q38 14 76 0"/>
+      </g>
+      <!-- H: open, tongue up (l) -->
+      <g class="mouth" id="mouth-H" style="display:none">
+        <ellipse class="thin mouth-in" cx="300" cy="338" rx="40" ry="32"/>
+        <path class="thin tongue" d="M282 352 q-2-30 18-34 q20 4 18 34 q-18 10-36 0z"/>
+      </g>
+      <!-- X: idle / rest, gentle smile -->
+      <g class="mouth" id="mouth-X" style="display:none">
+        <path class="thin" fill="none" d="M264 326 q36 26 72 0"/>
+      </g>
+    </g>
+  </g>
+</g>
+<text x="450" y="1137" font-family="sans-serif" font-size="26" font-weight="bold" fill="#2E2240" text-anchor="middle">mouth G</text>
+<g transform="translate(615,775) scale(0.45)">
+  <!--
+    TOKI — original mascot for this studio (designed 2026-12-15 for this project).
+    A squarish mint-green robot with a cream face screen, coral antenna bulb and
+    a mustard scarf. Not based on any existing channel's character or palette.
+    Rig contract (see MASCOT.md):
+      #arm-left / #arm-right  rotate around shoulder (transform-origin set inline)
+      #head-group             bob / tilt
+      .expr-eyes[data-expr]   one visible at a time (neutral|happy|surprised|thinking|worried)
+      .mouth#mouth-A..H,#mouth-X  one visible at a time (Rhubarb cue values)
+    Default state: neutral expression, mouth X (idle).
+  -->
+  <defs>
+    <style>
+      .outline { stroke:#2E2240; stroke-width:10; stroke-linejoin:round; stroke-linecap:round; }
+      .thin    { stroke:#2E2240; stroke-width:7;  stroke-linejoin:round; stroke-linecap:round; }
+      .mint    { fill:#7FD1B9; }
+      .mint-d  { fill:#57B79B; }
+      .cream   { fill:#FFF6E9; }
+      .coral   { fill:#FF6B5E; }
+      .mustard { fill:#FFC24B; }
+      .plum    { fill:#2E2240; }
+      .mouth-in{ fill:#5B2A3C; }
+      .tongue  { fill:#FF8FA3; }
+      .teeth   { fill:#FFFFFF; }
+    </style>
+  </defs>
+
+  <g id="mascot-root">
+    <!-- feet -->
+    <g id="feet">
+      <path class="outline coral" d="M208 640 h70 a18 18 0 0 1 18 18 v14 h-106 v-14 a18 18 0 0 1 18-18z"/>
+      <path class="outline coral" d="M322 640 h70 a18 18 0 0 1 18 18 v14 h-106 v-14 a18 18 0 0 1 18-18z"/>
+      <rect class="outline mint-d" x="238" y="585" width="34" height="62" rx="14"/>
+      <rect class="outline mint-d" x="330" y="585" width="34" height="62" rx="14"/>
+    </g>
+
+    <!-- arms (behind torso at shoulder, hands in front visually via layering) -->
+    <g id="arm-left" style="transform-origin:172px 470px">
+      <path class="outline mint" d="M172 455 q-78 18 -88 96 q-3 26 22 30 q24 4 32-22 q12-44 52-62z"/>
+      <circle class="outline cream" cx="112" cy="578" r="30"/>
+    </g>
+    <g id="arm-right" style="transform-origin:428px 470px">
+      <path class="outline mint" d="M428 455 q78 18 88 96 q3 26 -22 30 q-24 4 -32-22 q-12-44 -52-62z"/>
+      <circle class="outline cream" cx="488" cy="578" r="30"/>
+    </g>
+
+    <!-- torso -->
+    <g id="torso">
+      <rect class="outline mint" x="165" y="420" width="270" height="185" rx="58"/>
+      <rect class="outline cream" x="225" y="478" width="150" height="92" rx="26"/>
+      <circle class="thin mustard" cx="262" cy="512" r="13"/>
+      <circle class="thin coral"   cx="300" cy="512" r="13"/>
+      <circle class="thin mint-d"  cx="338" cy="512" r="13"/>
+      <path class="thin" fill="none" d="M252 545 h96"/>
+    </g>
+
+    <!-- scarf -->
+    <g id="scarf">
+      <path class="outline mustard" d="M185 408 q115 44 230 0 l-6 52 q-109 38 -218 0z"/>
+      <path class="outline mustard" d="M392 448 l34 96 q4 16 -14 20 l-34 6 q-16 2 -18-14 l-10-92z"/>
+      <path class="thin" fill="none" d="M368 540 l44-8 M372 556 l42-8"/>
+    </g>
+
+    <!-- head -->
+    <g id="head-group" style="transform-origin:300px 400px">
+      <!-- antenna -->
+      <g id="antenna" style="transform-origin:300px 118px">
+        <path class="outline" fill="none" d="M300 122 q-4-44 26-66"/>
+        <circle class="outline coral" cx="338" cy="48" r="26"/>
+        <circle fill="#FFD9D4" cx="329" cy="39" r="8"/>
+      </g>
+      <!-- ear pods -->
+      <rect class="outline coral" x="98"  y="238" width="44" height="92" rx="20"/>
+      <rect class="outline coral" x="458" y="238" width="44" height="92" rx="20"/>
+      <!-- head shell -->
+      <rect class="outline mint" x="132" y="112" width="336" height="308" rx="86"/>
+      <!-- face screen -->
+      <rect class="outline cream" x="168" y="148" width="264" height="238" rx="64"/>
+      <!-- cheeks -->
+      <ellipse fill="#FFB3A7" opacity="0.85" cx="212" cy="318" rx="24" ry="14"/>
+      <ellipse fill="#FFB3A7" opacity="0.85" cx="388" cy="318" rx="24" ry="14"/>
+
+      <!-- ===== expressions: brows + eyes, one group visible ===== -->
+      <g class="expr-eyes" data-expr="neutral">
+        <path class="thin" fill="none" d="M222 208 q26-12 52 0 M326 208 q26-12 52 0"/>
+        <ellipse class="plum" cx="248" cy="248" rx="17" ry="24"/>
+        <ellipse class="plum" cx="352" cy="248" rx="17" ry="24"/>
+        <circle fill="#fff" cx="254" cy="239" r="6"/><circle fill="#fff" cx="358" cy="239" r="6"/>
+      </g>
+      <g class="expr-eyes" data-expr="happy" style="display:none">
+        <path class="thin" fill="none" d="M222 202 q26-16 52-2 M326 200 q26-14 52 2"/>
+        <path class="outline" fill="none" d="M224 256 q24-30 48 0 M328 256 q24-30 48 0"/>
+      </g>
+      <g class="expr-eyes" data-expr="surprised" style="display:none">
+        <path class="thin" fill="none" d="M220 190 q28-16 56-4 M324 186 q28-12 56 4"/>
+        <circle class="thin cream" cx="248" cy="246" r="27"/>
+        <circle class="thin cream" cx="352" cy="246" r="27"/>
+        <circle class="plum" cx="248" cy="250" r="10"/>
+        <circle class="plum" cx="352" cy="250" r="10"/>
+      </g>
+      <g class="expr-eyes" data-expr="thinking" style="display:none">
+        <path class="thin" fill="none" d="M222 214 l52-10 M326 200 q26-12 52 0"/>
+        <ellipse class="plum" cx="262" cy="242" rx="15" ry="21"/>
+        <ellipse class="plum" cx="366" cy="242" rx="15" ry="21"/>
+        <circle fill="#fff" cx="267" cy="234" r="5"/><circle fill="#fff" cx="371" cy="234" r="5"/>
+        <circle class="thin mustard" cx="428" cy="150" r="17"/>
+        <path class="thin" fill="none" d="M422 144 q6-9 12-2 q5 6-4 10 l0 6 M430 168 l0 1"/>
+      </g>
+      <g class="expr-eyes" data-expr="worried" style="display:none">
+        <path class="thin" fill="none" d="M222 196 l50 18 M378 196 l-50 18"/>
+        <ellipse class="plum" cx="248" cy="252" rx="15" ry="20"/>
+        <ellipse class="plum" cx="352" cy="252" rx="15" ry="20"/>
+        <circle fill="#fff" cx="253" cy="244" r="5"/><circle fill="#fff" cx="357" cy="244" r="5"/>
+        <path class="thin" fill="#8FD8FF" d="M420 196 q16 24 0 36 q-16-12 0-36z"/>
+      </g>
+
+      <!-- ===== mouths A-H + X (Rhubarb / Preston Blair), centre ~(300,330) ===== -->
+      <!-- A: closed, lips pressed (M/B/P) -->
+      <g class="mouth" id="mouth-A" style="display:none">
+        <path class="thin" fill="none" d="M262 334 q38 10 76 0"/>
+      </g>
+      <!-- B: slightly open, teeth together (most consonants) -->
+      <g class="mouth" id="mouth-B" style="display:none">
+        <rect class="thin teeth" x="258" y="318" width="84" height="30" rx="15"/>
+        <path class="thin" fill="none" d="M258 333 h84 M279 320 v26 M300 320 v26 M321 320 v26"/>
+      </g>
+      <!-- C: open vowel (eh) -->
+      <g class="mouth" id="mouth-C" style="display:none">
+        <ellipse class="thin mouth-in" cx="300" cy="336" rx="42" ry="30"/>
+        <path class="teeth" d="M262 322 q38-14 76 0 l-4 14 q-34-10-68 0z"/>
+        <ellipse class="tongue" cx="300" cy="354" rx="24" ry="11"/>
+      </g>
+      <!-- D: wide open (ah) -->
+      <g class="mouth" id="mouth-D" style="display:none">
+        <ellipse class="thin mouth-in" cx="300" cy="340" rx="46" ry="44"/>
+        <path class="teeth" d="M258 318 q42-18 84 0 l-5 16 q-37-12-74 0z"/>
+        <ellipse class="tongue" cx="300" cy="368" rx="28" ry="14"/>
+      </g>
+      <!-- E: rounded (oh) -->
+      <g class="mouth" id="mouth-E" style="display:none">
+        <ellipse class="thin mouth-in" cx="300" cy="338" rx="27" ry="34"/>
+        <ellipse class="tongue" cx="300" cy="358" rx="15" ry="9"/>
+      </g>
+      <!-- F: pursed (oo/w) -->
+      <g class="mouth" id="mouth-F" style="display:none">
+        <circle class="thin mouth-in" cx="300" cy="336" r="16"/>
+        <path class="thin" fill="none" d="M272 322 q10 6 14 14 M328 322 q-10 6-14 14"/>
+      </g>
+      <!-- G: upper teeth on lower lip (f/v) -->
+      <g class="mouth" id="mouth-G" style="display:none">
+        <path class="thin teeth" d="M260 318 h80 v20 q-40 12-80 0z"/>
+        <path class="thin" fill="none" d="M280 320 v16 M300 320 v18 M320 320 v16"/>
+        <path class="thin" fill="none" d="M262 348 q38 14 76 0"/>
+      </g>
+      <!-- H: open, tongue up (l) -->
+      <g class="mouth" id="mouth-H">
+        <ellipse class="thin mouth-in" cx="300" cy="338" rx="40" ry="32"/>
+        <path class="thin tongue" d="M282 352 q-2-30 18-34 q20 4 18 34 q-18 10-36 0z"/>
+      </g>
+      <!-- X: idle / rest, gentle smile -->
+      <g class="mouth" id="mouth-X" style="display:none">
+        <path class="thin" fill="none" d="M264 326 q36 26 72 0"/>
+      </g>
+    </g>
+  </g>
+</g>
+<text x="750" y="1137" font-family="sans-serif" font-size="26" font-weight="bold" fill="#2E2240" text-anchor="middle">mouth H</text>
+<g transform="translate(915,775) scale(0.45)">
+  <!--
+    TOKI — original mascot for this studio (designed 2026-12-15 for this project).
+    A squarish mint-green robot with a cream face screen, coral antenna bulb and
+    a mustard scarf. Not based on any existing channel's character or palette.
+    Rig contract (see MASCOT.md):
+      #arm-left / #arm-right  rotate around shoulder (transform-origin set inline)
+      #head-group             bob / tilt
+      .expr-eyes[data-expr]   one visible at a time (neutral|happy|surprised|thinking|worried)
+      .mouth#mouth-A..H,#mouth-X  one visible at a time (Rhubarb cue values)
+    Default state: neutral expression, mouth X (idle).
+  -->
+  <defs>
+    <style>
+      .outline { stroke:#2E2240; stroke-width:10; stroke-linejoin:round; stroke-linecap:round; }
+      .thin    { stroke:#2E2240; stroke-width:7;  stroke-linejoin:round; stroke-linecap:round; }
+      .mint    { fill:#7FD1B9; }
+      .mint-d  { fill:#57B79B; }
+      .cream   { fill:#FFF6E9; }
+      .coral   { fill:#FF6B5E; }
+      .mustard { fill:#FFC24B; }
+      .plum    { fill:#2E2240; }
+      .mouth-in{ fill:#5B2A3C; }
+      .tongue  { fill:#FF8FA3; }
+      .teeth   { fill:#FFFFFF; }
+    </style>
+  </defs>
+
+  <g id="mascot-root">
+    <!-- feet -->
+    <g id="feet">
+      <path class="outline coral" d="M208 640 h70 a18 18 0 0 1 18 18 v14 h-106 v-14 a18 18 0 0 1 18-18z"/>
+      <path class="outline coral" d="M322 640 h70 a18 18 0 0 1 18 18 v14 h-106 v-14 a18 18 0 0 1 18-18z"/>
+      <rect class="outline mint-d" x="238" y="585" width="34" height="62" rx="14"/>
+      <rect class="outline mint-d" x="330" y="585" width="34" height="62" rx="14"/>
+    </g>
+
+    <!-- arms (behind torso at shoulder, hands in front visually via layering) -->
+    <g id="arm-left" style="transform-origin:172px 470px">
+      <path class="outline mint" d="M172 455 q-78 18 -88 96 q-3 26 22 30 q24 4 32-22 q12-44 52-62z"/>
+      <circle class="outline cream" cx="112" cy="578" r="30"/>
+    </g>
+    <g id="arm-right" style="transform-origin:428px 470px">
+      <path class="outline mint" d="M428 455 q78 18 88 96 q3 26 -22 30 q-24 4 -32-22 q-12-44 -52-62z"/>
+      <circle class="outline cream" cx="488" cy="578" r="30"/>
+    </g>
+
+    <!-- torso -->
+    <g id="torso">
+      <rect class="outline mint" x="165" y="420" width="270" height="185" rx="58"/>
+      <rect class="outline cream" x="225" y="478" width="150" height="92" rx="26"/>
+      <circle class="thin mustard" cx="262" cy="512" r="13"/>
+      <circle class="thin coral"   cx="300" cy="512" r="13"/>
+      <circle class="thin mint-d"  cx="338" cy="512" r="13"/>
+      <path class="thin" fill="none" d="M252 545 h96"/>
+    </g>
+
+    <!-- scarf -->
+    <g id="scarf">
+      <path class="outline mustard" d="M185 408 q115 44 230 0 l-6 52 q-109 38 -218 0z"/>
+      <path class="outline mustard" d="M392 448 l34 96 q4 16 -14 20 l-34 6 q-16 2 -18-14 l-10-92z"/>
+      <path class="thin" fill="none" d="M368 540 l44-8 M372 556 l42-8"/>
+    </g>
+
+    <!-- head -->
+    <g id="head-group" style="transform-origin:300px 400px">
+      <!-- antenna -->
+      <g id="antenna" style="transform-origin:300px 118px">
+        <path class="outline" fill="none" d="M300 122 q-4-44 26-66"/>
+        <circle class="outline coral" cx="338" cy="48" r="26"/>
+        <circle fill="#FFD9D4" cx="329" cy="39" r="8"/>
+      </g>
+      <!-- ear pods -->
+      <rect class="outline coral" x="98"  y="238" width="44" height="92" rx="20"/>
+      <rect class="outline coral" x="458" y="238" width="44" height="92" rx="20"/>
+      <!-- head shell -->
+      <rect class="outline mint" x="132" y="112" width="336" height="308" rx="86"/>
+      <!-- face screen -->
+      <rect class="outline cream" x="168" y="148" width="264" height="238" rx="64"/>
+      <!-- cheeks -->
+      <ellipse fill="#FFB3A7" opacity="0.85" cx="212" cy="318" rx="24" ry="14"/>
+      <ellipse fill="#FFB3A7" opacity="0.85" cx="388" cy="318" rx="24" ry="14"/>
+
+      <!-- ===== expressions: brows + eyes, one group visible ===== -->
+      <g class="expr-eyes" data-expr="neutral">
+        <path class="thin" fill="none" d="M222 208 q26-12 52 0 M326 208 q26-12 52 0"/>
+        <ellipse class="plum" cx="248" cy="248" rx="17" ry="24"/>
+        <ellipse class="plum" cx="352" cy="248" rx="17" ry="24"/>
+        <circle fill="#fff" cx="254" cy="239" r="6"/><circle fill="#fff" cx="358" cy="239" r="6"/>
+      </g>
+      <g class="expr-eyes" data-expr="happy" style="display:none">
+        <path class="thin" fill="none" d="M222 202 q26-16 52-2 M326 200 q26-14 52 2"/>
+        <path class="outline" fill="none" d="M224 256 q24-30 48 0 M328 256 q24-30 48 0"/>
+      </g>
+      <g class="expr-eyes" data-expr="surprised" style="display:none">
+        <path class="thin" fill="none" d="M220 190 q28-16 56-4 M324 186 q28-12 56 4"/>
+        <circle class="thin cream" cx="248" cy="246" r="27"/>
+        <circle class="thin cream" cx="352" cy="246" r="27"/>
+        <circle class="plum" cx="248" cy="250" r="10"/>
+        <circle class="plum" cx="352" cy="250" r="10"/>
+      </g>
+      <g class="expr-eyes" data-expr="thinking" style="display:none">
+        <path class="thin" fill="none" d="M222 214 l52-10 M326 200 q26-12 52 0"/>
+        <ellipse class="plum" cx="262" cy="242" rx="15" ry="21"/>
+        <ellipse class="plum" cx="366" cy="242" rx="15" ry="21"/>
+        <circle fill="#fff" cx="267" cy="234" r="5"/><circle fill="#fff" cx="371" cy="234" r="5"/>
+        <circle class="thin mustard" cx="428" cy="150" r="17"/>
+        <path class="thin" fill="none" d="M422 144 q6-9 12-2 q5 6-4 10 l0 6 M430 168 l0 1"/>
+      </g>
+      <g class="expr-eyes" data-expr="worried" style="display:none">
+        <path class="thin" fill="none" d="M222 196 l50 18 M378 196 l-50 18"/>
+        <ellipse class="plum" cx="248" cy="252" rx="15" ry="20"/>
+        <ellipse class="plum" cx="352" cy="252" rx="15" ry="20"/>
+        <circle fill="#fff" cx="253" cy="244" r="5"/><circle fill="#fff" cx="357" cy="244" r="5"/>
+        <path class="thin" fill="#8FD8FF" d="M420 196 q16 24 0 36 q-16-12 0-36z"/>
+      </g>
+
+      <!-- ===== mouths A-H + X (Rhubarb / Preston Blair), centre ~(300,330) ===== -->
+      <!-- A: closed, lips pressed (M/B/P) -->
+      <g class="mouth" id="mouth-A" style="display:none">
+        <path class="thin" fill="none" d="M262 334 q38 10 76 0"/>
+      </g>
+      <!-- B: slightly open, teeth together (most consonants) -->
+      <g class="mouth" id="mouth-B" style="display:none">
+        <rect class="thin teeth" x="258" y="318" width="84" height="30" rx="15"/>
+        <path class="thin" fill="none" d="M258 333 h84 M279 320 v26 M300 320 v26 M321 320 v26"/>
+      </g>
+      <!-- C: open vowel (eh) -->
+      <g class="mouth" id="mouth-C" style="display:none">
+        <ellipse class="thin mouth-in" cx="300" cy="336" rx="42" ry="30"/>
+        <path class="teeth" d="M262 322 q38-14 76 0 l-4 14 q-34-10-68 0z"/>
+        <ellipse class="tongue" cx="300" cy="354" rx="24" ry="11"/>
+      </g>
+      <!-- D: wide open (ah) -->
+      <g class="mouth" id="mouth-D" style="display:none">
+        <ellipse class="thin mouth-in" cx="300" cy="340" rx="46" ry="44"/>
+        <path class="teeth" d="M258 318 q42-18 84 0 l-5 16 q-37-12-74 0z"/>
+        <ellipse class="tongue" cx="300" cy="368" rx="28" ry="14"/>
+      </g>
+      <!-- E: rounded (oh) -->
+      <g class="mouth" id="mouth-E" style="display:none">
+        <ellipse class="thin mouth-in" cx="300" cy="338" rx="27" ry="34"/>
+        <ellipse class="tongue" cx="300" cy="358" rx="15" ry="9"/>
+      </g>
+      <!-- F: pursed (oo/w) -->
+      <g class="mouth" id="mouth-F" style="display:none">
+        <circle class="thin mouth-in" cx="300" cy="336" r="16"/>
+        <path class="thin" fill="none" d="M272 322 q10 6 14 14 M328 322 q-10 6-14 14"/>
+      </g>
+      <!-- G: upper teeth on lower lip (f/v) -->
+      <g class="mouth" id="mouth-G" style="display:none">
+        <path class="thin teeth" d="M260 318 h80 v20 q-40 12-80 0z"/>
+        <path class="thin" fill="none" d="M280 320 v16 M300 320 v18 M320 320 v16"/>
+        <path class="thin" fill="none" d="M262 348 q38 14 76 0"/>
+      </g>
+      <!-- H: open, tongue up (l) -->
+      <g class="mouth" id="mouth-H" style="display:none">
+        <ellipse class="thin mouth-in" cx="300" cy="338" rx="40" ry="32"/>
+        <path class="thin tongue" d="M282 352 q-2-30 18-34 q20 4 18 34 q-18 10-36 0z"/>
+      </g>
+      <!-- X: idle / rest, gentle smile -->
+      <g class="mouth" id="mouth-X">
+        <path class="thin" fill="none" d="M264 326 q36 26 72 0"/>
+      </g>
+    </g>
+  </g>
+</g>
+<text x="1050" y="1137" font-family="sans-serif" font-size="26" font-weight="bold" fill="#2E2240" text-anchor="middle">mouth X</text>
+</svg>

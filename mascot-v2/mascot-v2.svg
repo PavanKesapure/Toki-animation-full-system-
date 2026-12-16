@@ -1,0 +1,295 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 780" role="img" aria-label="Toki v2, original mascot robot">
+  <!-- TOKI v2 (2026-12-15) — artist-quality pass on the original v1 design.
+       Same character identity (mint robot, cream face screen, coral pods/antenna,
+       mustard scarf), redrawn with: tapered organic shapes (no plain rects),
+       varied line weight (outer 11 / inner 6 / detail 4), cel shading on the
+       shadow side, rim light on the lit side, gradient glass face screen with
+       reflection, detailed eyes (sclera, radial iris, pupil, twin highlights,
+       upper lid + lashes + crease), hands with thumb+fingers, shoe soles,
+       scarf folds. Rig ids kept compatible with v1 + new #leg-left/#leg-right,
+       #scarf-tail, #ground-shadow, .eye-ball (blink), .iris (gaze). -->
+  <defs>
+    <linearGradient id="tk-mint" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9BE3CC"/><stop offset=".55" stop-color="#7FD1B9"/>
+      <stop offset="1" stop-color="#57B79B"/>
+    </linearGradient>
+    <linearGradient id="tk-mint-d" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6CC7AB"/><stop offset="1" stop-color="#3E9A7E"/>
+    </linearGradient>
+    <linearGradient id="tk-screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFDF6"/><stop offset=".7" stop-color="#FFF6E9"/>
+      <stop offset="1" stop-color="#FFE9CF"/>
+    </linearGradient>
+    <linearGradient id="tk-coral" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF8A7A"/><stop offset="1" stop-color="#F04E3E"/>
+    </linearGradient>
+    <linearGradient id="tk-mustard" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFD06B"/><stop offset="1" stop-color="#F5A623"/>
+    </linearGradient>
+    <radialGradient id="tk-iris" cx=".42" cy=".38" r=".75">
+      <stop offset="0" stop-color="#FFC46B"/><stop offset=".45" stop-color="#E8912D"/>
+      <stop offset=".85" stop-color="#9C5510"/><stop offset="1" stop-color="#6E3A08"/>
+    </radialGradient>
+    <radialGradient id="tk-blush" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#FF9D8A" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#FF9D8A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="tk-bulb" cx=".38" cy=".34" r=".8">
+      <stop offset="0" stop-color="#FFD9D4"/><stop offset=".4" stop-color="#FF8A7A"/>
+      <stop offset="1" stop-color="#E83E2E"/>
+    </radialGradient>
+    <style>
+      .ol  { stroke:#2E2240; stroke-width:11; stroke-linejoin:round; stroke-linecap:round; }
+      .ol6 { stroke:#2E2240; stroke-width:6.5; stroke-linejoin:round; stroke-linecap:round; }
+      .ol4 { stroke:#2E2240; stroke-width:4; stroke-linejoin:round; stroke-linecap:round; }
+      .shade { fill:#2E2240; opacity:.14; }
+      .rim { fill:none; stroke:#D8FFF2; stroke-width:7; stroke-linecap:round; opacity:.85; }
+      .mouth-in{ fill:#5B2A3C; } .tongue{ fill:#FF8FA3; } .teeth{ fill:#FFFFFF; }
+      .sclera{ fill:#FFFFFF; }
+    </style>
+  </defs>
+
+  <!-- grounding shadow (separate so it can squash with jumps) -->
+  <ellipse id="ground-shadow" cx="320" cy="742" rx="178" ry="27" fill="#2E2240" opacity=".22"/>
+
+  <g id="mascot-root">
+    <!-- legs + shoes -->
+    <g id="leg-left" style="transform-origin:272px 600px">
+      <path class="ol" fill="url(#tk-mint-d)" d="M248 592 q-4 52 2 86 l46 0 q6-44 2-86 q-25-10-50 0z"/>
+      <path class="shade" d="M282 596 q6 40 2 82 l12 0 q6-44 2-86 q-8-3-16 4z"/>
+      <path class="ol" fill="url(#tk-coral)" d="M228 676 q44-14 84-4 q26 6 24 30 q-2 20-28 20 l-72 0 q-24 0-24-22 q0-18 16-24z"/>
+      <path class="ol6" fill="#FFF6E9" d="M212 706 q62 12 124 0 l0 12 q-62 12-124 0z"/>
+      <path class="rim" d="M232 684 q30-8 58-4"/>
+    </g>
+    <g id="leg-right" style="transform-origin:368px 600px">
+      <path class="ol" fill="url(#tk-mint-d)" d="M342 592 q-4 52 2 86 l46 0 q6-44 2-86 q-25-10-50 0z"/>
+      <path class="shade" d="M376 596 q6 40 2 82 l12 0 q6-44 2-86 q-8-3-16 4z"/>
+      <path class="ol" fill="url(#tk-coral)" d="M322 676 q44-14 84-4 q26 6 24 30 q-2 20-28 20 l-72 0 q-24 0-24-22 q0-18 16-24z"/>
+      <path class="ol6" fill="#FFF6E9" d="M306 706 q62 12 124 0 l0 12 q-62 12-124 0z"/>
+      <path class="rim" d="M326 684 q30-8 58-4"/>
+    </g>
+
+    <!-- arms: tapered, elbow bend, mitten hand with thumb + finger grooves -->
+    <g id="arm-left" style="transform-origin:196px 478px">
+      <path class="ol" fill="url(#tk-mint)" d="M210 448 q-66 10-96 66 q-26 50-14 96 q6 24 34 22 q26-2 34-28 q14-52 58-76 q22-12 20-44 q-2-36-36-36z"/>
+      <path class="shade" d="M196 470 q-52 22-70 74 q-12 38-6 66 q14 4 22-16 q16-58 62-92 q10-22-8-32z"/>
+      <path class="rim" d="M196 458 q-54 16-80 62"/>
+      <g id="hand-left">
+        <path class="ol" fill="#FFF6E9" d="M96 588 q-30 6-34 36 q-4 34 26 44 q34 12 58-8 q20-18 12-44 q-6-20-28-26 l6-18 q4-16-12-20 q-16-4-22 12z"/>
+        <path class="ol4" fill="none" d="M84 626 q16 8 34 4 M88 648 q16 8 32 2"/>
+        <path class="shade" d="M128 596 q24 12 24 34 q0 24-22 36 q16-34-2-70z"/>
+      </g>
+    </g>
+    <g id="arm-right" style="transform-origin:444px 478px">
+      <path class="ol" fill="url(#tk-mint)" d="M430 448 q66 10 96 66 q26 50 14 96 q-6 24-34 22 q-26-2-34-28 q-14-52-58-76 q-22-12-20-44 q2-36 36-36z"/>
+      <path class="shade" d="M506 632 q26-2 34-28 q14-52 58-76" opacity="0"/>
+      <path class="shade" d="M470 540 q34 26 44 70 q14 6 24-8 q8-46-22-84 q-26 2-46 22z"/>
+      <path class="rim" d="M444 458 q54 16 80 62"/>
+      <g id="hand-right">
+        <path class="ol" fill="#FFF6E9" d="M544 588 q30 6 34 36 q4 34-26 44 q-34 12-58-8 q-20-18-12-44 q6-20 28-26 l-6-18 q-4-16 12-20 q16-4 22 12z"/>
+        <path class="ol4" fill="none" d="M556 626 q-16 8-34 4 M552 648 q-16 8-32 2"/>
+        <path class="shade" d="M512 596 q-24 12-24 34 q0 24 22 36 q-16-34 2-70z"/>
+      </g>
+    </g>
+
+    <!-- torso: tapered belly shape, chest glass panel, glowing buttons -->
+    <g id="torso">
+      <path class="ol" fill="url(#tk-mint)" d="M196 436 q124-34 248 0 q26 78 10 150 q-8 40-52 46 q-82 12-164 0 q-44-6-52-46 q-16-72 10-150z"/>
+      <path class="shade" d="M402 424 q44 10 52 60 q12 66-4 116 q-10 28-48 34 q26-104 0-210z"/>
+      <path class="rim" d="M206 448 q-18 66-8 128"/>
+      <path class="ol6" fill="url(#tk-screen)" d="M244 492 q76-14 152 0 q10 44 2 82 q-78 16-156 0 q-8-38 2-82z"/>
+      <path fill="#FFFFFF" opacity=".55" d="M262 496 l44-6-30 84-26-4z"/>
+      <circle class="ol6" fill="url(#tk-mustard)" cx="278" cy="528" r="15"/>
+      <circle class="ol6" fill="url(#tk-coral)" cx="320" cy="522" r="15"/>
+      <circle class="ol6" fill="url(#tk-mint-d)" cx="362" cy="528" r="15"/>
+      <circle fill="#FFF" cx="273" cy="522" r="4.5"/><circle fill="#FFF" cx="315" cy="516" r="4.5"/>
+      <circle fill="#FFF" cx="357" cy="522" r="4.5"/>
+      <path class="ol4" fill="none" d="M272 560 q48 12 96 0"/>
+      <!-- belly seam + rivets -->
+      <path class="ol4" fill="none" opacity=".5" d="M210 612 q110 22 220 0"/>
+      <circle fill="#2E2240" opacity=".45" cx="222" cy="470" r="5"/>
+      <circle fill="#2E2240" opacity=".45" cx="418" cy="470" r="5"/>
+    </g>
+
+    <!-- scarf: wrap with folds + flowing tail (secondary motion) -->
+    <g id="scarf">
+      <g id="scarf-tail" style="transform-origin:428px 452px">
+        <path class="ol" fill="url(#tk-mustard)" d="M404 446 q52 8 66 52 q14 48-6 92 q-6 14-24 12 l-34-4 q-16-2-14-20 l6-104 q2-24 6-28z"/>
+        <path class="shade" d="M446 470 q22 44 12 104 l-20-2 q16-52 8-102z"/>
+        <path class="ol4" fill="none" d="M402 566 l58 6 M400 586 l56 6 M404 604 l6 22 M428 608 l4 22 M452 606 l2 20"/>
+      </g>
+      <path class="ol" fill="url(#tk-mustard)" d="M192 408 q128 46 256 0 q8 30-4 56 q-124 40-248 0 q-12-26-4-56z"/>
+      <path class="shade" d="M380 428 q40-6 64-20 q8 30-4 56 q-30 10-62 14 q10-26 2-50z"/>
+      <path class="ol4" fill="none" opacity=".55" d="M232 424 q6 22 2 42 M300 436 q4 20 0 40 M368 424 q-4 22 0 42"/>
+      <path class="rim" d="M204 416 q60 22 122 24"/>
+    </g>
+
+    <!-- head -->
+    <g id="head-group" style="transform-origin:320px 420px">
+      <g id="antenna" style="transform-origin:320px 118px">
+        <path class="ol" fill="none" d="M320 122 q-6-52 34-78"/>
+        <circle id="antenna-glow" cx="366" cy="38" r="44" fill="#FF8A7A" opacity=".28"/>
+        <circle class="ol" fill="url(#tk-bulb)" cx="366" cy="38" r="27"/>
+        <ellipse fill="#FFFFFF" opacity=".9" cx="355" cy="27" rx="9" ry="6" transform="rotate(-30 355 27)"/>
+      </g>
+      <!-- ear pods with inner detail -->
+      <g id="pod-left">
+        <path class="ol" fill="url(#tk-coral)" d="M142 238 q-34 4-36 44 l0 44 q2 40 36 44 q22 2 26-22 l0-88 q-4-24-26-22z"/>
+        <path class="ol6" fill="#C93A2C" d="M128 272 q-12 34 0 66 q14 6 20-10 l0-46 q-6-16-20-10z"/>
+        <path class="rim" d="M120 256 q-8 44 0 88"/>
+      </g>
+      <g id="pod-right">
+        <path class="ol" fill="url(#tk-coral)" d="M498 238 q34 4 36 44 l0 44 q-2 40-36 44 q-22 2-26-22 l0-88 q4-24 26-22z"/>
+        <path class="ol6" fill="#C93A2C" d="M512 272 q12 34 0 66 q-14 6-20-10 l0-46 q6-16 20-10z"/>
+      </g>
+      <!-- head shell: organic rounded trapezoid -->
+      <path class="ol" fill="url(#tk-mint)" d="M320 104 q150-6 168 92 q14 78 4 160 q-8 72-72 84 q-100 16-200 0 q-64-12-72-84 q-10-82 4-160 q18-98 168-92z"/>
+      <path class="shade" d="M430 122 q52 30 58 96 q12 76 2 142 q-8 62-64 78 q34-160 4-316z"/>
+      <path class="rim" d="M186 150 q-26 40-30 104"/>
+      <path fill="#FFFFFF" opacity=".5" d="M210 128 q70-16 140-10 q-66 8-128 26z"/>
+      <!-- face screen: glass with reflection + inner bottom shade -->
+      <path class="ol" fill="url(#tk-screen)" d="M320 146 q118-4 132 74 q10 62 2 118 q-6 54-58 64 q-76 12-152 0 q-52-10-58-64 q-8-56 2-118 q14-78 132-74z"/>
+      <path fill="#FFFFFF" opacity=".5" d="M216 168 q44-14 92-14 l-52 150 q-34-4-52-16z"/>
+      <path class="shade" d="M196 352 q124 34 248 0 q-4 40-48 50 q-76 12-152 0 q-44-10-48-50z"/>
+      <ellipse fill="url(#tk-blush)" cx="222" cy="336" rx="36" ry="20"/>
+      <ellipse fill="url(#tk-blush)" cx="418" cy="336" rx="36" ry="20"/>
+      <!-- tiny nose bridge hint -->
+      <path class="ol4" fill="none" opacity=".45" d="M316 312 q6 8 12 0"/>
+
+      <!-- ===== expressions: detailed eyes ===== -->
+      <g class="expr-eyes" data-expr="neutral">
+        <path fill="#2E2240" d="M206 214 q44-20 88-6 q6 2 4 8 q-2 6-10 5 q-40-10-76 4 q-8 3-10-3 q-2-6 4-8z"/>
+        <path fill="#2E2240" d="M346 208 q44-14 88 6 q6 2 4 8 q-2 6-10 3 q-36-14-76-4 q-8 1-10-5 q-2-6 4-8z"/>
+        <g class="eye-ball" style="transform-origin:250px 266px">
+          <path class="ol6 sclera" d="M204 268 q14-34 48-36 q36 0 46 34 q-12 30-48 32 q-34-2-46-30z"/>
+          <g class="iris">
+            <circle cx="252" cy="266" r="25" fill="url(#tk-iris)"/>
+            <path stroke="#6E3A08" stroke-width="2.4" opacity=".65" d="M252 244 v10 M236 250 l6 8 M268 250 l-6 8 M232 266 h10 M262 266 h10 M238 282 l7-7 M266 282 l-7-7"/>
+            <circle cx="252" cy="266" r="11.5" fill="#241633"/>
+            <circle cx="243" cy="256" r="6.5" fill="#FFF"/><circle cx="261" cy="276" r="3.2" fill="#FFF" opacity=".9"/>
+          </g>
+          <path fill="none" stroke="#2E2240" stroke-width="8" stroke-linecap="round" d="M206 264 q16-32 48-34 q32 0 44 32"/>
+          <path class="ol4" fill="none" d="M212 244 l-12-10 M228 234 l-7-13"/>
+          <path class="ol4" fill="none" opacity=".5" d="M216 292 q34 14 68 0 M214 222 q38-16 76-2"/>
+        </g>
+        <g class="eye-ball" style="transform-origin:390px 266px">
+          <path class="ol6 sclera" d="M342 268 q14-34 48-36 q36 0 46 34 q-12 30-48 32 q-34-2-46-30z"/>
+          <g class="iris">
+            <circle cx="392" cy="266" r="25" fill="url(#tk-iris)"/>
+            <path stroke="#6E3A08" stroke-width="2.4" opacity=".65" d="M392 244 v10 M376 250 l6 8 M408 250 l-6 8 M372 266 h10 M402 266 h10 M378 282 l7-7 M406 282 l-7-7"/>
+            <circle cx="392" cy="266" r="11.5" fill="#241633"/>
+            <circle cx="383" cy="256" r="6.5" fill="#FFF"/><circle cx="401" cy="276" r="3.2" fill="#FFF" opacity=".9"/>
+          </g>
+          <path fill="none" stroke="#2E2240" stroke-width="8" stroke-linecap="round" d="M344 264 q16-32 48-34 q32 0 44 32"/>
+          <path class="ol4" fill="none" d="M428 244 l12-10 M412 234 l7-13"/>
+          <path class="ol4" fill="none" opacity=".5" d="M354 292 q34 14 68 0 M350 222 q38-16 76-2"/>
+        </g>
+      </g>
+
+      <g class="expr-eyes" data-expr="happy" style="display:none">
+        <path fill="#2E2240" d="M206 208 q44-22 88-8 q6 2 4 8 q-2 6-10 5 q-40-10-76 6 q-8 3-10-3 q-2-6 4-8z"/>
+        <path fill="#2E2240" d="M346 200 q44-14 88 8 q6 2 4 8 q-2 6-10 3 q-36-16-76-6 q-8 1-10-5 q-2-6 4-8z"/>
+        <path fill="none" stroke="#2E2240" stroke-width="10" stroke-linecap="round" d="M208 276 q42-44 84 0"/>
+        <path fill="none" stroke="#2E2240" stroke-width="10" stroke-linecap="round" d="M348 276 q42-44 84 0"/>
+        <path class="ol4" fill="none" d="M212 262 l-12-8 M428 262 l12-8"/>
+        <path class="ol4" fill="none" opacity=".5" d="M220 296 q30 12 60 0 M360 296 q30 12 60 0"/>
+      </g>
+
+      <g class="expr-eyes" data-expr="surprised" style="display:none">
+        <path fill="#2E2240" d="M204 196 q46-24 92-10 q6 2 4 9 q-2 6-11 4 q-42-10-79 8 q-8 3-10-3 q-2-6 4-8z"/>
+        <path fill="#2E2240" d="M344 186 q46-14 92 10 q6 2 4 8 q-2 6-10 3 q-37-18-79-8 q-9 2-11-4 q-2-7 4-9z"/>
+        <g class="eye-ball" style="transform-origin:250px 264px">
+          <ellipse class="ol6 sclera" cx="250" cy="264" rx="42" ry="40"/>
+          <g class="iris"><circle cx="250" cy="268" r="17" fill="url(#tk-iris)"/>
+            <circle cx="250" cy="268" r="8" fill="#241633"/>
+            <circle cx="244" cy="260" r="4.5" fill="#FFF"/></g>
+          <path fill="none" stroke="#2E2240" stroke-width="7" stroke-linecap="round" d="M212 244 q38-26 76 0"/>
+        </g>
+        <g class="eye-ball" style="transform-origin:390px 264px">
+          <ellipse class="ol6 sclera" cx="390" cy="264" rx="42" ry="40"/>
+          <g class="iris"><circle cx="390" cy="268" r="17" fill="url(#tk-iris)"/>
+            <circle cx="390" cy="268" r="8" fill="#241633"/>
+            <circle cx="384" cy="260" r="4.5" fill="#FFF"/></g>
+          <path fill="none" stroke="#2E2240" stroke-width="7" stroke-linecap="round" d="M352 244 q38-26 76 0"/>
+        </g>
+      </g>
+
+      <g class="expr-eyes" data-expr="thinking" style="display:none">
+        <path fill="#2E2240" d="M206 226 l84-16 q7-1 8 6 q1 7-7 8 l-80 14 q-8 1-9-5 q-1-6 4-7z"/>
+        <path fill="#2E2240" d="M346 206 q44-14 88 6 q6 2 4 8 q-2 6-10 3 q-36-14-76-4 q-8 1-10-5 q-2-6 4-8z"/>
+        <g class="eye-ball" style="transform-origin:250px 266px">
+          <path class="ol6 sclera" d="M204 268 q14-34 48-36 q36 0 46 34 q-12 30-48 32 q-34-2-46-30z"/>
+          <g class="iris"><circle cx="266" cy="254" r="23" fill="url(#tk-iris)"/>
+            <circle cx="266" cy="254" r="10.5" fill="#241633"/>
+            <circle cx="258" cy="245" r="6" fill="#FFF"/></g>
+          <path fill="none" stroke="#2E2240" stroke-width="8" stroke-linecap="round" d="M206 264 q16-32 48-34 q32 0 44 32"/>
+        </g>
+        <g class="eye-ball" style="transform-origin:390px 266px">
+          <path class="ol6 sclera" d="M342 268 q14-34 48-36 q36 0 46 34 q-12 30-48 32 q-34-2-46-30z"/>
+          <g class="iris"><circle cx="406" cy="254" r="23" fill="url(#tk-iris)"/>
+            <circle cx="406" cy="254" r="10.5" fill="#241633"/>
+            <circle cx="398" cy="245" r="6" fill="#FFF"/></g>
+          <path fill="none" stroke="#2E2240" stroke-width="8" stroke-linecap="round" d="M344 264 q16-32 48-34 q32 0 44 32"/>
+        </g>
+        <circle class="ol6" fill="url(#tk-mustard)" cx="452" cy="150" r="20"/>
+        <path class="ol6" fill="none" d="M445 143 q7-10 14-2 q6 7-5 11 l0 7 M452 170 l0 1"/>
+      </g>
+
+      <g class="expr-eyes" data-expr="worried" style="display:none">
+        <path fill="#2E2240" d="M208 200 l82 26 q7 3 4 9 q-3 7-11 4 l-78-26 q-8-3-6-9 q2-6 9-4z"/>
+        <path fill="#2E2240" d="M432 200 l-82 26 q-7 3-4 9 q3 7 11 4 l78-26 q8-3 6-9 q-2-6-9-4z"/>
+        <g class="eye-ball" style="transform-origin:250px 272px">
+          <path class="ol6 sclera" d="M208 274 q12-30 44-32 q32 0 42 30 q-10 26-44 28 q-32-2-42-26z"/>
+          <g class="iris"><circle cx="250" cy="278" r="21" fill="url(#tk-iris)"/>
+            <circle cx="250" cy="278" r="10" fill="#241633"/>
+            <circle cx="243" cy="270" r="5.5" fill="#FFF"/></g>
+          <path fill="none" stroke="#2E2240" stroke-width="8" stroke-linecap="round" d="M210 270 q14-28 44-30 q28 0 40 28"/>
+        </g>
+        <g class="eye-ball" style="transform-origin:390px 272px">
+          <path class="ol6 sclera" d="M346 274 q12-30 44-32 q32 0 42 30 q-10 26-44 28 q-32-2-42-26z"/>
+          <g class="iris"><circle cx="390" cy="278" r="21" fill="url(#tk-iris)"/>
+            <circle cx="390" cy="278" r="10" fill="#241633"/>
+            <circle cx="383" cy="270" r="5.5" fill="#FFF"/></g>
+          <path fill="none" stroke="#2E2240" stroke-width="8" stroke-linecap="round" d="M348 270 q14-28 44-30 q28 0 40 28"/>
+        </g>
+        <path class="ol6" fill="#8FD8FF" d="M448 196 q20 30 0 46 q-20-16 0-46z"/>
+        <ellipse fill="#FFF" opacity=".8" cx="442" cy="222" rx="4" ry="7"/>
+      </g>
+
+      <!-- mouths A-H + X, centre ~(320,362) -->
+      <g class="mouth" id="mouth-A" style="display:none"><path class="ol6" fill="none" d="M280 366 q40 10 80 0"/></g>
+      <g class="mouth" id="mouth-B" style="display:none">
+        <rect class="ol6 teeth" x="276" y="348" width="88" height="32" rx="16"/>
+        <path class="ol4" fill="none" d="M276 364 h88 M298 350 v28 M320 350 v28 M342 350 v28"/>
+      </g>
+      <g class="mouth" id="mouth-C" style="display:none">
+        <ellipse class="ol6 mouth-in" cx="320" cy="368" rx="44" ry="32"/>
+        <path class="teeth" d="M280 352 q40-14 80 0 l-4 15 q-36-11-72 0z"/>
+        <ellipse class="tongue" cx="320" cy="388" rx="25" ry="11"/>
+      </g>
+      <g class="mouth" id="mouth-D" style="display:none">
+        <ellipse class="ol6 mouth-in" cx="320" cy="372" rx="48" ry="46"/>
+        <path class="teeth" d="M276 348 q44-18 88 0 l-5 17 q-39-13-78 0z"/>
+        <ellipse class="tongue" cx="320" cy="402" rx="29" ry="14"/>
+      </g>
+      <g class="mouth" id="mouth-E" style="display:none">
+        <ellipse class="ol6 mouth-in" cx="320" cy="370" rx="28" ry="36"/>
+        <ellipse class="tongue" cx="320" cy="392" rx="16" ry="9"/>
+      </g>
+      <g class="mouth" id="mouth-F" style="display:none">
+        <circle class="ol6 mouth-in" cx="320" cy="368" r="17"/>
+        <path class="ol4" fill="none" d="M290 354 q11 6 15 15 M350 354 q-11 6-15 15"/>
+      </g>
+      <g class="mouth" id="mouth-G" style="display:none">
+        <path class="ol6 teeth" d="M278 348 h84 v22 q-42 13-84 0z"/>
+        <path class="ol4" fill="none" d="M299 350 v17 M320 350 v19 M341 350 v17"/>
+        <path class="ol6" fill="none" d="M280 380 q40 15 80 0"/>
+      </g>
+      <g class="mouth" id="mouth-H" style="display:none">
+        <ellipse class="ol6 mouth-in" cx="320" cy="370" rx="42" ry="34"/>
+        <path class="ol6 tongue" d="M301 386 q-2-32 19-36 q21 4 19 36 q-19 11-38 0z"/>
+      </g>
+      <g class="mouth" id="mouth-X"><path class="ol6" fill="none" d="M282 356 q38 28 76 0"/></g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+[Script Info]
+; House style: long-form 16:9 clean captions (fallback burn-in; prefer SRT upload
+; + on-screen key-term labels). Generate real files with tools/make_captions.py.
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,DejaVu Sans,54,&H00FFFFFF,&H0000D7FF,&H00140F24,&H64000000,-1,0,0,0,100,100,0,0,1,4,1,2,120,120,64,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.40,Cap,,0,0,0,,You blink about fifteen thousand times a day.
+Dialogue: 0,0:00:02.40,0:00:04.80,Cap,,0,0,0,,So what if you just... stopped?

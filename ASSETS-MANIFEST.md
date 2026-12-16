@@ -46,8 +46,19 @@ toh video dobara render ho sakta hai — bas time lagega (bina GPU ke
   hamari evaluation reports (`REPORT.md`) repo mein hain.
 - `tools/motionmaxxing/` — evaluate kiya gaya tha, integrate nahi hua
   (approval pending), isliye shamil nahi.
-- `package-lock.json` — `npm install` se dobara ban jata hai; versions
-  package.json mein pinned hain.
+- Render logs (`render.log` waghera), generated `*-dummy.html` compiled
+  pages aur Chrome profile junk (`.tmp/`) — ye system nahi, byproducts hain.
+- Rhubarb bundle ke text hisse (docs/dictionary) bhi nahi daale — poora
+  bundle upar wale download se aata hai.
+
+## Recheck 2026-12-16 — jo bacha tha, ab push ho gaya
+
+Local studio vs repo ka poora recheck karke ye missing text files add ki
+gayin: Three.js r160 `three.module.js` (canonical copy
+`three-kit/vendor/` mein + har episode/demo ke `web/lib/` mein jahan
+importmap use karta hai), mascot SVG sources (`mascot*/​*.svg`),
+captions `.ass` files (templates/examples/episodes), `package-lock.json`,
+`three-kit/vendor/LICENSE-three.quarks`, aur quarks-test files.
 
 ## Summary
 

@@ -1,0 +1,65 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,DejaVu Sans,54,&H00FFFFFF,&H0000D7FF,&H00140F24,&H64000000,-1,0,0,0,100,100,0,0,1,4,1,2,120,120,64,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.50,Cap,,0,0,0,,Tonight, look up. The moon is just
+Dialogue: 0,0:00:02.50,0:00:07.06,Cap,,0,0,0,,gone. No explosion, no crash. For seven
+Dialogue: 0,0:00:07.06,0:00:10.64,Cap,,0,0,0,,nights, it's simply not there. And for
+Dialogue: 0,0:00:10.64,0:00:12.64,Cap,,0,0,0,,about one second, you'd still see it,
+Dialogue: 0,0:00:12.88,0:00:14.80,Cap,,0,0,0,,because its light was already on its
+Dialogue: 0,0:00:14.80,0:00:17.40,Cap,,0,0,0,,way. Night one is the darkest night
+Dialogue: 0,0:00:17.40,0:00:19.54,Cap,,0,0,0,,most of us have ever seen. A
+Dialogue: 0,0:00:19.54,0:00:21.36,Cap,,0,0,0,,full moon only gives us a whisper
+Dialogue: 0,0:00:21.36,0:00:23.06,Cap,,0,0,0,,of light, about a tenth of a
+Dialogue: 0,0:00:23.06,0:00:25.30,Cap,,0,0,0,,luxe, but lose it, and the ground
+Dialogue: 0,0:00:25.30,0:00:28.12,Cap,,0,0,0,,goes almost black. But look up, and
+Dialogue: 0,0:00:28.12,0:00:30.70,Cap,,0,0,0,,the sky does the opposite. Faint stars
+Dialogue: 0,0:00:30.70,0:00:34.24,Cap,,0,0,0,,you'd never normally see suddenly appear, because
+Dialogue: 0,0:00:34.24,0:00:36.24,Cap,,0,0,0,,the weirdest change isn't in the sky.
+Dialogue: 0,0:00:36.84,0:00:39.10,Cap,,0,0,0,,It's in the ocean. The moon's gravity
+Dialogue: 0,0:00:39.10,0:00:42.18,Cap,,0,0,0,,stretches the oceans into two bulges, and
+Dialogue: 0,0:00:42.18,0:00:44.48,Cap,,0,0,0,,Earth spins through them, giving most coasts
+Dialogue: 0,0:00:44.48,0:00:47.02,Cap,,0,0,0,,two high tides a day. So, no
+Dialogue: 0,0:00:47.02,0:00:50.30,Cap,,0,0,0,,moon, no tides, right? Wrong. The sun
+Dialogue: 0,0:00:50.30,0:00:52.80,Cap,,0,0,0,,pulls tides, too. The sun is far
+Dialogue: 0,0:00:52.80,0:00:55.54,Cap,,0,0,0,,bigger, but so much farther away that
+Dialogue: 0,0:00:55.54,0:00:58.06,Cap,,0,0,0,,its tide is only about 46 %
+Dialogue: 0,0:00:58.06,0:00:59.36,Cap,,0,0,0,,of the moons. So, the sun is
+Dialogue: 0,0:00:59.36,0:00:59.36,Cap,,0,0,0,,far bigger, but so much farther away
+Dialogue: 0,0:00:59.36,0:00:59.36,Cap,,0,0,0,,that its tide is only about 46
+Dialogue: 0,0:00:59.36,0:00:59.90,Cap,,0,0,0,,% of the moons. So the biggest
+Dialogue: 0,0:00:59.90,0:01:02.28,Cap,,0,0,0,,tides shrink to roughly a third, and
+Dialogue: 0,0:01:02.28,0:01:04.56,Cap,,0,0,0,,high tide starts following the sun instead
+Dialogue: 0,0:01:04.56,0:01:07.16,Cap,,0,0,0,,of the moon. The shore still breathes
+Dialogue: 0,0:01:07.16,0:01:10.24,Cap,,0,0,0,,just quietly, and everything that times its
+Dialogue: 0,0:01:10.24,0:01:12.38,Cap,,0,0,0,,life by the tide feels the missing
+Dialogue: 0,0:01:12.38,0:01:14.86,Cap,,0,0,0,,rhythm. Corals on the Great Barrier Reef
+Dialogue: 0,0:01:14.86,0:01:18.10,Cap,,0,0,0,,spawn together on moonlit nights, reading moonlight
+Dialogue: 0,0:01:18.10,0:01:20.94,Cap,,0,0,0,,like a calendar, dung beetles steer by
+Dialogue: 0,0:01:20.94,0:01:23.92,Cap,,0,0,0,,moonlight, and baby sea turtles crawl toward
+Dialogue: 0,0:01:23.92,0:01:27.38,Cap,,0,0,0,,the brightest horizon, the moonlit sea. One
+Dialogue: 0,0:01:27.38,0:01:29.28,Cap,,0,0,0,,dark week wouldn't wipe them out, but
+Dialogue: 0,0:01:29.28,0:01:31.94,Cap,,0,0,0,,cues they'd trusted for millions of years
+Dialogue: 0,0:01:31.94,0:01:34.96,Cap,,0,0,0,,would simply not arrive, and our own
+Dialogue: 0,0:01:34.96,0:01:38.20,Cap,,0,0,0,,calendar loses its oldest page. No phases,
+Dialogue: 0,0:01:38.74,0:01:41.16,Cap,,0,0,0,,no crescent to sight, no eclipses that
+Dialogue: 0,0:01:41.16,0:01:43.74,Cap,,0,0,0,,week. But here's what doesn't happen. Earth
+Dialogue: 0,0:01:43.74,0:01:46.20,Cap,,0,0,0,,doesn't flip, and the seasons don't break.
+Dialogue: 0,0:01:46.84,0:01:49.10,Cap,,0,0,0,,The moon does steady our tilt, but
+Dialogue: 0,0:01:49.10,0:01:51.54,Cap,,0,0,0,,over millions of years, not seven days.
+Dialogue: 0,0:01:52.16,0:01:54.38,Cap,,0,0,0,,This week, summer still comes on time.
+Dialogue: 0,0:01:54.90,0:01:57.64,Cap,,0,0,0,,Then, on night eight, it returns, and
+Dialogue: 0,0:01:57.64,0:02:00.20,Cap,,0,0,0,,moonlight, and the old tidal rhythm quietly
+Dialogue: 0,0:02:00.20,0:02:03.20,Cap,,0,0,0,,switch back on. Seven nights was enough
+Dialogue: 0,0:02:03.20,0:02:05.72,Cap,,0,0,0,,to notice its three quiet jobs, our
+Dialogue: 0,0:02:05.72,0:02:08.68,Cap,,0,0,0,,nightlight, our ocean clock, and our sky
+Dialogue: 0,0:02:08.68,0:02:11.76,Cap,,0,0,0,,calendar. So tonight, look up, it's still
+Dialogue: 0,0:02:11.76,0:02:13.14,Cap,,0,0,0,,there, doing all three.

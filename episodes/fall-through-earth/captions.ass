@@ -1,0 +1,91 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,DejaVu Sans,56,&H0000D7FF,&H00FFFFFF,&H00140F24,&H64000000,-1,0,0,0,100,100,0,0,1,5,2,2,140,140,46,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.47,Cap,,0,0,0,,{\k24}Jump {\k18}into {\k20}a {\k16}hole {\k26}through {\k28}Earth,
+Dialogue: 0,0:00:01.58,0:00:03.49,Cap,,0,0,0,,{\k18}and {\k30}thirty {\k28}eight {\k20}minutes {\k74}later, {\k6}you
+Dialogue: 0,0:00:03.34,0:00:04.73,Cap,,0,0,0,,{\k22}pop {\k26}out {\k18}the {\k28}other {\k30}side.
+Dialogue: 0,0:00:05.16,0:00:05.75,Cap,,0,0,0,,{\k16}Not {\k28}America.
+Dialogue: 0,0:00:06.42,0:00:08.61,Cap,,0,0,0,,{\k20}From {\k68}India, {\k26}you {\k10}would {\k34}splash {\k46}into
+Dialogue: 0,0:00:08.46,0:00:10.13,Cap,,0,0,0,,{\k14}the {\k38}empty {\k30}South {\k28}Pacific {\k42}Ocean.
+Dialogue: 0,0:00:10.84,0:00:12.69,Cap,,0,0,0,,{\k10}But {\k10}the {\k62}strangest {\k24}moment {\k28}is {\k36}not
+Dialogue: 0,0:00:12.54,0:00:13.17,Cap,,0,0,0,,{\k20}the {\k28}exit.
+Dialogue: 0,0:00:13.72,0:00:14.95,Cap,,0,0,0,,{\k8}It {\k22}waits {\k32}at {\k14}the {\k32}centre.
+Dialogue: 0,0:00:15.76,0:00:16.71,Cap,,0,0,0,,{\k30}So, {\k16}let {\k12}us {\k22}fall.
+Dialogue: 0,0:00:17.76,0:00:18.89,Cap,,0,0,0,,{\k26}First, {\k40}reality {\k32}bites.
+Dialogue: 0,0:00:19.52,0:00:21.57,Cap,,0,0,0,,{\k4}The {\k38}deepest {\k34}hole {\k40}humans {\k38}ever {\k36}dug
+Dialogue: 0,0:00:21.42,0:00:23.49,Cap,,0,0,0,,{\k40}is {\k18}only {\k48}twelve {\k28}kilometres {\k58}deep.
+Dialogue: 0,0:00:24.02,0:00:26.55,Cap,,0,0,0,,{\k14}That {\k28}is, {\k46}0 {\k84}.19 {\k48}% {\k18}of
+Dialogue: 0,0:00:26.40,0:00:28.95,Cap,,0,0,0,,{\k8}the {\k14}way {\k56}down, {\k22}and {\k40}already {\k100}180
+Dialogue: 0,0:00:28.80,0:00:29.59,Cap,,0,0,0,,{\k64}degrees.
+Dialogue: 0,0:00:30.12,0:00:32.29,Cap,,0,0,0,,{\k60}Deeper {\k28}rock {\k20}would {\k30}melt {\k30}you {\k34}long
+Dialogue: 0,0:00:32.14,0:00:33.95,Cap,,0,0,0,,{\k40}before {\k30}gravity {\k48}finishes {\k26}the {\k22}job.
+Dialogue: 0,0:00:34.48,0:00:36.25,Cap,,0,0,0,,{\k44}So, {\k24}pretend {\k28}we {\k14}have {\k8}a {\k44}perfect
+Dialogue: 0,0:00:36.10,0:00:36.63,Cap,,0,0,0,,{\k38}tunnel.
+Dialogue: 0,0:00:37.02,0:00:39.73,Cap,,0,0,0,,{\k18}No {\k72}air, {\k6}no {\k74}friction, {\k32}and {\k54}completely
+Dialogue: 0,0:00:39.58,0:00:40.35,Cap,,0,0,0,,{\k62}heatproof.
+Dialogue: 0,0:00:40.98,0:00:41.85,Cap,,0,0,0,,{\k34}One {\k20}more {\k18}trap.
+Dialogue: 0,0:00:42.58,0:00:44.57,Cap,,0,0,0,,{\k1}Jump {\k22}from {\k70}India, {\k12}and {\k48}Earth's {\k32}spin
+Dialogue: 0,0:00:44.42,0:00:46.53,Cap,,0,0,0,,{\k52}slams {\k50}you {\k26}into {\k14}the {\k22}tunnel {\k32}wall.
+Dialogue: 0,0:00:47.18,0:00:48.93,Cap,,0,0,0,,{\k8}The {\k20}clean {\k30}ride {\k40}runs {\k34}pole {\k28}to
+Dialogue: 0,0:00:48.78,0:00:50.93,Cap,,0,0,0,,{\k62}pole, {\k22}so {\k30}our {\k28}tunnel {\k28}starts {\k30}at
+Dialogue: 0,0:00:50.78,0:00:51.63,Cap,,0,0,0,,{\k12}the {\k34}North {\k24}Pole.
+Dialogue: 0,0:00:52.22,0:00:52.57,Cap,,0,0,0,,{\k20}Ready?
+Dialogue: 0,0:00:53.24,0:00:53.73,Cap,,0,0,0,,{\k12}Step {\k22}off.
+Dialogue: 0,0:00:54.22,0:00:55.85,Cap,,0,0,0,,{\k20}At {\k32}first, {\k14}you {\k18}fall {\k26}like {\k38}anywhere
+Dialogue: 0,0:00:55.70,0:00:56.25,Cap,,0,0,0,,{\k40}else.
+Dialogue: 0,0:00:56.74,0:00:59.21,Cap,,0,0,0,,{\k1}Faster {\k48}and {\k92}faster, {\k32}nothing {\k22}slowing {\k38}you.
+Dialogue: 0,0:00:59.44,0:01:01.37,Cap,,0,0,0,,{\k30}You {\k34}blast {\k42}past {\k22}the {\k20}crust {\k30}in
+Dialogue: 0,0:01:01.22,0:01:04.03,Cap,,0,0,0,,{\k82}minutes, {\k28}then {\k32}dive {\k42}through {\k24}nearly {\k58}3
+Dialogue: 0,0:01:03.88,0:01:05.61,Cap,,0,0,0,,{\k62},000 {\k28}kilometres {\k48}of {\k20}mantle.
+Dialogue: 0,0:01:06.40,0:01:08.99,Cap,,0,0,0,,{\k38}Mantle {\k22}rock {\k22}is {\k38}mostly {\k100}solid, {\k24}squeezed
+Dialogue: 0,0:01:08.84,0:01:11.25,Cap,,0,0,0,,{\k54}so {\k38}hard {\k16}it {\k36}creeps {\k42}like {\k40}slow
+Dialogue: 0,0:01:11.10,0:01:11.67,Cap,,0,0,0,,{\k42}honey.
+Dialogue: 0,0:01:12.42,0:01:14.99,Cap,,0,0,0,,{\k38}Deeper {\k100}still, {\k1}gravity {\k36}does {\k30}something {\k38}rude.
+Dialogue: 0,0:01:15.64,0:01:17.45,Cap,,0,0,0,,{\k2}It {\k26}pulls {\k60}even {\k34}harder {\k32}than {\k12}on
+Dialogue: 0,0:01:17.30,0:01:17.83,Cap,,0,0,0,,{\k8}the {\k30}surface.
+Dialogue: 0,0:01:18.46,0:01:20.73,Cap,,0,0,0,,{\k30}Dense {\k42}iron {\k36}packed {\k54}beneath {\k16}you {\k34}is
+Dialogue: 0,0:01:20.58,0:01:22.11,Cap,,0,0,0,,{\k48}dragging {\k34}you {\k20}toward {\k18}the {\k18}core.
+Dialogue: 0,0:01:23.02,0:01:24.73,Cap,,0,0,0,,{\k36}Then, {\k20}the {\k18}tunnel {\k38}enters {\k16}the {\k28}outer
+Dialogue: 0,0:01:24.58,0:01:27.07,Cap,,0,0,0,,{\k86}core, {\k10}an {\k38}ocean {\k26}of {\k28}liquid {\k46}iron
+Dialogue: 0,0:01:26.92,0:01:28.21,Cap,,0,0,0,,{\k42}hotter {\k72}than {\k1}lava.
+Dialogue: 0,0:01:28.06,0:01:31.25,Cap,,0,0,0,,{\k96}Past {\k60}20 {\k54},000 {\k30}kilometres {\k32}per {\k32}hour,
+Dialogue: 0,0:01:31.46,0:01:33.51,Cap,,0,0,0,,{\k8}the {\k24}walls {\k40}become {\k46}streaks {\k42}of {\k30}light.
+Dialogue: 0,0:01:34.26,0:01:36.63,Cap,,0,0,0,,{\k36}Ahead {\k30}sits {\k22}the {\k24}inner {\k62}core, {\k48}solid
+Dialogue: 0,0:01:36.48,0:01:38.51,Cap,,0,0,0,,{\k38}iron {\k64}nearly {\k34}as {\k22}hot {\k18}as {\k12}the
+Dialogue: 0,0:01:38.36,0:01:39.49,Cap,,0,0,0,,{\k34}surface {\k24}of {\k10}the {\k30}sun.
+Dialogue: 0,0:01:40.10,0:01:42.23,Cap,,0,0,0,,{\k22}And {\k44}then, {\k26}at {\k12}the {\k18}exact {\k76}centre,
+Dialogue: 0,0:01:42.86,0:01:44.01,Cap,,0,0,0,,{\k1}gravity {\k52}switches {\k48}off.
+Dialogue: 0,0:01:44.68,0:01:45.79,Cap,,0,0,0,,{\k10}You {\k24}do {\k26}not {\k36}stop.
+Dialogue: 0,0:01:46.10,0:01:48.81,Cap,,0,0,0,,{\k6}At {\k22}roughly {\k78}36 {\k80},000 {\k22}kilometres {\k48}per
+Dialogue: 0,0:01:48.66,0:01:50.81,Cap,,0,0,0,,{\k64}hour, {\k24}this {\k14}is {\k14}your {\k50}fastest {\k34}moment.
+Dialogue: 0,0:01:51.54,0:01:54.09,Cap,,0,0,0,,{\k30}That {\k18}was {\k16}the {\k62}strangest {\k62}moment, {\k52}weightless,
+Dialogue: 0,0:01:54.44,0:01:56.79,Cap,,0,0,0,,{\k4}upside {\k80}down, {\k22}and {\k28}moving {\k48}fastest {\k38}of
+Dialogue: 0,0:01:56.64,0:01:56.97,Cap,,0,0,0,,{\k18}all.
+Dialogue: 0,0:01:56.82,0:02:00.21,Cap,,0,0,0,,{\k142}Now, {\k30}gravity {\k38}flips {\k48}sides {\k32}and {\k34}becomes
+Dialogue: 0,0:02:00.06,0:02:00.71,Cap,,0,0,0,,{\k22}your {\k28}brake.
+Dialogue: 0,0:02:01.28,0:02:03.51,Cap,,0,0,0,,{\k8}You {\k48}rocket {\k56}upward, {\k20}slower {\k42}and {\k34}slower,
+Dialogue: 0,0:02:03.74,0:02:05.93,Cap,,0,0,0,,{\k20}through {\k102}iron, {\k40}mantle, {\k8}and {\k34}crust.
+Dialogue: 0,0:02:06.48,0:02:09.17,Cap,,0,0,0,,{\k42}After {\k50}38 {\k40}minutes {\k26}and {\k48}11 {\k48}seconds,
+Dialogue: 0,0:02:09.42,0:02:11.01,Cap,,0,0,0,,{\k20}you {\k26}arrive {\k26}at {\k8}the {\k30}south {\k34}pole
+Dialogue: 0,0:02:10.86,0:02:13.01,Cap,,0,0,0,,{\k34}with {\k52}exactly {\k72}zero {\k42}speed.
+Dialogue: 0,0:02:13.64,0:02:15.37,Cap,,0,0,0,,{\k22}Grab {\k26}the {\k54}edge, {\k12}or {\k22}you {\k22}become
+Dialogue: 0,0:02:15.22,0:02:17.23,Cap,,0,0,0,,{\k12}a {\k36}human {\k26}yo {\k60}yo, {\k26}falling {\k26}through
+Dialogue: 0,0:02:17.08,0:02:17.73,Cap,,0,0,0,,{\k22}Earth {\k28}forever.
+Dialogue: 0,0:02:18.60,0:02:21.01,Cap,,0,0,0,,{\k26}With {\k30}real {\k98}air, {\k10}drag {\k44}would {\k18}leave
+Dialogue: 0,0:02:20.86,0:02:22.09,Cap,,0,0,0,,{\k14}you {\k32}floating {\k30}at {\k8}the {\k24}centre.
+Dialogue: 0,0:02:21.94,0:02:24.67,Cap,,0,0,0,,{\k98}The {\k46}fastest {\k36}trip {\k22}through {\k24}Earth {\k32}needs
+Dialogue: 0,0:02:24.52,0:02:27.57,Cap,,0,0,0,,{\k44}no {\k88}engine, {\k14}just {\k46}gravity {\k60}and {\k38}one
+Dialogue: 0,0:02:27.42,0:02:28.31,Cap,,0,0,0,,{\k36}brave {\k38}step.
+Dialogue: 0,0:02:28.98,0:02:31.15,Cap,,0,0,0,,{\k62}Next, {\k20}we {\k22}dive {\k26}where {\k36}pressure {\k36}can
+Dialogue: 0,0:02:31.00,0:02:32.91,Cap,,0,0,0,,{\k40}crush {\k26}a {\k34}submarine {\k38}like {\k10}a {\k28}soda
+Dialogue: 0,0:02:32.76,0:02:33.27,Cap,,0,0,0,,{\k36}can.
+Dialogue: 0,0:02:33.80,0:02:34.43,Cap,,0,0,0,,{\k14}Would {\k14}you {\k20}jump?

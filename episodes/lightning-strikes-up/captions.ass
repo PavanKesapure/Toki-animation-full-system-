@@ -1,0 +1,91 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,DejaVu Sans,56,&H0000D7FF,&H00FFFFFF,&H00140F24,&H64000000,-1,0,0,0,100,100,0,0,1,5,2,2,140,140,46,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.35,Cap,,0,0,0,,{\k18}The {\k24}flash {\k22}you {\k18}see {\k16}in {\k22}lightning
+Dialogue: 0,0:00:01.20,0:00:03.07,Cap,,0,0,0,,{\k50}is {\k22}traveling {\k64}up, {\k10}not {\k26}down.
+Dialogue: 0,0:00:03.46,0:00:05.37,Cap,,0,0,0,,{\k12}The {\k22}real {\k28}bolt {\k36}starts {\k44}almost {\k34}invisible,
+Dialogue: 0,0:00:05.70,0:00:07.29,Cap,,0,0,0,,{\k8}so {\k54}watch {\k26}what {\k22}connects {\k34}first.
+Dialogue: 0,0:00:07.80,0:00:09.73,Cap,,0,0,0,,{\k24}Inside {\k18}a {\k18}storm {\k54}cloud, {\k32}tiny {\k32}ice
+Dialogue: 0,0:00:09.58,0:00:12.03,Cap,,0,0,0,,{\k30}crystals {\k40}rise {\k44}while {\k36}soft {\k32}hail {\k48}falls.
+Dialogue: 0,0:00:12.42,0:00:14.51,Cap,,0,0,0,,{\k8}They {\k22}collide {\k54}again {\k24}and {\k52}again, {\k34}quietly
+Dialogue: 0,0:00:14.36,0:00:15.73,Cap,,0,0,0,,{\k56}separating {\k30}electric {\k36}charge.
+Dialogue: 0,0:00:16.28,0:00:17.83,Cap,,0,0,0,,{\k26}Positive {\k20}charge {\k36}gathers {\k32}near {\k12}the {\k14}top.
+Dialogue: 0,0:00:18.42,0:00:19.63,Cap,,0,0,0,,{\k1}Negative {\k28}charge {\k36}pools {\k42}below.
+Dialogue: 0,0:00:20.14,0:00:22.55,Cap,,0,0,0,,{\k52}Scientists {\k44}still {\k22}debate {\k38}every {\k52}detail {\k18}of
+Dialogue: 0,0:00:22.40,0:00:24.23,Cap,,0,0,0,,{\k10}that {\k62}sorting, {\k18}but {\k10}the {\k36}separated {\k32}charge
+Dialogue: 0,0:00:24.08,0:00:25.63,Cap,,0,0,0,,{\k32}is {\k26}real {\k50}and {\k32}measurable.
+Dialogue: 0,0:00:26.28,0:00:28.07,Cap,,0,0,0,,{\k8}The {\k18}ground {\k36}underneath {\k62}answers {\k28}with {\k12}a
+Dialogue: 0,0:00:27.92,0:00:29.97,Cap,,0,0,0,,{\k40}positive {\k38}shadow {\k40}that {\k38}follows {\k20}the {\k14}cloud.
+Dialogue: 0,0:00:29.82,0:00:32.25,Cap,,0,0,0,,{\k96}Air {\k36}should {\k34}block {\k18}that {\k24}gap {\k20}like
+Dialogue: 0,0:00:32.10,0:00:34.13,Cap,,0,0,0,,{\k14}an {\k34}invisible {\k74}wall, {\k22}but {\k12}the {\k32}voltage
+Dialogue: 0,0:00:33.98,0:00:36.27,Cap,,0,0,0,,{\k38}can {\k20}reach {\k58}100 {\k52}million {\k46}volts.
+Dialogue: 0,0:00:36.68,0:00:38.41,Cap,,0,0,0,,{\k14}The {\k24}electric {\k26}field {\k30}grows {\k44}until {\k20}the
+Dialogue: 0,0:00:38.26,0:00:39.71,Cap,,0,0,0,,{\k30}wall {\k12}of {\k16}air {\k30}starts {\k14}to {\k28}crack.
+Dialogue: 0,0:00:40.30,0:00:42.67,Cap,,0,0,0,,{\k6}A {\k24}faint, {\k52}stepped {\k40}leader {\k54}feels {\k46}downward
+Dialogue: 0,0:00:42.52,0:00:44.35,Cap,,0,0,0,,{\k36}in {\k34}jumps {\k26}of {\k16}about {\k26}50 {\k30}meters.
+Dialogue: 0,0:00:44.80,0:00:47.09,Cap,,0,0,0,,{\k12}It {\k32}pauses {\k38}between {\k72}jumps, {\k18}branches {\k42}sideways,
+Dialogue: 0,0:00:47.36,0:00:48.35,Cap,,0,0,0,,{\k16}and {\k30}searches {\k38}blindly.
+Dialogue: 0,0:00:49.10,0:00:50.69,Cap,,0,0,0,,{\k6}It {\k30}cannot {\k32}see {\k10}the {\k62}tower, {\k4}the
+Dialogue: 0,0:00:50.54,0:00:51.49,Cap,,0,0,0,,{\k48}tree, {\k10}or {\k22}you.
+Dialogue: 0,0:00:51.98,0:00:53.85,Cap,,0,0,0,,{\k14}That {\k32}crooked {\k38}shape {\k20}is {\k42}not {\k26}decoration.
+Dialogue: 0,0:00:54.38,0:00:55.79,Cap,,0,0,0,,{\k12}It {\k8}is {\k12}a {\k32}record {\k30}of {\k32}failed
+Dialogue: 0,0:00:55.64,0:00:56.11,Cap,,0,0,0,,{\k32}guesses.
+Dialogue: 0,0:00:56.66,0:00:58.41,Cap,,0,0,0,,{\k16}The {\k16}whole {\k34}descent {\k42}takes {\k36}only {\k16}about
+Dialogue: 0,0:00:58.26,0:00:59.25,Cap,,0,0,0,,{\k44}30 {\k40}milliseconds.
+Dialogue: 0,0:00:59.10,0:01:01.95,Cap,,0,0,0,,{\k122}Near {\k14}the {\k48}ground, {\k32}trees {\k28}and {\k26}towers
+Dialogue: 0,0:01:01.80,0:01:03.95,Cap,,0,0,0,,{\k52}reach {\k42}back {\k18}with {\k30}upward {\k58}streamers.
+Dialogue: 0,0:01:04.32,0:01:06.01,Cap,,0,0,0,,{\k34}Most {\k44}streamers {\k26}die {\k22}in {\k6}the {\k22}air.
+Dialogue: 0,0:01:06.20,0:01:07.27,Cap,,0,0,0,,{\k20}One {\k36}touches {\k20}the {\k16}leader.
+Dialogue: 0,0:01:07.72,0:01:09.53,Cap,,0,0,0,,{\k22}That {\k22}touch {\k32}happens {\k36}tens {\k32}of {\k22}meters
+Dialogue: 0,0:01:09.38,0:01:10.13,Cap,,0,0,0,,{\k24}above {\k14}the {\k22}ground.
+Dialogue: 0,0:01:10.42,0:01:12.53,Cap,,0,0,0,,{\k22}In {\k18}that {\k66}instant, {\k28}cloud {\k32}and {\k30}ground
+Dialogue: 0,0:01:12.38,0:01:14.17,Cap,,0,0,0,,{\k40}become {\k48}one {\k40}electric {\k36}circuit.
+Dialogue: 0,0:01:14.76,0:01:16.61,Cap,,0,0,0,,{\k32}Now {\k22}the {\k28}part {\k14}you {\k40}actually {\k34}see
+Dialogue: 0,0:01:16.46,0:01:16.89,Cap,,0,0,0,,{\k28}begins.
+Dialogue: 0,0:01:17.46,0:01:19.27,Cap,,0,0,0,,{\k1}A {\k26}return {\k44}stroke {\k44}races {\k32}upward {\k20}at
+Dialogue: 0,0:01:19.12,0:01:20.77,Cap,,0,0,0,,{\k26}roughly {\k38}one {\k38}-third {\k16}the {\k18}speed {\k14}of
+Dialogue: 0,0:01:20.62,0:01:20.91,Cap,,0,0,0,,{\k14}light.
+Dialogue: 0,0:01:21.42,0:01:23.69,Cap,,0,0,0,,{\k10}About {\k44}30 {\k52},000 {\k32}amps {\k46}surge {\k28}through
+Dialogue: 0,0:01:23.54,0:01:25.31,Cap,,0,0,0,,{\k6}a {\k26}channel {\k34}only {\k40}centimeters {\k56}wide.
+Dialogue: 0,0:01:25.16,0:01:27.73,Cap,,0,0,0,,{\k62}The {\k40}air {\k26}flashes {\k32}to {\k36}30 {\k46},000
+Dialogue: 0,0:01:27.58,0:01:29.65,Cap,,0,0,0,,{\k26}degrees {\k54}five {\k56}times {\k24}hotter {\k26}than {\k6}the
+Dialogue: 0,0:01:29.50,0:01:30.39,Cap,,0,0,0,,{\k22}surface {\k20}of {\k8}the {\k24}sun.
+Dialogue: 0,0:01:30.58,0:01:33.11,Cap,,0,0,0,,{\k22}That {\k60}superheated {\k20}air {\k44}explodes {\k58}outward {\k34}faster
+Dialogue: 0,0:01:32.96,0:01:33.67,Cap,,0,0,0,,{\k34}than {\k22}sound.
+Dialogue: 0,0:01:34.04,0:01:36.37,Cap,,0,0,0,,{\k20}That {\k62}explosion, {\k54}rolling {\k22}and {\k32}rumbling {\k28}toward
+Dialogue: 0,0:01:36.22,0:01:37.27,Cap,,0,0,0,,{\k44}you, {\k20}is {\k26}thunder.
+Dialogue: 0,0:01:37.74,0:01:39.41,Cap,,0,0,0,,{\k28}Light {\k30}reaches {\k24}you {\k34}almost {\k36}instantly.
+Dialogue: 0,0:01:39.80,0:01:41.01,Cap,,0,0,0,,{\k26}Sound {\k36}takes {\k18}its {\k26}time.
+Dialogue: 0,0:01:41.38,0:01:42.89,Cap,,0,0,0,,{\k18}But {\k18}the {\k32}channel {\k26}may {\k26}still {\k16}hold
+Dialogue: 0,0:01:42.74,0:01:44.91,Cap,,0,0,0,,{\k70}charge, {\k18}so {\k34}another {\k34}leader {\k22}can {\k24}rush
+Dialogue: 0,0:01:44.76,0:01:45.31,Cap,,0,0,0,,{\k28}down {\k12}it.
+Dialogue: 0,0:01:45.62,0:01:47.73,Cap,,0,0,0,,{\k22}Another {\k30}return {\k34}stroke {\k42}follows {\k50}and {\k18}the
+Dialogue: 0,0:01:47.58,0:01:49.53,Cap,,0,0,0,,{\k18}bolt {\k48}flickers {\k44}instead {\k14}of {\k22}blinking {\k34}once.
+Dialogue: 0,0:01:50.02,0:01:51.47,Cap,,0,0,0,,{\k10}The {\k20}forks {\k24}you {\k20}see {\k24}were {\k32}branches
+Dialogue: 0,0:01:51.32,0:01:52.91,Cap,,0,0,0,,{\k36}that {\k30}never {\k32}completed {\k24}the {\k22}circuit.
+Dialogue: 0,0:01:52.76,0:01:54.89,Cap,,0,0,0,,{\k74}That {\k12}is {\k32}also {\k28}why {\k26}lightning {\k26}can
+Dialogue: 0,0:01:54.74,0:01:56.57,Cap,,0,0,0,,{\k18}strike {\k20}the {\k30}same {\k22}tall {\k44}tower {\k34}again
+Dialogue: 0,0:01:56.42,0:01:57.11,Cap,,0,0,0,,{\k30}and {\k24}again.
+Dialogue: 0,0:01:57.32,0:01:59.43,Cap,,0,0,0,,{\k26}It {\k26}reaches {\k30}up {\k50}first, {\k42}so {\k22}the
+Dialogue: 0,0:01:59.28,0:02:01.19,Cap,,0,0,0,,{\k30}downward {\k32}leader {\k30}only {\k34}builds {\k28}the {\k22}road.
+Dialogue: 0,0:02:01.62,0:02:03.41,Cap,,0,0,0,,{\k8}The {\k38}brilliant {\k22}flash {\k38}drives {\k38}up {\k20}that
+Dialogue: 0,0:02:03.26,0:02:04.89,Cap,,0,0,0,,{\k44}road, {\k20}from {\k20}ground {\k40}to {\k24}cloud.
+Dialogue: 0,0:02:05.44,0:02:07.33,Cap,,0,0,0,,{\k18}Next {\k52}storm, {\k26}count {\k16}the {\k30}seconds {\k32}between
+Dialogue: 0,0:02:07.18,0:02:08.15,Cap,,0,0,0,,{\k26}flash {\k36}and {\k20}thunder.
+Dialogue: 0,0:02:08.60,0:02:10.39,Cap,,0,0,0,,{\k18}Every {\k24}three {\k36}seconds {\k44}means {\k20}the {\k22}strike
+Dialogue: 0,0:02:10.24,0:02:11.97,Cap,,0,0,0,,{\k18}was {\k40}roughly {\k32}one {\k52}kilometer {\k16}away.
+Dialogue: 0,0:02:12.50,0:02:13.85,Cap,,0,0,0,,{\k4}Then {\k34}look {\k12}at {\k10}that {\k26}crooked {\k34}light
+Dialogue: 0,0:02:13.70,0:02:14.05,Cap,,0,0,0,,{\k20}again.
+Dialogue: 0,0:02:14.48,0:02:16.03,Cap,,0,0,0,,{\k4}The {\k38}brightest {\k26}part {\k12}of {\k20}lightning {\k40}was
+Dialogue: 0,0:02:15.88,0:02:17.09,Cap,,0,0,0,,{\k34}never {\k38}falling {\k18}at {\k16}all.
+Dialogue: 0,0:02:17.34,0:02:19.05,Cap,,0,0,0,,{\k14}It {\k10}was {\k12}the {\k32}ground {\k42}answering {\k46}the
+Dialogue: 0,0:02:18.90,0:02:19.23,Cap,,0,0,0,,{\k18}sky.

@@ -1,0 +1,50 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,DejaVu Sans,54,&H00FFFFFF,&H0000D7FF,&H00140F24,&H64000000,-1,0,0,0,100,100,0,0,1,4,1,2,120,120,64,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.94,Cap,,0,0,0,,Pinch your nose, clamp your mouth, and
+Dialogue: 0,0:00:01.94,0:00:04.12,Cap,,0,0,0,,stop a sneeze. And you just turned
+Dialogue: 0,0:00:04.12,0:00:06.52,Cap,,0,0,0,,your head into a pressure cooker. But
+Dialogue: 0,0:00:06.52,0:00:09.56,Cap,,0,0,0,,wait, is that actually dangerous or just
+Dialogue: 0,0:00:09.56,0:00:13.18,Cap,,0,0,0,,a scary story? First, a sneeze. Dust
+Dialogue: 0,0:00:13.18,0:00:15.52,Cap,,0,0,0,,tickles your nose, a nerve alarms your
+Dialogue: 0,0:00:15.52,0:00:18.26,Cap,,0,0,0,,brain, and your chest squeezes like bellows.
+Dialogue: 0,0:00:19.16,0:00:21.62,Cap,,0,0,0,,Then boom, one blast throws the dust
+Dialogue: 0,0:00:21.62,0:00:24.16,Cap,,0,0,0,,out. People say a hundred miles an
+Dialogue: 0,0:00:24.16,0:00:27.68,Cap,,0,0,0,,hour. It doesn't. Filmed sneezes peaked near
+Dialogue: 0,0:00:27.68,0:00:30.24,Cap,,0,0,0,,10 miles an hour. The speed is
+Dialogue: 0,0:00:30.24,0:00:33.22,Cap,,0,0,0,,a myth. The pressure is not. Normally,
+Dialogue: 0,0:00:33.46,0:00:36.12,Cap,,0,0,0,,it's a pressure valve. Squeeze, release, done.
+Dialogue: 0,0:00:37.18,0:00:39.48,Cap,,0,0,0,,Seal both exits and pressure has nowhere
+Dialogue: 0,0:00:39.48,0:00:42.44,Cap,,0,0,0,,to go. In a computer model, blocking
+Dialogue: 0,0:00:42.44,0:00:44.76,Cap,,0,0,0,,a sneeze pushed airway pressure up to
+Dialogue: 0,0:00:44.76,0:00:48.12,Cap,,0,0,0,,24 times normal. So it reroutes into
+Dialogue: 0,0:00:48.12,0:00:51.52,Cap,,0,0,0,,your ears, sinuses, and throat, usually just
+Dialogue: 0,0:00:51.52,0:00:54.06,Cap,,0,0,0,,a pop and a head rush. Usually,
+Dialogue: 0,0:00:54.76,0:00:58.08,Cap,,0,0,0,,because twice, doctors found something nobody expected.
+Dialogue: 0,0:00:58.92,0:01:01.76,Cap,,0,0,0,,In 2018, a man sealed both exits,
+Dialogue: 0,0:01:02.32,0:01:04.32,Cap,,0,0,0,,felt a pop in his neck and
+Dialogue: 0,0:01:04.32,0:01:06.46,Cap,,0,0,0,,tore a tiny hole in his throat.
+Dialogue: 0,0:01:07.20,0:01:09.78,Cap,,0,0,0,,His neck crackled like bubble wrap, a
+Dialogue: 0,0:01:09.78,0:01:11.48,Cap,,0,0,0,,week in hospital, fed through a tube,
+Dialogue: 0,0:01:11.90,0:01:15.44,Cap,,0,0,0,,and he recovered. In 2023, another tore
+Dialogue: 0,0:01:15.44,0:01:17.54,Cap,,0,0,0,,a two millimeter hole in a man's
+Dialogue: 0,0:01:17.54,0:01:21.66,Cap,,0,0,0,,windpipe, the first case ever recorded. Scary?
+Dialogue: 0,0:01:22.78,0:01:25.16,Cap,,0,0,0,,Honest part, 70 years of medical reports
+Dialogue: 0,0:01:25.16,0:01:29.46,Cap,,0,0,0,,hold just 52 sneeze injuries. Total. Ear
+Dialogue: 0,0:01:29.46,0:01:31.88,Cap,,0,0,0,,drums, blood vessels, even ribs have been
+Dialogue: 0,0:01:31.88,0:01:34.76,Cap,,0,0,0,,hurt, but it is genuinely rare, and
+Dialogue: 0,0:01:34.76,0:01:36.96,Cap,,0,0,0,,nobody is known to have died from
+Dialogue: 0,0:01:36.96,0:01:39.32,Cap,,0,0,0,,holding one in. So don't seal the
+Dialogue: 0,0:01:39.32,0:01:41.52,Cap,,0,0,0,,cooker. Let it whistle into a tissue
+Dialogue: 0,0:01:41.52,0:01:44.84,Cap,,0,0,0,,or your elbow. Polite is not holding
+Dialogue: 0,0:01:44.84,0:01:47.30,Cap,,0,0,0,,it in. Polite is aiming it. Polite
+Dialogue: 0,0:01:47.30,0:01:47.50,Cap,,0,0,0,,is aiming it in.

@@ -1,0 +1,97 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,DejaVu Sans,56,&H0000D7FF,&H00FFFFFF,&H00140F24,&H64000000,-1,0,0,0,100,100,0,0,1,5,2,2,140,140,46,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.47,Cap,,0,0,0,,{\k12}A {\k18}twenty {\k34}-four {\k18}-ton {\k26}jet {\k24}can
+Dialogue: 0,0:00:01.32,0:00:02.87,Cap,,0,0,0,,{\k18}look {\k26}smaller {\k32}than {\k8}a {\k28}bird {\k28}on
+Dialogue: 0,0:00:02.72,0:00:03.05,Cap,,0,0,0,,{\k18}radar.
+Dialogue: 0,0:00:03.46,0:00:05.19,Cap,,0,0,0,,{\k20}It {\k10}is {\k28}twenty {\k40}meters {\k52}long, {\k8}so
+Dialogue: 0,0:00:05.04,0:00:06.55,Cap,,0,0,0,,{\k44}where {\k14}does {\k10}the {\k14}radar {\k28}wave {\k26}go?
+Dialogue: 0,0:00:06.86,0:00:09.19,Cap,,0,0,0,,{\k16}Twenty {\k46}meters {\k18}of {\k54}metal, {\k78}engines, {\k6}fuel,
+Dialogue: 0,0:00:09.32,0:00:11.17,Cap,,0,0,0,,{\k8}and {\k60}pilot, {\k28}all {\k34}pretending {\k30}to {\k10}be
+Dialogue: 0,0:00:11.02,0:00:11.65,Cap,,0,0,0,,{\k8}a {\k40}sparrow.
+Dialogue: 0,0:00:12.16,0:00:13.71,Cap,,0,0,0,,{\k22}Radar {\k24}works {\k22}like {\k30}shouting {\k30}into {\k12}the
+Dialogue: 0,0:00:13.56,0:00:15.21,Cap,,0,0,0,,{\k42}dark, {\k10}then {\k38}listening {\k36}for {\k8}an {\k16}echo.
+Dialogue: 0,0:00:15.66,0:00:17.69,Cap,,0,0,0,,{\k6}A {\k26}normal, {\k56}rounded {\k28}plane {\k30}throws {\k42}plenty
+Dialogue: 0,0:00:17.54,0:00:18.99,Cap,,0,0,0,,{\k32}of {\k12}that {\k24}echo {\k32}straight {\k30}back.
+Dialogue: 0,0:00:19.24,0:00:20.83,Cap,,0,0,0,,{\k6}The {\k18}screen {\k22}lights {\k46}up, {\k24}something {\k28}big
+Dialogue: 0,0:00:20.68,0:00:21.15,Cap,,0,0,0,,{\k14}is {\k18}coming.
+Dialogue: 0,0:00:21.48,0:00:23.75,Cap,,0,0,0,,{\k16}Big {\k66}echo, {\k10}big {\k60}blip, {\k32}small {\k28}echo,
+Dialogue: 0,0:00:23.94,0:00:25.17,Cap,,0,0,0,,{\k24}and {\k18}you {\k22}practically {\k44}vanish.
+Dialogue: 0,0:00:25.74,0:00:27.21,Cap,,0,0,0,,{\k22}But {\k8}the {\k22}stealth {\k32}jet {\k26}is {\k22}built
+Dialogue: 0,0:00:27.06,0:00:28.71,Cap,,0,0,0,,{\k22}from {\k66}flat, {\k30}tilted {\k32}mirrors.
+Dialogue: 0,0:00:28.56,0:00:30.99,Cap,,0,0,0,,{\k82}Face {\k34}one {\k20}mirror {\k30}head {\k40}-on, {\k22}and
+Dialogue: 0,0:00:30.84,0:00:32.43,Cap,,0,0,0,,{\k16}the {\k22}bounce {\k30}returns {\k40}right {\k22}to {\k14}you.
+Dialogue: 0,0:00:32.72,0:00:34.41,Cap,,0,0,0,,{\k30}Tilt {\k16}that {\k24}same {\k62}mirror, {\k16}and {\k6}the
+Dialogue: 0,0:00:34.26,0:00:35.67,Cap,,0,0,0,,{\k24}bounce {\k28}flies {\k20}off {\k26}somewhere {\k28}else.
+Dialogue: 0,0:00:36.12,0:00:38.07,Cap,,0,0,0,,{\k36}Now, {\k24}lock {\k18}those {\k26}tilted {\k36}mirrors {\k40}together
+Dialogue: 0,0:00:37.92,0:00:38.91,Cap,,0,0,0,,{\k30}into {\k30}one {\k24}aircraft.
+Dialogue: 0,0:00:39.46,0:00:41.15,Cap,,0,0,0,,{\k28}Every {\k36}panel {\k28}throws {\k28}the {\k14}wave {\k20}away
+Dialogue: 0,0:00:41.00,0:00:42.17,Cap,,0,0,0,,{\k38}at {\k8}a {\k24}different {\k32}angle.
+Dialogue: 0,0:00:42.72,0:00:44.31,Cap,,0,0,0,,{\k1}Almost {\k56}nothing {\k28}travels {\k36}back {\k16}to {\k8}the
+Dialogue: 0,0:00:44.16,0:00:45.15,Cap,,0,0,0,,{\k18}radar {\k28}that {\k18}sent {\k20}it.
+Dialogue: 0,0:00:45.38,0:00:47.21,Cap,,0,0,0,,{\k16}So {\k20}the {\k18}screen {\k34}stays {\k34}nearly {\k46}empty,
+Dialogue: 0,0:00:47.32,0:00:48.53,Cap,,0,0,0,,{\k34}even {\k16}with {\k8}a {\k22}jet {\k26}overhead.
+Dialogue: 0,0:00:49.18,0:00:50.91,Cap,,0,0,0,,{\k18}Even {\k12}the {\k28}edges {\k34}line {\k46}up, {\k20}so
+Dialogue: 0,0:00:50.76,0:00:52.59,Cap,,0,0,0,,{\k20}the {\k18}few {\k38}strong {\k32}spikes {\k38}point {\k22}in
+Dialogue: 0,0:00:52.44,0:00:53.91,Cap,,0,0,0,,{\k38}only {\k12}a {\k38}handful {\k20}of {\k24}directions.
+Dialogue: 0,0:00:54.66,0:00:56.29,Cap,,0,0,0,,{\k14}That {\k20}strange {\k42}shape {\k22}was {\k30}not {\k20}chosen
+Dialogue: 0,0:00:56.14,0:00:56.79,Cap,,0,0,0,,{\k30}for {\k20}beauty.
+Dialogue: 0,0:00:57.30,0:00:58.25,Cap,,0,0,0,,{\k30}Maths {\k22}forced {\k28}it.
+Dialogue: 0,0:00:58.10,0:01:01.29,Cap,,0,0,0,,{\k70}In {\k100}1962, {\k18}a {\k28}Soviet {\k38}physicist {\k50}published
+Dialogue: 0,0:01:01.14,0:01:02.73,Cap,,0,0,0,,{\k36}the {\k20}key {\k50}equations {\k38}openly.
+Dialogue: 0,0:01:03.18,0:01:05.21,Cap,,0,0,0,,{\k18}Years {\k60}later, {\k18}a {\k26}Lockheed {\k32}computer {\k34}could
+Dialogue: 0,0:01:05.06,0:01:07.95,Cap,,0,0,0,,{\k28}only {\k54}calculate {\k34}flat {\k102}surfaces, {\k18}so {\k38}engineers
+Dialogue: 0,0:01:07.80,0:01:10.17,Cap,,0,0,0,,{\k54}assembled {\k32}flat {\k40}pieces {\k50}like {\k14}a {\k32}badly
+Dialogue: 0,0:01:10.02,0:01:10.79,Cap,,0,0,0,,{\k34}cut {\k28}diamond.
+Dialogue: 0,0:01:11.30,0:01:12.95,Cap,,0,0,0,,{\k16}People {\k16}even {\k36}nicknamed {\k32}the {\k16}shape {\k34}the
+Dialogue: 0,0:01:12.80,0:01:13.63,Cap,,0,0,0,,{\k28}hopeless {\k40}diamond.
+Dialogue: 0,0:01:14.18,0:01:15.47,Cap,,0,0,0,,{\k12}It {\k12}looked {\k32}less {\k26}like {\k10}a {\k22}jet
+Dialogue: 0,0:01:15.32,0:01:17.07,Cap,,0,0,0,,{\k28}and {\k38}more {\k14}like {\k12}a {\k34}flying {\k34}wedge
+Dialogue: 0,0:01:16.92,0:01:17.99,Cap,,0,0,0,,{\k24}of {\k28}black {\k40}glass.
+Dialogue: 0,0:01:18.68,0:01:20.85,Cap,,0,0,0,,{\k4}The {\k20}F {\k84}-117, {\k16}the {\k26}first {\k52}operational
+Dialogue: 0,0:01:20.70,0:01:22.81,Cap,,0,0,0,,{\k34}stealth {\k90}aircraft, {\k8}first {\k22}flew {\k14}in {\k28}secret
+Dialogue: 0,0:01:22.66,0:01:23.81,Cap,,0,0,0,,{\k34}in {\k66}1981.
+Dialogue: 0,0:01:24.26,0:01:25.75,Cap,,0,0,0,,{\k16}The {\k22}public {\k22}did {\k26}not {\k30}learn {\k18}it
+Dialogue: 0,0:01:25.60,0:01:27.45,Cap,,0,0,0,,{\k30}existed {\k58}until {\k82}1988.
+Dialogue: 0,0:01:27.30,0:01:30.73,Cap,,0,0,0,,{\k104}Only {\k40}59 {\k52}were {\k38}ever {\k84}built, {\k10}and
+Dialogue: 0,0:01:30.58,0:01:33.05,Cap,,0,0,0,,{\k24}it {\k12}was {\k22}so {\k76}unstable, {\k30}computers {\k68}corrected
+Dialogue: 0,0:01:32.90,0:01:34.37,Cap,,0,0,0,,{\k16}it {\k30}constantly {\k54}just {\k10}to {\k12}keep {\k10}it
+Dialogue: 0,0:01:34.22,0:01:34.59,Cap,,0,0,0,,{\k22}flying.
+Dialogue: 0,0:01:35.26,0:01:37.29,Cap,,0,0,0,,{\k10}A {\k28}radar {\k50}-absorbing {\k20}coating {\k58}soaked {\k22}up
+Dialogue: 0,0:01:37.14,0:01:39.35,Cap,,0,0,0,,{\k34}some {\k34}energy {\k30}that {\k16}still {\k70}remained, {\k22}but
+Dialogue: 0,0:01:39.20,0:01:41.75,Cap,,0,0,0,,{\k38}coating {\k36}alone {\k46}was {\k36}nowhere {\k50}near {\k34}enough.
+Dialogue: 0,0:01:42.10,0:01:43.35,Cap,,0,0,0,,{\k34}Shape {\k28}did {\k12}the {\k12}heavy {\k24}lifting.
+Dialogue: 0,0:01:43.66,0:01:45.15,Cap,,0,0,0,,{\k18}Think {\k12}of {\k10}a {\k48}torch {\k32}in {\k14}a
+Dialogue: 0,0:01:45.00,0:01:46.13,Cap,,0,0,0,,{\k28}hall {\k14}of {\k18}tilted {\k38}mirrors.
+Dialogue: 0,0:01:46.50,0:01:48.51,Cap,,0,0,0,,{\k14}Light {\k20}goes {\k44}everywhere {\k54}except {\k40}back {\k14}to
+Dialogue: 0,0:01:48.36,0:01:48.85,Cap,,0,0,0,,{\k12}your {\k22}eyes.
+Dialogue: 0,0:01:49.44,0:01:50.67,Cap,,0,0,0,,{\k26}Here {\k16}is {\k10}the {\k12}part {\k24}people {\k20}get
+Dialogue: 0,0:01:50.52,0:01:50.87,Cap,,0,0,0,,{\k20}wrong.
+Dialogue: 0,0:01:51.18,0:01:53.15,Cap,,0,0,0,,{\k26}Stealth {\k38}is {\k40}not {\k78}invisibility.
+Dialogue: 0,0:01:53.42,0:01:55.23,Cap,,0,0,0,,{\k14}It {\k10}only {\k70}shrinks {\k18}the {\k26}distance {\k28}at
+Dialogue: 0,0:01:55.08,0:01:56.33,Cap,,0,0,0,,{\k16}which {\k22}radar {\k26}can {\k22}notice {\k24}you.
+Dialogue: 0,0:01:56.70,0:01:57.43,Cap,,0,0,0,,{\k24}Shrink {\k20}that {\k14}ring.
+Dialogue: 0,0:01:57.30,0:01:58.37,Cap,,0,0,0,,{\k20}It {\k1}will {\k1}change {\k12}from {\k28}50 {\k32}miles
+Dialogue: 0,0:01:58.22,0:02:00.23,Cap,,0,0,0,,{\k20}to {\k72}15, {\k18}and {\k10}the {\k26}echo {\k40}must
+Dialogue: 0,0:02:00.08,0:02:01.81,Cap,,0,0,0,,{\k36}collapse {\k42}over {\k12}a {\k68}hundredfold.
+Dialogue: 0,0:02:02.14,0:02:03.77,Cap,,0,0,0,,{\k22}Come {\k20}close {\k48}enough, {\k20}and {\k10}the {\k28}tiny
+Dialogue: 0,0:02:03.62,0:02:04.89,Cap,,0,0,0,,{\k40}blip {\k32}finally {\k40}grows.
+Dialogue: 0,0:02:05.56,0:02:07.63,Cap,,0,0,0,,{\k18}In {\k62}1999, {\k68}one {\k10}of {\k14}these {\k20}jets
+Dialogue: 0,0:02:07.48,0:02:08.89,Cap,,0,0,0,,{\k20}was {\k38}actually {\k30}shut {\k38}down.
+Dialogue: 0,0:02:09.28,0:02:11.51,Cap,,0,0,0,,{\k38}Modern {\k26}stealth {\k28}jets {\k24}are {\k64}smoother, {\k28}but
+Dialogue: 0,0:02:11.36,0:02:13.07,Cap,,0,0,0,,{\k20}they {\k18}use {\k16}the {\k28}same {\k24}geometry {\k50}trick.
+Dialogue: 0,0:02:13.44,0:02:15.49,Cap,,0,0,0,,{\k16}Every {\k52}angle {\k18}is {\k22}still {\k64}chosen, {\k18}so
+Dialogue: 0,0:02:15.34,0:02:16.81,Cap,,0,0,0,,{\k8}the {\k30}echo {\k26}goes {\k32}somewhere {\k36}else.
+Dialogue: 0,0:02:17.28,0:02:19.17,Cap,,0,0,0,,{\k18}The {\k24}secret {\k22}was {\k44}never {\k44}magic {\k22}paint.
+Dialogue: 0,0:02:19.50,0:02:21.79,Cap,,0,0,0,,{\k10}It {\k12}was {\k70}mirrors, {\k72}mathematics, {\k10}and {\k40}misdirection.
+Dialogue: 0,0:02:22.36,0:02:24.55,Cap,,0,0,0,,{\k42}So, {\k26}is {\k10}it {\k22}invisible {\k68}or {\k36}just
+Dialogue: 0,0:02:24.40,0:02:26.07,Cap,,0,0,0,,{\k42}arriving {\k36}too {\k24}late {\k22}to {\k8}be {\k20}noticed?
